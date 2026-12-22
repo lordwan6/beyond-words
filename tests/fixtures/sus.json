@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "scale": {"min": 1, "max": 5, "labels_tr": ["Kesinlikle katılmıyorum", "Katılmıyorum", "Kararsızım", "Katılıyorum", "Kesinlikle katılıyorum"]},
+  "items": [
+    {"id": "sus01", "en": "I think that I would like to use this system frequently.", "tr": "Bu uygulamayı sık sık kullanmak isterim.", "positive": true},
+    {"id": "sus02", "en": "I found the system unnecessarily complex.", "tr": "Uygulamayı gereksiz yere karmaşık buldum.", "positive": false},
+    {"id": "sus03", "en": "I thought the system was easy to use.", "tr": "Uygulamanın kullanımı kolaydı.", "positive": true}
+  ]
+}

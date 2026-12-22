@@ -1,0 +1,179 @@
+# durum | öğrencinin cümlesi | karar | tür | motorun önerdiği cümle (- = öneri yok)
+# Yeni bir hata türü eklerken buraya bir satır ekle: npm test
+e11p1 | I go to cinema once on blue moon | almost | near | I go to the cinema once in a blue moon.
+e11p1 | i dont go to the cinema once in a blue moon | almost | frame | I go to the cinema once in a blue moon.
+e11p1 | I eat fish once in forty years. | almost | transfer | I eat fish once in a blue moon.
+e11p1 | I rarely go to the cinema. | try_again | synonym | -
+e11p1 | She go to cinema once in a blue moon. | correct | small_fix | She goes to the cinema once in a blue moon.
+e11p2 | I see him ones in a blu moon. | almost | near | I see him once in a blue moon.
+e12p1 | Dont worry, it is piece of cake | almost | near | Don't worry, it is a piece of cake.
+e12p2 | It was a piece of a cake! | almost | transfer | It was a piece of cake!
+e12p2 | The phone was child toy for me. | almost | transfer | The phone was a piece of cake for me.
+e12p1 | I ate a piece of cake. | try_again | literal | -
+e12p1 | It is very easy. | try_again | synonym | -
+e24p1 | I over the moon because I has a ticket | almost | frame | I'm over the moon because I have a ticket.
+e24p2 | I'm over the moon. | almost | context | -
+e24p2 | She is on the moon now. | almost | near | She is over the moon now.
+e24p1 | I am very happy | try_again | synonym | -
+e24p1 | I'm flying from happiness! | almost | transfer | I'm over the moon!
+e25p1 | I'm bit under weather today | almost | near | I'm a bit under the weather today.
+e25p1 | I'm under the air today. | almost | transfer | I'm under the weather today.
+e25p2 | I am sick, teacher. | try_again | synonym | -
+e26p1 | I'm fed up from this dog | almost | transfer | I'm fed up with this dog.
+e26p2 | I fed up with wi-fi. It don't works. | almost | frame | I'm fed up with wi-fi. It doesn't work.
+e26p2 | I'm fed up this wifi | almost | frame | I'm fed up with this wifi.
+e26p1 | I'm fed up with hear this dog every night. | almost | frame | I'm fed up with hearing this dog every night.
+e15p1 | The weather is raining cats and dogs | almost | transfer | It is raining cats and dogs.
+e15p1 | It's raining dogs and cats. | almost | transfer | It's raining cats and dogs.
+e15p1 | Its raining cats and dog | almost | near | It's raining cats and dogs.
+e15p1 | It rained cats and dogs. | almost | context | -
+e15p1 | it is raining from the glass | almost | transfer | It is raining cats and dogs.
+e16p2 | That name rings a bell. | almost | context | -
+e16p2 | No, it doesnt rings a bell. | almost | frame | No, it doesn't ring a bell.
+e16p1 | That name ring a bell | almost | frame | That name rings a bell.
+e16p1 | This name is familiar. | try_again | synonym | -
+e17p1 | You did my day teacher! | almost | transfer | You made my day teacher!
+e17p1 | Thanks you teacher, you made my day! | correct | small_fix | Thank you teacher, you made my day!
+e17p1 | You are made my day | almost | frame | You made my day.
+e20p1 | I can't agree more. | almost | transfer | I couldn't agree more.
+e20p1 | I couldnt agree you more | almost | frame | I couldn't agree with you more.
+e20p2 | I totally agree | try_again | synonym | -
+e21p1 | Speak about the devil! Hi Burak | almost | near | Speak of the devil! Hi Burak.
+e22p1 | The world is very small! | almost | transfer | It's a small world!
+e22p2 | It's small world | almost | frame | It's a small world.
+e23p1 | Long time no see you! | almost | frame | Long time no see!
+e23p1 | Long time we didn't see each other | almost | transfer | -
+e29p1 | My mouth is water. It looks delicious | almost | frame | My mouth is watering. It looks delicious.
+e29p2 | My mouth watering! | almost | frame | My mouth is watering!
+e30p1 | Hang on there! | almost | near | Hang in there!
+e30p2 | Dont give up! | try_again | synonym | Don't give up!
+e30p1 | Endure my friend. | almost | transfer | Hang in there my friend.
+e06p2 | Can you give me a hand? | almost | context | -
+e06p1 | Can you give me hand? This desks are heavy. | almost | near | Can you give me a hand? These desks are heavy.
+e06p1 | Can you throw me a hand? | almost | transfer | Can you give me a hand?
+e06p2 | Can I help you? | try_again | synonym | -
+e05p1 | Its in the tip of my tongue | almost | transfer | It's on the tip of my tongue.
+e05p2 | The song is on tip of my tongue but I can't remembered. | almost | frame | The song is on the tip of my tongue but I can't remember.
+e04p1 | Take you time, dont hurry | almost | near | Take your time, don't hurry.
+e04p2 | Take my time. | almost | context | -
+e07p1 | My bed! I am sorry. | almost | frame | My bad! I am sorry.
+e07p2 | Sorry guys, the fault is in me. | almost | transfer | Sorry guys, my bad.
+e09p1 | Break the ice | almost | alone | -
+e09p1 | We can play a game to break ice. | almost | near | We can play a game to break the ice.
+e09p2 | I will to tell a joke for break the ice. | correct | small_fix | I will tell a joke to break the ice.
+e02p1 | There is no worry | almost | transfer | No worries.
+e02p1 | No worrys my friend | almost | near | No worries my friend.
+e02p1 | Sorun değil, takma kafana | try_again | turkish | -
+e02p1 | asdfgh | try_again | missing | -
+e02p2 | You're welcome! | try_again | synonym | -
+e11p1 | Ben sinemaya once in a blue moon gidiyorum | almost | mixed | -
+e24p1 | I'm so happy, i am over the moon because my father buyed me a ticket. | correct | small_fix | I'm so happy, I am over the moon because my father bought me a ticket.
+e24p2 | My sister is over the moon, she very happy. | correct | small_fix | My sister is over the moon, she is very happy.
+e24p2 | My sister over the moon. | almost | frame | My sister is over the moon.
+e25p1 | I dont feel good, I am under the weather and I have a headache. | correct | small_fix | I don't feel good, I am under the weather and I have a headache.
+e25p2 | I am a bit under the weather teacher, I didn't slept well. | correct | small_fix | I am a bit under the weather teacher, I didn't sleep well.
+e11p2 | My cousin live in Ankara and I see him once in a blue moon. | correct | small_fix | My cousin lives in Ankara and I see him once in a blue moon.
+e11p1 | I can go once in a blue moon because I haven't time | correct | perfect | -
+e12p1 | Dont be scare, it's a piece of cake! | correct | small_fix | Don't be scared, it's a piece of cake!
+e12p2 | It was a peace of cake | almost | near | It was a piece of cake.
+e06p1 | Can you give a hand me please? | almost | frame | Can you give me a hand please?
+e06p2 | Do you want help? I can give you a hand. | correct | perfect | -
+e06p2 | I can give you a hand for the bags | almost | frame | I can give you a hand with the bags.
+e15p2 | It was raining cats and dogs mum, I waited the bus and I am very wet. | correct | small_fix | It was raining cats and dogs mum, I waited for the bus and I am very wet.
+e15p2 | Mum, I waited for the bus and it's raining cats and dogs! | correct | perfect | -
+e26p1 | I am fed up with this dog, I can't to sleep. | correct | small_fix | I am fed up with this dog, I can't sleep.
+e26p2 | Our wifi is very bad, I'm fed up with it, I couldn't did my homework. | correct | small_fix | Our wifi is very bad, I'm fed up with it, I couldn't do my homework.
+e16p2 | I don't know Zeynep. | try_again | synonym | -
+e16p2 | It does not ring a bell mum. | correct | perfect | -
+e16p1 | Who is she? It rings a bell but I am not sure | correct | perfect | -
+e17p2 | Your message maked my day! | almost | near | Your message made my day!
+e17p2 | You made my day, you are a best friend. | correct | perfect | -
+e20p2 | You are right, I could not agree more! | correct | perfect | -
+e21p2 | Speak of the devil! My aunt is calling us. | correct | perfect | -
+e22p1 | Its a small world! You are the cousin of my best friend. | correct | small_fix | It's a small world! You are the cousin of my best friend.
+e23p2 | Long time no see! How are you doing? | correct | perfect | -
+e29p1 | My mouth is watering, I want to eat it! | correct | perfect | -
+e29p1 | My mouth is watering now i am very hungry can i come | correct | perfect | -
+e30p2 | Hang in there, you have only one week! | correct | perfect | -
+e09p1 | We don't know each other so let's break the ice with a game. | correct | perfect | -
+e04p2 | Take your time, I am not hungry. We have much times. | correct | small_fix | Take your time, I am not hungry. We have much time.
+e02p1 | No worries, it is not a problem. I have a other book. | correct | small_fix | No worries, it is not a problem. I have another book.
+e07p1 | My bad, I thought you are in my team. | correct | perfect | -
+e05p1 | It's on the tip of my tongue but I can't remember it. | correct | perfect | -
+e02p1 | No worries my friend, water will dry. | correct | perfect | -
+e02p2 | No worries! Have fun in the museum, it's really nice. | correct | perfect | -
+e02p2 | No worries, you are welcome. | correct | perfect | -
+e04p1 | Hey calm down and take your time, nobody is waiting for you. | correct | perfect | -
+e04p1 | You should take your time while you are writing. | correct | perfect | -
+e04p2 | You can take your time, we aren't in a hurry. | correct | perfect | -
+e05p1 | I know this word but it's on the tip of my tongue right now! | correct | perfect | -
+e05p2 | What was the name of this song? It is on the tip of my tongue! | correct | perfect | -
+e06p1 | Hey Ali, could you give me a hand to move these desks? | correct | perfect | -
+e06p1 | Bro, can you lend me a hand? These are so heavy! | correct | perfect | -
+e06p2 | Would you like me to give you a hand with your bags? | correct | perfect | -
+e06p2 | Hello Mrs. Kaya, shall I give you a hand? | correct | perfect | -
+e06p2 | Do you need a hand, Ayşe teyze? | correct | perfect | -
+e07p1 | Oh sorry my bad, I didn't see him. | correct | perfect | -
+e07p2 | My bad guys, I sent the wrong photo, please delete it. | correct | perfect | -
+e09p1 | I want to play a game because we must break the ice. | correct | perfect | -
+e09p1 | This game will help us break the ice and make new friends. | correct | perfect | -
+e09p2 | I would play some music and tell jokes to break the ice. | correct | perfect | -
+e11p1 | I hate crowded places so I go to the cinema once in a blue moon. | correct | perfect | -
+e11p1 | Honestly, only once in a blue moon. | correct | perfect | -
+e11p2 | He lives in Germany, so we see each other once in a blue moon. | correct | perfect | -
+e12p1 | Riding a bike is a piece of cake, just try it! | correct | perfect | -
+e12p1 | Believe me, it's a piece of cake. You will learn it in one day. | correct | perfect | -
+e12p2 | Not at all, it was a piece of cake for me. | correct | perfect | -
+e12p2 | No, it was really a piece of cake. | correct | perfect | -
+e15p1 | Are you crazy? It's raining cats and dogs outside! | correct | perfect | -
+e15p1 | We can't go because it is raining cats and dogs. | correct | perfect | -
+e15p2 | It started raining cats and dogs when I was walking home. | correct | perfect | -
+e15p2 | It rained cats and dogs on the way home and I didn't have an umbrella. | correct | perfect | -
+e16p1 | Hmm, this name rings a bell but I can't remember who she is. | correct | perfect | -
+e16p2 | No mum, this name doesn't ring any bells. | correct | perfect | -
+e16p2 | Zeynep? No, it doesn't ring a bell at all. | correct | perfect | -
+e16p2 | I am sorry but her name did not ring a bell. | correct | perfect | -
+e17p1 | Thank you teacher, your words made my day. | correct | perfect | -
+e17p1 | I am very happy now, you really made my day! | correct | perfect | -
+e17p2 | Thank you so much, this message made my day! | correct | perfect | -
+e17p2 | You always make my day, thank you! | correct | perfect | -
+e20p1 | I couldn't agree more, we should eat healthy food. | correct | perfect | -
+e20p1 | You're right, I couldn't agree more with you! | correct | perfect | -
+e20p2 | I couldn't agree more because phones distract us. | correct | perfect | -
+e21p1 | Speak of the devil! Burak, your hair looks amazing! | correct | perfect | -
+e21p2 | Speak of the devil, my aunt is calling! | correct | perfect | -
+e22p1 | Really? What a small world! He is my best friend. | correct | perfect | -
+e22p2 | Oh hi! What are you doing here? It's such a small world! | correct | perfect | -
+e23p1 | Long time no see cousin, how have you been? | correct | perfect | -
+e23p2 | Hey! Long time, no see! You look so different. | correct | perfect | -
+e24p1 | I can't believe it, I'm over the moon right now! | correct | perfect | -
+e24p1 | I am over the moon about the concert ticket. | correct | perfect | -
+e24p2 | Mum, she won the competition and she is over the moon! | correct | perfect | -
+e24p2 | Elif is over the moon because she came first. | correct | perfect | -
+e25p1 | I'm feeling a bit under the weather so I can't go out today. | correct | perfect | -
+e25p1 | I woke up under the weather, let's meet tomorrow. | correct | perfect | -
+e25p2 | I feel under the weather today, can I go home? | correct | perfect | -
+e26p1 | I'm so fed up with my neighbour's dog because it barks every night. | correct | perfect | -
+e26p1 | I am fed up with this noise, I need to sleep! | correct | perfect | -
+e26p2 | I'm fed up with the internet, it disconnects every day. | correct | perfect | -
+e29p1 | Your mum is a great cook, my mouth is watering! | correct | perfect | -
+e29p1 | Oh my god, my mouth is watering. I want to eat mantı now. | correct | perfect | -
+e29p2 | The smell of the bread makes my mouth water. | correct | perfect | -
+e30p1 | Hang in there my friend, your arm will get better soon. | correct | perfect | -
+e30p2 | You can do it! Hang in there, only one week left. | correct | perfect | -
+e24p1 | I'm over the moon for the ticket, thanks mom! | correct | perfect | -
+e25p1 | I am little under the weather today | correct | small_fix | I am a little under the weather today.
+e26p2 | I fed up with this problem! | almost | frame | I'm fed up with this problem!
+e12p2 | It was piece of a cake | almost | transfer | It was a piece of cake.
+e15p1 | It is rain cats and dogs, we can't go | almost | frame | It is raining cats and dogs, we can't go.
+e16p2 | This name don't ring a bell | correct | small_fix | This name doesn't ring a bell.
+e22p2 | What small world! | almost | frame | What a small world!
+e30p1 | Hang in there! You will be good after six week. | correct | small_fix | Hang in there! You will be good after six weeks.
+e17p2 | I was sad but you make my day. | correct | perfect | -
+e06p1 | Give me hand please | almost | near | Give me a hand please.
+e09p2 | I tell a joke for breaking the ice | correct | perfect | -
+e20p2 | I couldn't be agree more | almost | near | I couldn't agree more.
+e23p2 | Long time not see! | almost | near | Long time no see!
+e05p2 | The name is top of my tongue | almost | transfer | The name is on the tip of my tongue.
+e06p1 | Can you give me a hand please? I cant carry this desks. | correct | small_fix | Can you give me a hand please? I can't carry these desks.
+e26p1 | I'm fed up from this dog, it don't stops. | almost | transfer | I'm fed up with this dog, it doesn't stop.

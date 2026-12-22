@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "categories": [
+    {"id": "daily",    "en": "Daily Expressions",      "tr": "Günlük ifadeler"},
+    {"id": "idioms",   "en": "Idioms",                 "tr": "Deyimler"},
+    {"id": "social",   "en": "Social Expressions",     "tr": "Sosyal ifadeler"},
+    {"id": "feelings", "en": "Feelings and Reactions", "tr": "Duygular ve tepkiler"}
+  ],
+  "expressions": [
+    {
+      "id": "e01",
+      "text": "I'm in seventh heaven.",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Çok mutluyum, havalara uçuyorum.",
+      "tr_equivalent": "Havalara uçmak",
+      "literal_tr": "Dokuz numaralı bulutun üstündeyim.",
+      "en_explanation": "You are extremely happy.",
+      "usage_note_tr": "Arkadaşlarla, günlük konuşmada kullanılır.",
+      "dialogue": [
+        {"speaker": "A", "text": "You passed the exam! How do you feel?"},
+        {"speaker": "B", "text": "I'm in seventh heaven!"}
+      ],
+      "quiz": {"question": "What does \"I'm in seventh heaven\" mean?", "options": ["I am very happy.", "I am very tired.", "I am in the sky."], "answer": 0},
+      "practice": [
+        {"id": "e01p1", "situation_tr": "Takımın şampiyon oldu.", "situation_en": "Your team won the championship."},
+        {"id": "e01p2", "situation_tr": "En sevdiğin şarkıcıyla tanıştın.", "situation_en": "You met your favourite singer."}
+      ],
+      "match": {
+        "patterns": ["\\bin (?:seventh|7th) heaven\\b"],
+        "positive": ["I'm in seventh heaven today!", "She was in seventh heaven after the match.", "We are in 7th heaven."],
+        "negative": ["There are seven stars in the sky.", "I'm in sixth heaven."]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e02",
+      "text": "It's a piece of cake.",
+      "category": "idioms",
+      "level": "A2",
+      "similarity": "different_image",
+      "tr_meaning": "Çok kolay.",
+      "tr_equivalent": "Çocuk oyuncağı",
+      "literal_tr": "Bir parça kek.",
+      "en_explanation": "Something is very easy.",
+      "usage_note_tr": "Her ortamda kullanılabilir, biraz samimidir.",
+      "dialogue": [
+        {"speaker": "A", "text": "Was the homework difficult?"},
+        {"speaker": "B", "text": "No, it was a piece of cake."}
+      ],
+      "quiz": {"question": "\"It's a piece of cake\" means…", "options": ["It is delicious.", "It is very easy.", "It is very hard.", "It is small."], "answer": 1},
+      "practice": [
+        {"id": "e02p1", "situation_tr": "Matematik sınavı çok kolaydı.", "situation_en": "The maths test was very easy."},
+        {"id": "e02p2", "situation_tr": "Arkadaşın bisiklete binmenin zor olup olmadığını soruyor.", "situation_en": "Your friend asks if riding a bike is hard."}
+      ],
+      "match": {
+        "patterns": ["\\ba piece of cake\\b"],
+        "positive": ["It's a piece of cake.", "The test was a piece of cake!", "For her, maths is a piece of cake."],
+        "negative": ["I ate two pieces of cake.", "It was a slice of cake."]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e03",
+      "text": "Break the ice.",
+      "category": "social",
+      "level": "B1",
+      "similarity": "direct",
+      "tr_meaning": "Buzları kırmak; tanışırken ortamı rahatlatmak.",
+      "tr_equivalent": "Buzları kırmak",
+      "literal_tr": "Buzu kır.",
+      "en_explanation": "To make people feel relaxed when they meet for the first time.",
+      "usage_note_tr": "Yeni tanışılan ortamlarda kullanılır.",
+      "dialogue": [
+        {"speaker": "A", "text": "Nobody is talking at the party."},
+        {"speaker": "B", "text": "Let's play a game to break the ice."}
+      ],
+      "quiz": {"question": "When do you \"break the ice\"?", "options": ["When it is cold.", "When you meet new people.", "When you are angry."], "answer": 1},
+      "practice": [
+        {"id": "e03p1", "situation_tr": "Sınıfa yeni bir öğrenci geldi.", "situation_en": "A new student joined your class."},
+        {"id": "e03p2", "situation_tr": "Kampta kimseyi tanımıyorsun.", "situation_en": "You don't know anyone at the camp."}
+      ],
+      "match": {
+        "patterns": ["\\b(?:break|breaks|broke|broken|breaking) the ice\\b"],
+        "positive": ["He told a joke to break the ice.", "She broke the ice with a smile.", "Breaking the ice is not easy."],
+        "negative": ["The ice broke.", "He broke the glass."]
+      },
+      "group": "hidden",
+      "verified": false
+    },
+    {
+      "id": "e04",
+      "text": "I'm all ears.",
+      "category": "social",
+      "level": "A2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Seni can kulağıyla dinliyorum.",
+      "tr_equivalent": null,
+      "literal_tr": "Ben tamamen kulağım.",
+      "en_explanation": "I am listening carefully.",
+      "usage_note_tr": "Birisi bir şey anlatmak istediğinde söylenir.",
+      "dialogue": [
+        {"speaker": "A", "text": "Can I tell you a secret?"},
+        {"speaker": "B", "text": "Sure, I'm all ears."}
+      ],
+      "quiz": {"question": "\"I'm all ears\" means…", "options": ["I have big ears.", "I am listening.", "I can't hear you."], "answer": 1},
+      "practice": [
+        {"id": "e04p1", "situation_tr": "Arkadaşın sana bir haber vermek istiyor.", "situation_en": "Your friend wants to tell you some news."},
+        {"id": "e04p2", "situation_tr": "Öğretmenin bir plan anlatacak.", "situation_en": "Your teacher is going to explain a plan."}
+      ],
+      "match": {
+        "patterns": ["\\ball ears\\b"],
+        "positive": ["I'm all ears.", "Go on, we're all ears!", "She was all ears."],
+        "negative": ["I have two ears.", "All my ears hurt."]
+      },
+      "group": null,
+      "verified": false
+    }
+  ]
+}

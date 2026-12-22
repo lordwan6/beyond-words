@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sample": true,
+  "note": "Sample test with made-up questions. It only shows the file format; it is not the test used in the study.",
+  "instructions_tr": {
+    "part_a": "Her soruda ifadenin anlamını seç.",
+    "part_b": "Durumu oku ve İngilizce bir cümle yaz."
+  },
+  "part_a": [
+    {
+      "id": "ta01",
+      "expression_id": "e12",
+      "question": "\"A piece of cake\" means something is…",
+      "options": ["very easy", "tasty", "expensive", "boring"],
+      "answer": 0
+    },
+    {
+      "id": "ta02",
+      "expression_id": "e09",
+      "question": "To \"break the ice\" means to…",
+      "options": ["make ice", "be cold", "make people relaxed", "break a window"],
+      "answer": 2
+    },
+    {
+      "id": "ta03",
+      "expression_id": "e24",
+      "question": "Ali says \"I'm over the moon\". How does he feel?",
+      "options": ["Sad", "Very happy", "Sleepy", "Angry"],
+      "answer": 1
+    },
+    {
+      "id": "ta04",
+      "expression_id": "e30",
+      "question": "You say \"Hang in there!\" to tell somebody to…",
+      "options": ["hold a rope", "go home", "be quiet", "keep trying"],
+      "answer": 3
+    }
+  ],
+  "part_b": [
+    {
+      "id": "tb01",
+      "expression_id": "e12",
+      "situation_tr": "Ödev çok kolaydı.",
+      "situation_en": "The homework was very easy.",
+      "rater_note": "Must mean easy.",
+      "in_test": true
+    },
+    {
+      "id": "tb02",
+      "expression_id": "e24",
+      "situation_tr": "Kaybolan kedin eve döndü.",
+      "situation_en": "Your lost cat came back home.",
+      "rater_note": "Must show great happiness.",
+      "in_test": true
+    },
+    {
+      "id": "tb03",
+      "expression_id": "e30",
+      "situation_tr": "Arkadaşın uzun bir yürüyüşün ortasında çok yoruldu.",
+      "situation_en": "Your friend is very tired in the middle of a long walk.",
+      "rater_note": "Must encourage the friend.",
+      "in_test": false
+    }
+  ]
+}

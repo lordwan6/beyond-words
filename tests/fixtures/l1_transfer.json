@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "t01",
+      "severity": "error",
+      "patterns": ["\\b(?:i|you|we|they) am agree\\b", "\\b(?:i'm|am|is|are) agree\\b"],
+      "wrong": "I am agree with you.",
+      "tr_source": "Sana katılıyorum.",
+      "correct": "I agree with you.",
+      "explanation_tr": "\"agree\" bir fiildir; önüne \"am\" gelmez.",
+      "expression_id": null,
+      "positive": ["I am agree with you.", "We are agree."],
+      "negative": ["I agree with you.", "Are you agreeing?"]
+    },
+    {
+      "id": "t02",
+      "severity": "error",
+      "patterns": ["\\bchild(?:'s|ren's)? toy\\b"],
+      "wrong": "The exam was a child toy.",
+      "tr_source": "Sınav çocuk oyuncağıydı.",
+      "correct": "The exam was a piece of cake.",
+      "explanation_tr": "\"Çocuk oyuncağı\" İngilizcede \"a piece of cake\" olur.",
+      "expression_id": "e02",
+      "positive": ["The exam was a child toy.", "It is a children's toy for me."],
+      "negative": ["The exam was easy.", "It was a piece of cake."]
+    },
+    {
+      "id": "t03",
+      "severity": "warning",
+      "patterns": ["\\bmak(?:e|es|ing) a party\\b", "\\bmade a party\\b"],
+      "wrong": "We made a party yesterday.",
+      "tr_source": "Dün parti yaptık.",
+      "correct": "We had a party yesterday.",
+      "explanation_tr": "İngilizcede parti \"make\" ile değil, \"have\" veya \"throw\" ile kullanılır.",
+      "expression_id": null,
+      "positive": ["We made a party yesterday.", "Let's make a party!"],
+      "negative": ["We had a party yesterday.", "They threw a party."]
+    }
+  ]
+}

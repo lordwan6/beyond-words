@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "t01",
+      "severity": "error",
+      "patterns": [
+        "\\bma(?:ke|kes|de|king) (?:a |the |some )?photos?\\b"
+      ],
+      "wrong": "I made a photo of the sea.",
+      "tr_source": "Denizin fotoğrafını yaptım.",
+      "correct": "I took a photo of the sea.",
+      "explanation_tr": "İngilizcede fotoğraf 'yapılmaz', 'take a photo' denir.",
+      "expression_id": null,
+      "positive": [
+        "Can you make a photo of us?",
+        "She is making photos at the party."
+      ],
+      "negative": [
+        "Can you take a photo of us?",
+        "We made a cake."
+      ]
+    },
+    {
+      "id": "t02",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:i|we|they|you)(?: am| are|'m|'re) agree\\b",
+        "\\b(?:he|she)(?: is|'s) agree\\b"
+      ],
+      "wrong": "I am agree with you.",
+      "tr_source": "Sana katılıyorum.",
+      "correct": "I agree with you.",
+      "explanation_tr": "'agree' bir fiildir; önüne 'am/is/are' gelmez.",
+      "expression_id": null,
+      "positive": [
+        "I am agree with you.",
+        "She’s agree with me."
+      ],
+      "negative": [
+        "I agree with you.",
+        "We are in agreement."
+      ]
+    },
+    {
+      "id": "t03",
+      "severity": "warning",
+      "patterns": [
+        "\\bi(?: am|'m) boring\\b"
+      ],
+      "wrong": "I am boring in this lesson.",
+      "tr_source": "Bu derste sıkılıyorum.",
+      "correct": "I am bored in this lesson.",
+      "explanation_tr": "'boring' sıkıcı demektir; sıkıldığını söylemek için 'bored' kullan.",
+      "expression_id": "e01",
+      "positive": [
+        "I am boring in this lesson.",
+        "I'm boring today."
+      ],
+      "negative": [
+        "I am bored.",
+        "This film is boring."
+      ]
+    }
+  ]
+}

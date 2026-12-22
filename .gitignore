@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Firebase
+.firebase/
+.firebaserc
+firebase-debug*.log
+firestore-debug*.log
+ui-debug*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and local settings
+.env
+.env.*
+*.local
+serviceAccount*.json
+*-adminsdk-*.json
+
+# Research data: never publish
+events-*.csv
+rating_*.csv
+reviews-*.csv
+bw-cihaz-*.csv
+
+# Tools, logs and caches
+.vscode/
+.idea/
+*.log
+.cache/
+coverage/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,611 @@
+{
+  "version": 1,
+  "instructions_tr": {
+    "part_a": "Her ifade için doğru anlamı seç.",
+    "part_b": "Her durumda ne söyleyeceğini İngilizce yaz."
+  },
+  "part_a": [
+    {
+      "id": "ta01",
+      "expression_id": "e01",
+      "question": "Which meaning fits 'red fox' best? (test 01)",
+      "options": [
+        "test meaning 01-0",
+        "test meaning 01-1",
+        "test meaning 01-2",
+        "test meaning 01-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta02",
+      "expression_id": "e02",
+      "question": "Which meaning fits 'blue fox' best? (test 02)",
+      "options": [
+        "test meaning 02-0",
+        "test meaning 02-1",
+        "test meaning 02-2",
+        "test meaning 02-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta03",
+      "expression_id": "e03",
+      "question": "Which meaning fits 'green fox' best? (test 03)",
+      "options": [
+        "test meaning 03-0",
+        "test meaning 03-1",
+        "test meaning 03-2",
+        "test meaning 03-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta04",
+      "expression_id": "e04",
+      "question": "Which meaning fits 'yellow fox' best? (test 04)",
+      "options": [
+        "test meaning 04-0",
+        "test meaning 04-1",
+        "test meaning 04-2",
+        "test meaning 04-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta05",
+      "expression_id": "e05",
+      "question": "Which meaning fits 'purple fox' best? (test 05)",
+      "options": [
+        "test meaning 05-0",
+        "test meaning 05-1",
+        "test meaning 05-2",
+        "test meaning 05-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta06",
+      "expression_id": "e06",
+      "question": "Which meaning fits 'orange fox' best? (test 06)",
+      "options": [
+        "test meaning 06-0",
+        "test meaning 06-1",
+        "test meaning 06-2",
+        "test meaning 06-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta07",
+      "expression_id": "e07",
+      "question": "Which meaning fits 'pink fox' best? (test 07)",
+      "options": [
+        "test meaning 07-0",
+        "test meaning 07-1",
+        "test meaning 07-2",
+        "test meaning 07-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta08",
+      "expression_id": "e08",
+      "question": "Which meaning fits 'brown fox' best? (test 08)",
+      "options": [
+        "test meaning 08-0",
+        "test meaning 08-1",
+        "test meaning 08-2",
+        "test meaning 08-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta09",
+      "expression_id": "e09",
+      "question": "Which meaning fits 'silver fox' best? (test 09)",
+      "options": [
+        "test meaning 09-0",
+        "test meaning 09-1",
+        "test meaning 09-2",
+        "test meaning 09-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta10",
+      "expression_id": "e10",
+      "question": "Which meaning fits 'golden fox' best? (test 10)",
+      "options": [
+        "test meaning 10-0",
+        "test meaning 10-1",
+        "test meaning 10-2",
+        "test meaning 10-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta11",
+      "expression_id": "e11",
+      "question": "Which meaning fits 'red cat' best? (test 11)",
+      "options": [
+        "test meaning 11-0",
+        "test meaning 11-1",
+        "test meaning 11-2",
+        "test meaning 11-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta12",
+      "expression_id": "e12",
+      "question": "Which meaning fits 'blue cat' best? (test 12)",
+      "options": [
+        "test meaning 12-0",
+        "test meaning 12-1",
+        "test meaning 12-2",
+        "test meaning 12-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta13",
+      "expression_id": "e13",
+      "question": "Which meaning fits 'green cat' best? (test 13)",
+      "options": [
+        "test meaning 13-0",
+        "test meaning 13-1",
+        "test meaning 13-2",
+        "test meaning 13-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta14",
+      "expression_id": "e14",
+      "question": "Which meaning fits 'yellow cat' best? (test 14)",
+      "options": [
+        "test meaning 14-0",
+        "test meaning 14-1",
+        "test meaning 14-2",
+        "test meaning 14-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta15",
+      "expression_id": "e15",
+      "question": "Which meaning fits 'purple cat' best? (test 15)",
+      "options": [
+        "test meaning 15-0",
+        "test meaning 15-1",
+        "test meaning 15-2",
+        "test meaning 15-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta16",
+      "expression_id": "e16",
+      "question": "Which meaning fits 'orange cat' best? (test 16)",
+      "options": [
+        "test meaning 16-0",
+        "test meaning 16-1",
+        "test meaning 16-2",
+        "test meaning 16-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta17",
+      "expression_id": "e17",
+      "question": "Which meaning fits 'pink cat' best? (test 17)",
+      "options": [
+        "test meaning 17-0",
+        "test meaning 17-1",
+        "test meaning 17-2",
+        "test meaning 17-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta18",
+      "expression_id": "e18",
+      "question": "Which meaning fits 'brown cat' best? (test 18)",
+      "options": [
+        "test meaning 18-0",
+        "test meaning 18-1",
+        "test meaning 18-2",
+        "test meaning 18-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta19",
+      "expression_id": "e19",
+      "question": "Which meaning fits 'silver cat' best? (test 19)",
+      "options": [
+        "test meaning 19-0",
+        "test meaning 19-1",
+        "test meaning 19-2",
+        "test meaning 19-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta20",
+      "expression_id": "e20",
+      "question": "Which meaning fits 'golden cat' best? (test 20)",
+      "options": [
+        "test meaning 20-0",
+        "test meaning 20-1",
+        "test meaning 20-2",
+        "test meaning 20-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta21",
+      "expression_id": "e21",
+      "question": "Which meaning fits 'red owl' best? (test 21)",
+      "options": [
+        "test meaning 21-0",
+        "test meaning 21-1",
+        "test meaning 21-2",
+        "test meaning 21-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta22",
+      "expression_id": "e22",
+      "question": "Which meaning fits 'blue owl' best? (test 22)",
+      "options": [
+        "test meaning 22-0",
+        "test meaning 22-1",
+        "test meaning 22-2",
+        "test meaning 22-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta23",
+      "expression_id": "e23",
+      "question": "Which meaning fits 'green owl' best? (test 23)",
+      "options": [
+        "test meaning 23-0",
+        "test meaning 23-1",
+        "test meaning 23-2",
+        "test meaning 23-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta24",
+      "expression_id": "e24",
+      "question": "Which meaning fits 'yellow owl' best? (test 24)",
+      "options": [
+        "test meaning 24-0",
+        "test meaning 24-1",
+        "test meaning 24-2",
+        "test meaning 24-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta25",
+      "expression_id": "e25",
+      "question": "Which meaning fits 'purple owl' best? (test 25)",
+      "options": [
+        "test meaning 25-0",
+        "test meaning 25-1",
+        "test meaning 25-2",
+        "test meaning 25-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta26",
+      "expression_id": "e26",
+      "question": "Which meaning fits 'orange owl' best? (test 26)",
+      "options": [
+        "test meaning 26-0",
+        "test meaning 26-1",
+        "test meaning 26-2",
+        "test meaning 26-3"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "ta27",
+      "expression_id": "e27",
+      "question": "Which meaning fits 'pink owl' best? (test 27)",
+      "options": [
+        "test meaning 27-0",
+        "test meaning 27-1",
+        "test meaning 27-2",
+        "test meaning 27-3"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "ta28",
+      "expression_id": "e28",
+      "question": "Which meaning fits 'brown owl' best? (test 28)",
+      "options": [
+        "test meaning 28-0",
+        "test meaning 28-1",
+        "test meaning 28-2",
+        "test meaning 28-3"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "ta29",
+      "expression_id": "e29",
+      "question": "Which meaning fits 'silver owl' best? (test 29)",
+      "options": [
+        "test meaning 29-0",
+        "test meaning 29-1",
+        "test meaning 29-2",
+        "test meaning 29-3"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "ta30",
+      "expression_id": "e30",
+      "question": "Which meaning fits 'golden owl' best? (test 30)",
+      "options": [
+        "test meaning 30-0",
+        "test meaning 30-1",
+        "test meaning 30-2",
+        "test meaning 30-3"
+      ],
+      "answer": 1
+    }
+  ],
+  "part_b": [
+    {
+      "id": "tb01",
+      "expression_id": "e01",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 01).",
+      "situation_en": "A friend asks what you saw in the park (test situation 01).",
+      "rater_note": "Hedef ifade: 'red fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb02",
+      "expression_id": "e02",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 02).",
+      "situation_en": "A friend asks what you saw in the park (test situation 02).",
+      "rater_note": "Hedef ifade: 'blue fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb03",
+      "expression_id": "e03",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 03).",
+      "situation_en": "A friend asks what you saw in the park (test situation 03).",
+      "rater_note": "Hedef ifade: 'green fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb04",
+      "expression_id": "e04",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 04).",
+      "situation_en": "A friend asks what you saw in the park (test situation 04).",
+      "rater_note": "Hedef ifade: 'yellow fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb05",
+      "expression_id": "e05",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 05).",
+      "situation_en": "A friend asks what you saw in the park (test situation 05).",
+      "rater_note": "Hedef ifade: 'purple fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb06",
+      "expression_id": "e06",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 06).",
+      "situation_en": "A friend asks what you saw in the park (test situation 06).",
+      "rater_note": "Hedef ifade: 'orange fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb07",
+      "expression_id": "e07",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 07).",
+      "situation_en": "A friend asks what you saw in the park (test situation 07).",
+      "rater_note": "Hedef ifade: 'pink fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb08",
+      "expression_id": "e08",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 08).",
+      "situation_en": "A friend asks what you saw in the park (test situation 08).",
+      "rater_note": "Hedef ifade: 'brown fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb09",
+      "expression_id": "e09",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 09).",
+      "situation_en": "A friend asks what you saw in the park (test situation 09).",
+      "rater_note": "Hedef ifade: 'silver fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb10",
+      "expression_id": "e10",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 10).",
+      "situation_en": "A friend asks what you saw in the park (test situation 10).",
+      "rater_note": "Hedef ifade: 'golden fox' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb11",
+      "expression_id": "e11",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 11).",
+      "situation_en": "A friend asks what you saw in the park (test situation 11).",
+      "rater_note": "Hedef ifade: 'red cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb12",
+      "expression_id": "e12",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 12).",
+      "situation_en": "A friend asks what you saw in the park (test situation 12).",
+      "rater_note": "Hedef ifade: 'blue cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb13",
+      "expression_id": "e13",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 13).",
+      "situation_en": "A friend asks what you saw in the park (test situation 13).",
+      "rater_note": "Hedef ifade: 'green cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb14",
+      "expression_id": "e14",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 14).",
+      "situation_en": "A friend asks what you saw in the park (test situation 14).",
+      "rater_note": "Hedef ifade: 'yellow cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb15",
+      "expression_id": "e15",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 15).",
+      "situation_en": "A friend asks what you saw in the park (test situation 15).",
+      "rater_note": "Hedef ifade: 'purple cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb16",
+      "expression_id": "e16",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 16).",
+      "situation_en": "A friend asks what you saw in the park (test situation 16).",
+      "rater_note": "Hedef ifade: 'orange cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb17",
+      "expression_id": "e17",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 17).",
+      "situation_en": "A friend asks what you saw in the park (test situation 17).",
+      "rater_note": "Hedef ifade: 'pink cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb18",
+      "expression_id": "e18",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 18).",
+      "situation_en": "A friend asks what you saw in the park (test situation 18).",
+      "rater_note": "Hedef ifade: 'brown cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb19",
+      "expression_id": "e19",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 19).",
+      "situation_en": "A friend asks what you saw in the park (test situation 19).",
+      "rater_note": "Hedef ifade: 'silver cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb20",
+      "expression_id": "e20",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 20).",
+      "situation_en": "A friend asks what you saw in the park (test situation 20).",
+      "rater_note": "Hedef ifade: 'golden cat' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb21",
+      "expression_id": "e21",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 21).",
+      "situation_en": "A friend asks what you saw in the park (test situation 21).",
+      "rater_note": "Hedef ifade: 'red owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb22",
+      "expression_id": "e22",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 22).",
+      "situation_en": "A friend asks what you saw in the park (test situation 22).",
+      "rater_note": "Hedef ifade: 'blue owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb23",
+      "expression_id": "e23",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 23).",
+      "situation_en": "A friend asks what you saw in the park (test situation 23).",
+      "rater_note": "Hedef ifade: 'green owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb24",
+      "expression_id": "e24",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 24).",
+      "situation_en": "A friend asks what you saw in the park (test situation 24).",
+      "rater_note": "Hedef ifade: 'yellow owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb25",
+      "expression_id": "e25",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 25).",
+      "situation_en": "A friend asks what you saw in the park (test situation 25).",
+      "rater_note": "Hedef ifade: 'purple owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb26",
+      "expression_id": "e26",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 26).",
+      "situation_en": "A friend asks what you saw in the park (test situation 26).",
+      "rater_note": "Hedef ifade: 'orange owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb27",
+      "expression_id": "e27",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 27).",
+      "situation_en": "A friend asks what you saw in the park (test situation 27).",
+      "rater_note": "Hedef ifade: 'pink owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb28",
+      "expression_id": "e28",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 28).",
+      "situation_en": "A friend asks what you saw in the park (test situation 28).",
+      "rater_note": "Hedef ifade: 'brown owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb29",
+      "expression_id": "e29",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 29).",
+      "situation_en": "A friend asks what you saw in the park (test situation 29).",
+      "rater_note": "Hedef ifade: 'silver owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    },
+    {
+      "id": "tb30",
+      "expression_id": "e30",
+      "situation_tr": "Bir arkadaşın parkta ne gördüğünü soruyor (test durumu 30).",
+      "situation_en": "A friend asks what you saw in the park (test situation 30).",
+      "rater_note": "Hedef ifade: 'golden owl' doğru bağlamda kullanılmalı.",
+      "in_test": false
+    }
+  ]
+}

@@ -1,0 +1,1130 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "t02",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:you|it|that|this|he|she|they|we)\\s+(?:really\\s+|just\\s+|totally\\s+)?(?:did|do|does|have\\s+done|has\\s+done)\\s+(?:my|our|his|her|their)\\s+(?:whole\\s+)?day(?:\\s*[.,!?;:)]|\\s*$|\\s+(?:with|by|when|so|again|today|thanks|thank|teacher|mum|mom|dad|guys|my|bro)\\b)"
+      ],
+      "wrong": "Thank you for the gift, you did my day!",
+      "tr_source": "Hediye için teşekkürler, günümü güzelleştirdin (günümü yaptın)!",
+      "correct": "Thank you for the gift, you made my day!",
+      "explanation_tr": "Türkçedeki “yapmak” fiilini “do” ile çevirdin. Bu kalıpta İngilizcede “make” kullanılır: “You made my day!”",
+      "expression_id": "e17",
+      "positive": [
+        "You did my day!",
+        "It really did my day, thanks.",
+        "Wow, you did my whole day!"
+      ],
+      "negative": [
+        "You made my day!",
+        "How did your day go?",
+        "We did our day trip to the museum on Monday."
+      ],
+      "fix": [
+        [
+          "\\b(?:have done|has done|did|do|does) (my|our|his|her|their) (whole )?day\\b",
+          "made $1 $2day"
+        ]
+      ]
+    },
+    {
+      "id": "t03",
+      "severity": "error",
+      "patterns": [
+        "(?:'s|\\b(?:is|was|be|were|are))\\s+(?:(?:really|just|so|like)\\s+)*(?:a\\s+)?piece\\s+of\\s+a\\s+cake\\b",
+        "(?:^|[.!?]\\s+)(?:a\\s+)?piece\\s+of\\s+a\\s+cake\\s*(?:[.!]|$)"
+      ],
+      "wrong": "The exam was a piece of a cake.",
+      "tr_source": "Sınav çok kolaydı (bir parça kek gibiydi).",
+      "correct": "The exam was a piece of cake.",
+      "explanation_tr": "Türkçede “bir parça kek” derken “cake” önüne de “a” ekledin. Deyim sabittir: “a piece of cake” — “cake” önünde “a” yok.",
+      "expression_id": "e12",
+      "positive": [
+        "The exam was a piece of a cake.",
+        "It's piece of a cake!",
+        "Piece of a cake!"
+      ],
+      "negative": [
+        "The exam was a piece of cake.",
+        "Can I have a piece of the cake you made?",
+        "She ate a piece of cake."
+      ],
+      "fix": [
+        [
+          "\\b(?:a )?piece of a cake\\b",
+          "a piece of cake"
+        ]
+      ]
+    },
+    {
+      "id": "t05",
+      "severity": "error",
+      "patterns": [
+        "\\bonce\\s+a\\s+blue\\s+moon\\b",
+        "\\bonce\\s+in\\s+blue\\s+moon\\b",
+        "\\bonce\\s+in\\s+the\\s+blue\\s+moon\\b"
+      ],
+      "wrong": "I eat chocolate once a blue moon.",
+      "tr_source": "Kırk yılda bir çikolata yerim.",
+      "correct": "I eat chocolate once in a blue moon.",
+      "explanation_tr": "Türkçede “a / the” gibi tanımlıklar olmadığı için “in a” kısmını atladın ya da değiştirdin. Kalıp sabittir: “once in a blue moon”.",
+      "expression_id": "e11",
+      "positive": [
+        "I see him once a blue moon.",
+        "She calls me once in blue moon.",
+        "We go there once in the blue moon."
+      ],
+      "negative": [
+        "I see him once in a blue moon.",
+        "I see him once a week.",
+        "The moon looked blue."
+      ],
+      "fix": [
+        [
+          "\\bonce (?:a|in blue|in the blue|a blue)(?: blue)? moon\\b",
+          "once in a blue moon"
+        ]
+      ]
+    },
+    {
+      "id": "t06",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:take|takes|took|taking)\\s+(?:your|my|his|her|our|their)\\s+times(?:\\s*[.,!?;:]|\\s*$|\\s+(?:please|with|and|there's|don't|no|to|because)\\b)"
+      ],
+      "wrong": "Take your times, there's no rush.",
+      "tr_source": "Acele etme, zamanını al.",
+      "correct": "Take your time, there's no rush.",
+      "explanation_tr": "Bu anlamda “time” sayılamayan bir isimdir ve çoğul eki (-s) almaz. Türkçede de “zamanlarını al” demeyiz; doğrusu: “Take your time.”",
+      "expression_id": "e04",
+      "positive": [
+        "Take your times, please.",
+        "She took her times with the test.",
+        "Don't hurry, take your times!"
+      ],
+      "negative": [
+        "Take your time, please.",
+        "Take your times tables book to class.",
+        "We had good times together."
+      ],
+      "fix": [
+        [
+          "\\b(take|takes|took|taking) (your|my|his|her|our|their) times\\b",
+          "$1 $2 time"
+        ]
+      ]
+    },
+    {
+      "id": "t09",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:break|breaks|broke|broken|breaking)\\s+(?:the\\s+)?ices\\b"
+      ],
+      "wrong": "We played a game to break the ices.",
+      "tr_source": "Buzları kırmak için bir oyun oynadık.",
+      "correct": "We played a game to break the ice.",
+      "explanation_tr": "Türkçede “buzları” çoğul olduğu için “ices” yazdın. İngilizcede “ice” sayılamaz ve deyim tekildir: “break the ice”.",
+      "expression_id": "e09",
+      "positive": [
+        "Let's break the ices!",
+        "She broke the ices with a joke.",
+        "Breaking ices is not easy for me."
+      ],
+      "negative": [
+        "Let's break the ice!",
+        "The ice broke under his feet.",
+        "We need more ice cubes."
+      ],
+      "fix": [
+        [
+          "\\b(break|breaks|broke|broken|breaking) (?:the )?ices\\b",
+          "$1 the ice"
+        ]
+      ]
+    },
+    {
+      "id": "t11",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:throw|throws|threw|thrown|throwing)\\s+(?:me|us|him|her|them|you)\\s+a\\s+hand\\b",
+        "\\b(?:throw|throws|threw|thrown|throwing)\\s+a\\s+hand(?:\\s*[.,!?]|\\s*$|\\s+(?:to|for|with)\\s+)"
+      ],
+      "wrong": "Can you throw me a hand with these boxes?",
+      "tr_source": "Şu kutulara bir el atar mısın?",
+      "correct": "Can you give me a hand with these boxes?",
+      "explanation_tr": "Türkçedeki “el atmak” kalıbındaki “atmak” fiilini “throw” diye çevirdin. İngilizcede yardım istemek için “give me a hand” ya da “lend me a hand” denir.",
+      "expression_id": "e06",
+      "positive": [
+        "Can you throw me a hand?",
+        "He threw me a hand with my homework.",
+        "Please throw a hand!"
+      ],
+      "negative": [
+        "Can you give me a hand?",
+        "Throw me the ball!",
+        "She threw her hands in the air."
+      ],
+      "fix": [
+        [
+          "\\bthrow(?:ing)? (me|us|him|her|them|you) a hand\\b",
+          "give $1 a hand"
+        ],
+        [
+          "\\bthrew (me|us|him|her|them|you) a hand\\b",
+          "gave $1 a hand"
+        ],
+        [
+          "\\bthrow a hand\\b",
+          "give me a hand"
+        ]
+      ]
+    },
+    {
+      "id": "t12",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:comes|came|coming|come)\\s+(?:to\\s+me\\s+|very\\s+|so\\s+|a\\s+bit\\s+|really\\s+)?familiar\\b"
+      ],
+      "wrong": "Your face comes familiar to me.",
+      "tr_source": "Yüzün bana tanıdık geliyor.",
+      "correct": "Your face looks familiar. / Your face rings a bell.",
+      "explanation_tr": "Türkçedeki “tanıdık gelmek” kalıbını “come familiar” diye çevirdin. İngilizcede “look / sound familiar” ya da “ring a bell” denir.",
+      "expression_id": "e16",
+      "positive": [
+        "Your face comes familiar to me.",
+        "This song came very familiar.",
+        "The name is coming familiar."
+      ],
+      "negative": [
+        "Your face looks familiar.",
+        "That name rings a bell.",
+        "You will soon become familiar with the app."
+      ]
+    },
+    {
+      "id": "t14",
+      "severity": "error",
+      "patterns": [
+        "\\bhealth\\s+(?:to|for|in)\\s+(?:your|ur)\\s+hands?\\b"
+      ],
+      "wrong": "Health to your hands, Mom!",
+      "tr_source": "Elinize sağlık, anne!",
+      "correct": "This is delicious, thank you, Mom!",
+      "explanation_tr": "“Elinize sağlık” İngilizcede birebir söylenmez; kelimesi kelimesine çevirince anlamsız olur. Yemek için “This is delicious, thank you!”, bir iş için “Thanks, great job!” de.",
+      "expression_id": null,
+      "positive": [
+        "Health to your hands, Mom!",
+        "Thanks for dinner, health for your hands.",
+        "Health to your hand, it was delicious."
+      ],
+      "negative": [
+        "This is delicious, thank you!",
+        "Wash your hands for your health.",
+        "Health is very important."
+      ]
+    },
+    {
+      "id": "t15",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:let|may)\\s+it\\s+be\\s+(?:past|passed)\\b"
+      ],
+      "wrong": "I heard you broke your arm. Let it be past!",
+      "tr_source": "Kolunu kırmışsın, geçmiş olsun!",
+      "correct": "I heard you broke your arm. Get well soon! / I'm sorry to hear that.",
+      "explanation_tr": "“Geçmiş olsun” kalıbını kelimesi kelimesine çevirdin. İngilizcede hastalık için “Get well soon!”, kötü bir olay için “I'm sorry to hear that.” denir.",
+      "expression_id": null,
+      "positive": [
+        "Let it be past, my friend!",
+        "Oh no, may it be past!",
+        "You are ill? Let it be passed."
+      ],
+      "negative": [
+        "Get well soon!",
+        "Let it be, it doesn't matter.",
+        "Let's not talk about the past."
+      ]
+    },
+    {
+      "id": "t16",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:eat|eats|ate|eaten|eating)\\s+(?:my|your|his|her|our|their)\\s+(?:own\\s+)?heads?\\b"
+      ],
+      "wrong": "This exam is so hard, I ate my head!",
+      "tr_source": "Bu sınav çok zor, kafayı yedim!",
+      "correct": "This exam is so hard, I'm going crazy!",
+      "explanation_tr": "“Kafayı yemek” bir Türkçe deyim; İngilizceye çevirince “kendi kafamı yedim” gibi korkunç bir anlam çıkıyor. Doğrusu: “I'm going crazy!” ya da “It's driving me crazy!”",
+      "expression_id": null,
+      "positive": [
+        "I ate my head because of this homework.",
+        "My sister is eating her head over the exam.",
+        "You will eat your head!"
+      ],
+      "negative": [
+        "I'm going crazy!",
+        "I hit my head on the door.",
+        "I ate my sandwich quickly."
+      ]
+    },
+    {
+      "id": "t17",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:let|may)\\s+it\\s+come\\s+(?:easy|easily)\\b"
+      ],
+      "wrong": "Hello, let it come easy!",
+      "tr_source": "Merhaba, kolay gelsin!",
+      "correct": "Hi! Good luck with your work! / Have a nice day!",
+      "explanation_tr": "“Kolay gelsin” İngilizcede kullanılan bir kalıp değil; çevirince anlamsız olur. Çalışan birine “Good luck with your work!” ya da sadece “Hi, have a nice day!” diyebilirsin.",
+      "expression_id": null,
+      "positive": [
+        "Let it come easy, Dad!",
+        "Hi teacher, may it come easy.",
+        "Good morning, let it come easily!"
+      ],
+      "negative": [
+        "Good luck with your work!",
+        "Money doesn't come easy.",
+        "Let it come to you."
+      ]
+    },
+    {
+      "id": "t18",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:i'm|i\\s+am|we're|we\\s+are|you're|you\\s+are|he's|she's|he\\s+is|she\\s+is|they're|they\\s+are)\\s+(?:totally\\s+|completely\\s+|really\\s+|not\\s+|so\\s+|fully\\s+|absolutely\\s+)?agree\\b",
+        "\\b(?:are|is|am)\\s+(?:you|we|they|he|she|i)\\s+agree\\b"
+      ],
+      "wrong": "I am agree with you.",
+      "tr_source": "Sana katılıyorum. / Aynı fikirdeyim.",
+      "correct": "I agree with you.",
+      "explanation_tr": "“Aynı fikirdeyim” gibi düşündüğün için “am” ekledin. “agree” bir fiildir, “am / is / are” almaz: “I agree.” Olumsuzu: “I don't agree.”",
+      "expression_id": null,
+      "positive": [
+        "I am agree with you.",
+        "I'm not agree with this idea.",
+        "Are you agree with me?"
+      ],
+      "negative": [
+        "I agree with you.",
+        "I couldn't agree more.",
+        "We are all agreed on the plan."
+      ],
+      "fix": [
+        [
+          "\\b(i|we|you|they)(?:'m|'re| am| are) (totally |completely |really |so |fully |absolutely )?agree\\b",
+          "$1 $2agree"
+        ],
+        [
+          "\\b(i|we|you|they)(?:'m|'re| am| are) not agree\\b",
+          "$1 don't agree"
+        ],
+        [
+          "\\b(he|she)(?:'s| is) agree\\b",
+          "$1 agrees"
+        ]
+      ]
+    },
+    {
+      "id": "t19",
+      "severity": "warning",
+      "patterns": [
+        "\\b(?:i'm|i\\s+am|i\\s+was|i\\s+feel|i\\s+felt|i\\s+get|i\\s+got)\\s+(?:so+\\s+|very\\s+|really\\s+|too\\s+|a\\s+bit\\s+|a\\s+little\\s+|getting\\s+)?boring\\b"
+      ],
+      "wrong": "This lesson is so long. I'm boring!",
+      "tr_source": "Ders çok uzun, sıkıldım!",
+      "correct": "This lesson is so long. I'm bored!",
+      "explanation_tr": "Türkçede “sıkıldım” ile “sıkıcıyım” farklıdır; İngilizcede de öyle: “I'm bored” = sıkıldım, “I'm boring” = ben sıkıcı biriyim. Muhtemelen “bored” demek istedin.",
+      "expression_id": null,
+      "positive": [
+        "I'm so boring, let's go out.",
+        "I was very boring in the lesson.",
+        "I feel boring at home."
+      ],
+      "negative": [
+        "I'm so bored, let's go out.",
+        "This film is boring.",
+        "I'm not a boring person."
+      ],
+      "fix": [
+        [
+          "\\b(i'm|i am|i was|i feel|i felt|i get|i got) ((?:so|very|really|too|a bit|a little|getting) )?boring\\b",
+          "$1 $2bored"
+        ]
+      ]
+    },
+    {
+      "id": "t20",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:i'm|i\\s+am|you're|you\\s+are|we're|we\\s+are|he's|she's|he\\s+is|she\\s+is|they're|they\\s+are|don't\\s+be|i\\s+was|we\\s+were)\\s+(?:very\\s+|so\\s+|really\\s+|too\\s+|a\\s+bit\\s+|in\\s+)?hurry\\b",
+        "\\b(?:i|we|you|they)\\s+(?:have|had)\\s+(?:a\\s+)?hurry\\b"
+      ],
+      "wrong": "Sorry, I am hurry, I have to go.",
+      "tr_source": "Kusura bakma, acelem var, gitmem lazım.",
+      "correct": "Sorry, I'm in a hurry, I have to go.",
+      "explanation_tr": "Türkçedeki “acelem var” kalıbını “I am hurry / I have hurry” diye çevirdin. Doğrusu: “I'm in a hurry.” ya da fiil olarak “I have to hurry.”",
+      "expression_id": null,
+      "positive": [
+        "Sorry, I am hurry.",
+        "I'm very hurry today.",
+        "I have hurry, bye!",
+        "Don't be hurry."
+      ],
+      "negative": [
+        "Sorry, I'm in a hurry.",
+        "Hurry up, the bus is here!",
+        "There's no hurry, take your time."
+      ],
+      "fix": [
+        [
+          "\\b(i'm|i am|you're|you are|we're|we are|he's|she's|he is|she is|they're|they are|i was|we were|don't be) (?:very |so |really |too |a bit |in )?hurry\\b",
+          "$1 in a hurry"
+        ],
+        [
+          "\\b(i|we|you|they) (?:have|had) (?:a )?hurry\\b",
+          "$1 have to hurry"
+        ]
+      ]
+    },
+    {
+      "id": "t21",
+      "severity": "error",
+      "patterns": [
+        "(?:^|[.!?,—–-]\\s*)(?:oh\\s+|thanks,?\\s+|thank\\s+you,?\\s+)?(?:nice|well|good|nicely)\\s+(?:we\\s+)?found\\s*(?:[.,!]|$)"
+      ],
+      "wrong": "— Welcome! — Nice found!",
+      "tr_source": "— Hoş geldin! — Hoş bulduk!",
+      "correct": "— Welcome! — Thank you! / Thanks, it's great to be here!",
+      "explanation_tr": "“Hoş bulduk” İngilizcede yoktur; birebir çevirince anlamsız olur. “Welcome!” diyen birine “Thank you!” ya da “Thanks, it's good to be here!” de.",
+      "expression_id": null,
+      "positive": [
+        "Nice found!",
+        "Thank you, nice found.",
+        "Oh, good found!"
+      ],
+      "negative": [
+        "Thank you, it's good to be here!",
+        "I found a nice café.",
+        "We found it, nice!"
+      ]
+    },
+    {
+      "id": "t22",
+      "severity": "error",
+      "patterns": [
+        "\\bmy\\s+soul\\s+(?:is|was|gets|got|feels|felt|became|has\\s+been)\\s+(?:so\\s+|very\\s+|really\\s+|too\\s+|a\\s+bit\\s+)?(?:bored|boring|tight|squeezed)\\b"
+      ],
+      "wrong": "I have nothing to do, my soul is bored.",
+      "tr_source": "Yapacak hiçbir şey yok, canım sıkıldı.",
+      "correct": "I have nothing to do, I'm so bored.",
+      "explanation_tr": "“Can” kelimesini “soul” diye çevirdin. “Canım sıkıldı” için İngilizcede “I'm bored” (sıkıldım) ya da “I feel down” (moralim bozuk) denir.",
+      "expression_id": null,
+      "positive": [
+        "My soul is bored today.",
+        "My soul was so bored in the lesson.",
+        "My soul got bored at home."
+      ],
+      "negative": [
+        "I'm so bored today.",
+        "Music is food for my soul.",
+        "I feel a bit down."
+      ],
+      "fix": [
+        [
+          "\\bmy soul (?:is|was|gets|got|feels|felt) (?:so |very |really |too |a bit )?(?:bored|boring|tight|squeezed)\\b",
+          "I'm bored"
+        ]
+      ]
+    },
+    {
+      "id": "t23",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:do|does|did|doing|done)\\s+(?:a|an|many|some|so\\s+many|too\\s+many|a\\s+lot\\s+of|lots\\s+of|the\\s+same|big|a\\s+big|a\\s+small|small|silly|a\\s+silly|stupid|a\\s+stupid|no)\\s+(?:\\w+\\s+)?mistakes?\\b",
+        "\\b(?:does|did|doing|done)\\s+mistakes\\b"
+      ],
+      "wrong": "I did a mistake in the test.",
+      "tr_source": "Sınavda bir hata yaptım.",
+      "correct": "I made a mistake in the test.",
+      "explanation_tr": "Türkçedeki “yapmak” fiilini “do” ile çevirdin. İngilizcede hata “make” ile kullanılır: “make a mistake”.",
+      "expression_id": null,
+      "positive": [
+        "I did a mistake in the test.",
+        "Everyone does mistakes.",
+        "Don't do the same mistake again.",
+        "She did many spelling mistakes."
+      ],
+      "negative": [
+        "I made a mistake in the test.",
+        "Do mistakes help us learn?",
+        "What did you do? It was a mistake."
+      ],
+      "fix": [
+        [
+          "\\bdo ((?:a|an|many|some|so many|too many|a lot of|lots of|the same|big|a big|a small|small|silly|a silly|stupid|a stupid|no) (?:\\w+ )?mistakes?|mistakes)\\b",
+          "make $1"
+        ],
+        [
+          "\\bdoes ((?:a|an|many|some|so many|too many|a lot of|lots of|the same|big|a big|a small|small|silly|a silly|stupid|a stupid|no) (?:\\w+ )?mistakes?|mistakes)\\b",
+          "makes $1"
+        ],
+        [
+          "\\bdid ((?:a|an|many|some|so many|too many|a lot of|lots of|the same|big|a big|a small|small|silly|a silly|stupid|a stupid|no) (?:\\w+ )?mistakes?|mistakes)\\b",
+          "made $1"
+        ],
+        [
+          "\\bdoing ((?:a|an|many|some|so many|too many|a lot of|lots of|the same|big|a big|a small|small|silly|a silly|stupid|a stupid|no) (?:\\w+ )?mistakes?|mistakes)\\b",
+          "making $1"
+        ],
+        [
+          "\\bdone ((?:a|an|many|some|so many|too many|a lot of|lots of|the same|big|a big|a small|small|silly|a silly|stupid|a stupid|no) (?:\\w+ )?mistakes?|mistakes)\\b",
+          "made $1"
+        ]
+      ]
+    },
+    {
+      "id": "t24",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:in|at|under)\\s+(?:the\\s+)?(?:tip|end)\\s+of\\s+(?:my|your|his|her)\\s+tongue\\b",
+        "\\bon\\s+the\\s+(?:end|edge|top)\\s+of\\s+(?:my|your|his|her)\\s+tongue\\b",
+        "\\bon\\s+my\\s+tongue's\\s+(?:tip|end)\\b",
+        "\\b(?:is|was|it's)\\s+(?:the\\s+)?(?:tip|end|top)\\s+of\\s+(?:my|your|his|her)\\s+tongue\\b"
+      ],
+      "wrong": "Her name is at the end of my tongue.",
+      "tr_source": "Adı dilimin ucunda.",
+      "correct": "Her name is on the tip of my tongue.",
+      "explanation_tr": "“Dilimin ucunda” derken “-da” ekini “in” ya da “at” ile, “uç” kelimesini “end” ile çevirdin. İngilizcede kalıp sabittir: “on the tip of my tongue”.",
+      "expression_id": "e05",
+      "fix": [
+        [
+          "\\b(?:in|at|under|on) (?:the )?(?:tip|end|edge|top) of (my|your|his|her) tongue\\b",
+          "on the tip of $1 tongue"
+        ],
+        [
+          "\\bon my tongue's (?:tip|end)\\b",
+          "on the tip of my tongue"
+        ],
+        [
+          "\\b(is|was|it's) (?:the )?(?:tip|end|top) of (my|your|his|her) tongue\\b",
+          "$1 on the tip of $2 tongue"
+        ]
+      ],
+      "positive": [
+        "It's in the tip of my tongue!",
+        "The word is on the end of my tongue."
+      ],
+      "negative": [
+        "It's on the tip of my tongue.",
+        "I bit the end of my pencil."
+      ]
+    },
+    {
+      "id": "t25",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:tip|end)\\s+of\\s+my\\s+language\\b"
+      ],
+      "wrong": "It's on the tip of my language.",
+      "tr_source": "Dilimin ucunda.",
+      "correct": "It's on the tip of my tongue.",
+      "explanation_tr": "Türkçede “dil” hem organ hem lisan demek. İngilizcede ağzımızdaki dil “tongue”, konuşulan dil “language”.",
+      "expression_id": "e05",
+      "fix": [
+        [
+          "\\b(?:in|at|on) the (?:tip|end) of my language\\b",
+          "on the tip of my tongue"
+        ]
+      ],
+      "positive": [
+        "It is on the tip of my language.",
+        "The name is at the end of my language."
+      ],
+      "negative": [
+        "My language is Turkish.",
+        "English is a useful language."
+      ]
+    },
+    {
+      "id": "t26",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:the\\s+)?(?:weather|sky|air)\\s+(?:is|was)\\s+(?:so\\s+|very\\s+)?raining\\b"
+      ],
+      "wrong": "The weather is raining cats and dogs.",
+      "tr_source": "Hava çok yağmurlu, bardaktan boşanırcasına yağıyor.",
+      "correct": "It's raining cats and dogs.",
+      "explanation_tr": "Türkçede “hava yağıyor” diye düşündün. İngilizcede yağmurun öznesi her zaman “it”: It's raining.",
+      "expression_id": "e15",
+      "fix": [
+        [
+          "\\b(?:the )?(?:weather|sky|air) (is|was) (?:so |very )?raining\\b",
+          "it $1 raining"
+        ]
+      ],
+      "positive": [
+        "The weather is raining.",
+        "Yesterday the weather was raining very hard."
+      ],
+      "negative": [
+        "The weather is rainy.",
+        "It's raining outside."
+      ]
+    },
+    {
+      "id": "t27",
+      "severity": "error",
+      "patterns": [
+        "\\brain(?:s|ing|ed)?\\s+(?:like\\s+)?(?:from|out\\s+of)\\s+(?:the\\s+|a\\s+)?(?:glass|glasses|cup|bucket)\\b"
+      ],
+      "wrong": "It's raining from the glass!",
+      "tr_source": "Bardaktan boşanırcasına yağıyor!",
+      "correct": "It's raining cats and dogs!",
+      "explanation_tr": "“Bardaktan boşanırcasına” kalıbını kelime kelime çevirdin. İngilizler aynı şeyi kediler ve köpeklerle anlatır.",
+      "expression_id": "e15",
+      "fix": [
+        [
+          "\\brain(s|ing|ed) (?:like )?(?:from|out of) (?:the |a )?(?:glass|glasses|cup|bucket)\\b",
+          "rain$1 cats and dogs"
+        ]
+      ],
+      "positive": [
+        "It's raining like from a glass.",
+        "It rained from the glass all day."
+      ],
+      "negative": [
+        "I drank rain water from a glass.",
+        "It's raining cats and dogs."
+      ]
+    },
+    {
+      "id": "t28",
+      "severity": "error",
+      "patterns": [
+        "\\brain(?:s|ing|ed)?\\s+dogs?\\s+and\\s+cats?\\b"
+      ],
+      "wrong": "It's raining dogs and cats.",
+      "tr_source": "Kediler köpekler yağıyor.",
+      "correct": "It's raining cats and dogs.",
+      "explanation_tr": "Deyimlerde sıra değişmez: önce kediler, sonra köpekler.",
+      "expression_id": "e15",
+      "fix": [
+        [
+          "\\bdogs? and cats?\\b",
+          "cats and dogs"
+        ]
+      ],
+      "positive": [
+        "It is raining dogs and cats!",
+        "It rained dogs and cats yesterday."
+      ],
+      "negative": [
+        "I love dogs and cats.",
+        "It's raining cats and dogs."
+      ]
+    },
+    {
+      "id": "t29",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:can'?t|cannot|can\\s+not|don'?t|do\\s+not|won'?t)\\s+agree\\s+more\\b"
+      ],
+      "wrong": "You're right, I can't agree more.",
+      "tr_source": "Daha fazla katılamam.",
+      "correct": "You're right, I couldn't agree more.",
+      "explanation_tr": "“Katılamam” derken “can't” kullandın. Bu kalıpta her zaman “couldn't” olur, yoksa anlam bozulur.",
+      "expression_id": "e20",
+      "fix": [
+        [
+          "\\b(?:can'?t|cannot|can not|don'?t|do not|won'?t) agree more\\b",
+          "couldn't agree more"
+        ]
+      ],
+      "positive": [
+        "I can't agree more!",
+        "I don't agree more with you."
+      ],
+      "negative": [
+        "I couldn't agree more.",
+        "I can't agree with you."
+      ]
+    },
+    {
+      "id": "t30",
+      "severity": "error",
+      "patterns": [
+        "\\bi\\s+(?:could|can)\\s+agree\\s+more\\b"
+      ],
+      "wrong": "I could agree more!",
+      "tr_source": "Daha çok katılabilirim.",
+      "correct": "I couldn't agree more!",
+      "explanation_tr": "Olumsuzluk düşünce anlam tersine döner: “I could agree more” tam katılmıyorum demektir.",
+      "expression_id": "e20",
+      "fix": [
+        [
+          "\\bi (?:could|can) agree more\\b",
+          "I couldn't agree more"
+        ]
+      ],
+      "positive": [
+        "I could agree more with you.",
+        "Yes, I can agree more!"
+      ],
+      "negative": [
+        "I couldn't agree more.",
+        "We could talk more."
+      ]
+    },
+    {
+      "id": "t31",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:the\\s+)?world\\s+is\\s+(?:so\\s+|very\\s+|really\\s+|too\\s+)?(?:small|little|tiny)\\b",
+        "\\b(?:it's|it\\s+is|what)\\s+a\\s+(?:little|tiny)\\s+world\\b"
+      ],
+      "wrong": "You know my aunt? The world is very small!",
+      "tr_source": "Dünya çok küçük!",
+      "correct": "You know my aunt? It's a small world!",
+      "explanation_tr": "“Dünya küçük” cümlesini aynen çevirdin. İngilizcede bu şaşkınlık “It's a small world!” diye söylenir.",
+      "expression_id": "e22",
+      "fix": [
+        [
+          "\\b(?:the )?world is (?:so |very |really |too )?(?:small|little|tiny)\\b",
+          "it's a small world"
+        ],
+        [
+          "\\ba (?:little|tiny) world\\b",
+          "a small world"
+        ]
+      ],
+      "positive": [
+        "Wow, the world is so small!",
+        "What a little world!"
+      ],
+      "negative": [
+        "It's a small world!",
+        "The world is a big place."
+      ]
+    },
+    {
+      "id": "t32",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:it's|it\\s+is|it\\s+was|for)?\\s*(?:a\\s+)?long\\s+time\\s+(?:i|we)\\s+(?:don'?t|didn'?t|haven'?t|not)\\s+(?:see|saw|seen|meet|met)\\b",
+        "\\b(?:we|i)\\s+(?:don'?t|didn'?t)\\s+(?:see|meet)\\s+(?:\\w+\\s+){0,2}(?:for|since)\\s+(?:a\\s+)?long\\s+time\\b"
+      ],
+      "wrong": "Hi! Long time we didn't see each other!",
+      "tr_source": "Uzun zamandır görüşemedik!",
+      "correct": "Hi! Long time no see!",
+      "explanation_tr": "“Uzun zamandır görüşmedik” cümlesini kelime kelime kurdun. İngilizcede bunun hazır bir selamlaması var: “Long time no see!”",
+      "expression_id": "e23",
+      "fix": [],
+      "positive": [
+        "Long time we didn't meet!",
+        "We didn't see each other for a long time."
+      ],
+      "negative": [
+        "Long time no see!",
+        "We didn't see the film."
+      ]
+    },
+    {
+      "id": "t33",
+      "severity": "error",
+      "patterns": [
+        "\\bfly(?:ing)?\\s+(?:from|with|of|because\\s+of)\\s+(?:my\\s+)?(?:happiness|joy)\\b",
+        "\\bmy\\s+feet\\s+(?:are\\s+off|don'?t\\s+touch)\\s+the\\s+(?:ground|floor)\\b"
+      ],
+      "wrong": "I won! I'm flying from happiness!",
+      "tr_source": "Kazandım! Mutluluktan uçuyorum!",
+      "correct": "I won! I'm over the moon!",
+      "explanation_tr": "“Mutluluktan uçmak” Türkçe bir resim. İngilizler ayın üstüne çıkar: “I'm over the moon!”",
+      "expression_id": "e24",
+      "fix": [
+        [
+          "\\bfly(?:ing)? (?:from|with|of|because of) (?:my )?(?:happiness|joy)\\b",
+          "over the moon"
+        ]
+      ],
+      "positive": [
+        "I'm flying from happiness!",
+        "She is flying with joy."
+      ],
+      "negative": [
+        "Birds are flying in the sky.",
+        "I'm over the moon!"
+      ]
+    },
+    {
+      "id": "t34",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:under|below)\\s+the\\s+(?:air|climate)\\b"
+      ],
+      "wrong": "I'm a bit under the air today.",
+      "tr_source": "Bugün biraz keyifsizim.",
+      "correct": "I'm a bit under the weather today.",
+      "explanation_tr": "Türkçede “hava” hem soluduğumuz hava hem hava durumu demek. Bu deyimde hava durumu var: “weather”.",
+      "expression_id": "e25",
+      "fix": [
+        [
+          "\\b(?:under|below) the (?:air|climate)\\b",
+          "under the weather"
+        ]
+      ],
+      "positive": [
+        "I'm under the air.",
+        "She feels below the air today."
+      ],
+      "negative": [
+        "I'm under the weather.",
+        "The air is clean here."
+      ]
+    },
+    {
+      "id": "t35",
+      "severity": "error",
+      "patterns": [
+        "\\bfed[\\s-]+up\\s+(?:from|about|by)\\b",
+        "\\b(?:bored|tired|sick)\\s+from\\s+(?:this|that|it|my|the|his|her|these)\\b"
+      ],
+      "wrong": "I'm fed up from this noise.",
+      "tr_source": "Bu gürültüden bıktım.",
+      "correct": "I'm fed up with this noise.",
+      "explanation_tr": "Türkçede “-den bıkmak” dediğimiz için “from” kullandın. İngilizcede “fed up” her zaman “with” ile söylenir.",
+      "expression_id": "e26",
+      "fix": [
+        [
+          "\\bfed[ -]+up (?:from|about|by)\\b",
+          "fed up with"
+        ],
+        [
+          "\\b(?:bored|tired|sick) from (this|that|it|my|the|his|her|these)\\b",
+          "fed up with $1"
+        ]
+      ],
+      "positive": [
+        "I'm fed up from it!",
+        "She is tired from this homework."
+      ],
+      "negative": [
+        "I'm fed up with it!",
+        "I came from school."
+      ]
+    },
+    {
+      "id": "t36",
+      "severity": "error",
+      "patterns": [
+        "\\bmouths?\\s+(?:is|was|gets?|got)\\s+(?:full\\s+of\\s+water|watery|wet)\\b",
+        "\\bwaters?\\s+(?:came|come|comes|is\\s+coming)\\s+(?:to|in|from)\\s+my\\s+mouth\\b"
+      ],
+      "wrong": "It smells so good, my mouth is watery.",
+      "tr_source": "Çok güzel kokuyor, ağzım sulandı.",
+      "correct": "It smells so good, my mouth is watering.",
+      "explanation_tr": "“Sulandı” kelimesini sıfata çevirdin. İngilizcede “water” burada bir fiildir: “My mouth is watering.”",
+      "expression_id": "e29",
+      "fix": [
+        [
+          "\\bmouth (is|was|gets?|got) (?:full of water|watery|wet)\\b",
+          "mouth is watering"
+        ],
+        [
+          "\\bwaters? (?:came|come|comes|is coming) (?:to|in|from) my mouth\\b",
+          "my mouth is watering"
+        ]
+      ],
+      "positive": [
+        "My mouth is full of water when I see pizza.",
+        "Water came to my mouth!"
+      ],
+      "negative": [
+        "My mouth is watering.",
+        "The glass is full of water."
+      ]
+    },
+    {
+      "id": "t37",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:melt|melts|melted|melting|crash|crack)\\s+(?:the\\s+)?ices?\\b"
+      ],
+      "wrong": "I told a joke to melt the ices.",
+      "tr_source": "Buzları eritmek için bir şaka yaptım.",
+      "correct": "I told a joke to break the ice.",
+      "explanation_tr": "Türkçede “buzları eritmek” de denir. İngilizcede bu deyimde buz erimez, kırılır: “break the ice”.",
+      "expression_id": "e09",
+      "fix": [
+        [
+          "\\bmelt the ices?\\b",
+          "break the ice"
+        ],
+        [
+          "\\bmelted the ices?\\b",
+          "broke the ice"
+        ],
+        [
+          "\\bmelting the ices?\\b",
+          "breaking the ice"
+        ]
+      ],
+      "positive": [
+        "We played a game to melt the ice.",
+        "His joke melted the ices."
+      ],
+      "negative": [
+        "We broke the ice with a game.",
+        "The snow melted."
+      ]
+    },
+    {
+      "id": "t38",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:is|was|it's|like)\\s+(?:a\\s+)?(?:child'?s?|children'?s|childrens?|kid'?s?|baby'?s?)\\s+(?:toy|toys|game|job)\\b"
+      ],
+      "wrong": "The exam was a child toy.",
+      "tr_source": "Sınav çocuk oyuncağıydı.",
+      "correct": "The exam was a piece of cake.",
+      "explanation_tr": "“Çocuk oyuncağı” deyimini aynen çevirdin. İngilizler kolay şeye bir dilim pasta der: “a piece of cake”.",
+      "expression_id": "e12",
+      "fix": [
+        [
+          "\\b(is|was|it's|like) (?:a )?(?:child'?s?|children'?s|childrens?|kid'?s?|baby'?s?) (?:toy|toys|game|job)\\b",
+          "$1 a piece of cake"
+        ]
+      ],
+      "positive": [
+        "It's a child's toy for me.",
+        "This game is a children toy."
+      ],
+      "negative": [
+        "It's a piece of cake.",
+        "The toy was in the box."
+      ]
+    },
+    {
+      "id": "t39",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:from|in)\\s+forty\\s+years?\\s+(?:once|one\\s+time)\\b",
+        "\\bonce\\s+in\\s+(?:a\\s+)?(?:forty|40)\\s+years?\\b",
+        "\\bonce\\s+(?:in\\s+)?(?:every|each)\\s+blue\\s+moon\\b",
+        "\\bone\\s+time\\s+in\\s+a\\s+blue\\s+moon\\b"
+      ],
+      "wrong": "I eat fish once in forty years.",
+      "tr_source": "Kırk yılda bir balık yerim.",
+      "correct": "I eat fish once in a blue moon.",
+      "explanation_tr": "“Kırk yılda bir” deyimini aynen çevirdin. İngilizler aynı şeyi mavi ayla anlatır: “once in a blue moon”.",
+      "expression_id": "e11",
+      "fix": [
+        [
+          "\\bonce in (?:a )?(?:forty|40) years?\\b",
+          "once in a blue moon"
+        ],
+        [
+          "\\b(?:from|in) forty years? (?:once|one time)\\b",
+          "once in a blue moon"
+        ],
+        [
+          "\\bonce (?:in )?(?:every|each) blue moon\\b",
+          "once in a blue moon"
+        ],
+        [
+          "\\bone time in a blue moon\\b",
+          "once in a blue moon"
+        ]
+      ],
+      "positive": [
+        "We go there once in 40 years.",
+        "I see him once in every blue moon."
+      ],
+      "negative": [
+        "I see him once in a blue moon.",
+        "He is forty years old."
+      ]
+    },
+    {
+      "id": "t40",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:remember|say|think\\s+of|call)\\s+the\\s+(?:dog|devil)\\b",
+        "\\bgood\\s+(?:man|person|people)\\s+(?:comes?|came)\\s+(?:on|over|to|with)\\b"
+      ],
+      "wrong": "Remember the dog, here is Burak!",
+      "tr_source": "İti an, çomağı hazırla!",
+      "correct": "Speak of the devil, here is Burak!",
+      "explanation_tr": "“İti an, çomağı hazırla” ya da “iyi insan lafının üstüne gelir” sözünü çevirdin. İngilizcede hazır kalıp: “Speak of the devil!”",
+      "expression_id": "e21",
+      "fix": [
+        [
+          "\\b(?:remember|say|think of|call) the (?:dog|devil)\\b",
+          "speak of the devil"
+        ]
+      ],
+      "positive": [
+        "Say the devil! Hi, Can!",
+        "Good people come over their words."
+      ],
+      "negative": [
+        "Speak of the devil!",
+        "Remember the milk, please."
+      ]
+    },
+    {
+      "id": "t41",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:hold|stay|stand|wait|keep)\\s+in\\s+there\\b",
+        "\\bhang\\s+(?:on\\s+)?(?:to\\s+)?(?:it|yourself|here)\\b",
+        "\\b(?:endure|resist)\\s*(?:[.,!]|$|\\s+(?:it|my|a\\s+(?:bit|little)|please|friend))"
+      ],
+      "wrong": "Resist my friend, only one week!",
+      "tr_source": "Dayan arkadaşım, sadece bir hafta!",
+      "correct": "Hang in there, my friend. Only one week!",
+      "explanation_tr": "“Dayan” kelimesini tek tek çevirdin. Birine cesaret verirken İngilizcede “Hang in there!” denir.",
+      "expression_id": "e30",
+      "fix": [
+        [
+          "\\b(?:hold|stay|stand|wait|keep) in there\\b",
+          "hang in there"
+        ],
+        [
+          "\\bhang (?:on )?(?:to )?(?:it|yourself|here)\\b",
+          "hang in there"
+        ],
+        [
+          "\\b(?:endure|resist)(?: it)?\\b",
+          "hang in there"
+        ]
+      ],
+      "positive": [
+        "Endure, you can do it!",
+        "Stay in there, my friend!"
+      ],
+      "negative": [
+        "Hang in there!",
+        "Wait in the car, please."
+      ]
+    },
+    {
+      "id": "t42",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:take|use)\\s+(?:your|the)\\s+times?\\s+(?:slow|slowly|calm)\\b",
+        "\\b(?:don'?t|do\\s+not)\\s+(?:make|do)\\s+(?:a\\s+)?(?:hurry|rush)\\b"
+      ],
+      "wrong": "Don't make hurry, we have time.",
+      "tr_source": "Acele etme, zamanımız var.",
+      "correct": "Take your time, we have time.",
+      "explanation_tr": "“Acele etmek” derken “make hurry” kurdun, İngilizcede böyle denmez. “Take your time” acele etme demenin en doğal yolu.",
+      "expression_id": "e04",
+      "fix": [
+        [
+          "\\b(?:take|use) (?:your|the) times? (?:slow|slowly|calm)\\b",
+          "take your time"
+        ],
+        [
+          "\\b(?:don'?t|do not) (?:make|do) (?:a )?(?:hurry|rush)\\b",
+          "take your time"
+        ]
+      ],
+      "positive": [
+        "Take your time slowly.",
+        "Please don't do hurry."
+      ],
+      "negative": [
+        "Take your time.",
+        "Don't hurry."
+      ]
+    },
+    {
+      "id": "t43",
+      "severity": "error",
+      "patterns": [
+        "\\bthere\\s+(?:is|are|isn'?t|aren'?t)\\s+(?:no\\s+|not\\s+|any\\s+|a\\s+)*(?:worry|worries)\\b",
+        "\\b(?:don'?t|do\\s+not)\\s+(?:make|do|take)\\s+(?:a\\s+)?worry\\b"
+      ],
+      "wrong": "There is no worry, it's only water.",
+      "tr_source": "Dert yok, sadece su.",
+      "correct": "No worries, it's only water.",
+      "explanation_tr": "“Dert yok” cümlesini “there is” ile kurdun. İngilizcede başına hiçbir şey gelmez: “No worries.”",
+      "expression_id": "e02",
+      "fix": [
+        [
+          "\\bthere (?:is|are|isn'?t|aren'?t) (?:no |not |any |a )*(?:worry|worries)\\b",
+          "no worries"
+        ],
+        [
+          "\\b(?:don'?t|do not) (?:make|do|take) (?:a )?worry\\b",
+          "no worries"
+        ]
+      ],
+      "positive": [
+        "There are no worries!",
+        "Don't make worry, it's okay."
+      ],
+      "negative": [
+        "No worries!",
+        "Don't worry about it."
+      ]
+    },
+    {
+      "id": "t44",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:my|the)\\s+(?:fault|mistake|crime|guilt)\\s+is\\s+(?:mine|in\\s+me|me)\\b",
+        "\\b(?:fault|mistake|crime|guilt)\\s+is\\s+in\\s+me\\b"
+      ],
+      "wrong": "Sorry, the fault is in me.",
+      "tr_source": "Pardon, suç bende.",
+      "correct": "Sorry, my bad.",
+      "explanation_tr": "“Suç bende” cümlesindeki “-de” ekini “in” ile çevirdin. Arkadaşlar arasında kısaca “My bad” denir.",
+      "expression_id": "e07",
+      "fix": [
+        [
+          "\\b(?:the |my )?(?:fault|mistake|crime|guilt) is (?:mine|in me|me)\\b",
+          "my bad"
+        ]
+      ],
+      "positive": [
+        "The mistake is in me.",
+        "Sorry guys, the crime is in me!"
+      ],
+      "negative": [
+        "It's my fault.",
+        "There is a mistake in the text."
+      ]
+    },
+    {
+      "id": "t45",
+      "severity": "error",
+      "patterns": [
+        "\\b(?:rings?|rang)\\s+the\\s+bell\\b(?!\\s+(?:twice|again|please|and|when|at|for|of))"
+      ],
+      "wrong": "Hmm, that name rings the bell.",
+      "tr_source": "Hımm, bu isim tanıdık geliyor.",
+      "correct": "Hmm, that name rings a bell.",
+      "explanation_tr": "“the bell” dersen gerçek bir zilden söz edersin. Deyimde “a” kullanılır: “rings a bell”.",
+      "expression_id": "e16",
+      "fix": [
+        [
+          "\\b(rings?|rang) the bell\\b",
+          "$1 a bell"
+        ]
+      ],
+      "positive": [
+        "That song rings the bell.",
+        "His name rang the bell."
+      ],
+      "negative": [
+        "That name rings a bell.",
+        "Please ring the bell twice."
+      ]
+    }
+  ]
+}

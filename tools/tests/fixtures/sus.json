@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "labels_tr": [
+      "Kesinlikle katılmıyorum",
+      "Katılmıyorum",
+      "Kararsızım",
+      "Katılıyorum",
+      "Kesinlikle katılıyorum"
+    ]
+  },
+  "items": [
+    {
+      "id": "sus01",
+      "en": "I think that I would like to use this system frequently.",
+      "tr": "Bu uygulamayı sık sık kullanmak isterim.",
+      "positive": true
+    },
+    {
+      "id": "sus02",
+      "en": "I found the system unnecessarily complex.",
+      "tr": "Uygulamayı gereksiz yere karmaşık buldum.",
+      "positive": false
+    },
+    {
+      "id": "sus03",
+      "en": "I thought the system was easy to use.",
+      "tr": "Uygulamanın kullanımı kolaydı.",
+      "positive": true
+    },
+    {
+      "id": "sus04",
+      "en": "I think that I would need the support of a technical person to be able to use this system.",
+      "tr": "Bu uygulamayı kullanabilmek için teknik birinin yardımına ihtiyaç duyarım.",
+      "positive": false
+    },
+    {
+      "id": "sus05",
+      "en": "I found the various functions in this system were well integrated.",
+      "tr": "Uygulamanın bölümleri birbiriyle uyumluydu.",
+      "positive": true
+    },
+    {
+      "id": "sus06",
+      "en": "I thought there was too much inconsistency in this system.",
+      "tr": "Uygulamada çok fazla tutarsızlık vardı.",
+      "positive": false
+    },
+    {
+      "id": "sus07",
+      "en": "I would imagine that most people would learn to use this system very quickly.",
+      "tr": "Çoğu kişinin bu uygulamayı çok çabuk öğreneceğini düşünüyorum.",
+      "positive": true
+    },
+    {
+      "id": "sus08",
+      "en": "I found the system very cumbersome to use.",
+      "tr": "Uygulamayı kullanmak çok zahmetliydi.",
+      "positive": false
+    },
+    {
+      "id": "sus09",
+      "en": "I felt very confident using the system.",
+      "tr": "Uygulamayı kullanırken kendimden emindim.",
+      "positive": true
+    },
+    {
+      "id": "sus10",
+      "en": "I needed to learn a lot of things before I could get going with this system.",
+      "tr": "Uygulamayı kullanmaya başlamadan önce çok şey öğrenmem gerekti.",
+      "positive": false
+    }
+  ]
+}

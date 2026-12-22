@@ -1,0 +1,13 @@
+{
+  "name": "beyond-words-rules-test",
+  "private": true,
+  "type": "module",
+  "description": "Firestore güvenlik kurallarını emülatörde test eder. Java 21+ gerekir. Kullanım: npm install, sonra npm test.",
+  "scripts": {
+    "test": "firebase emulators:exec --only firestore --project demo-beyond-words \"node --test rules.test.mjs\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "6.0.0",
+    "firebase": "13.5.1"
+  }
+}

@@ -1,0 +1,104 @@
+rules_version = '2';
+
+// Beyond Words — Firestore güvenlik kuralları.
+// - Öğrenciler giriş yapmaz: yalnızca kurallara tam uyan YENİ olay (events) yazabilir, hiçbir şey okuyamaz.
+// - Öğretmen (Firebase Auth e-posta/şifre) tüm olayları okuyabilir ve "reviews" (onay/ret) yazabilir.
+// - Diğer her şey reddedilir.
+// Değişiklikten sonra yayınlamak için: firebase deploy --only firestore:rules
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ================================================================
+    // ÖĞRETMEN E-POSTALARI — BURAYI DEĞİŞTİRİN!
+    // Öğretmenin Firebase Authentication'da oluşturduğunuz e-posta adresini
+    // KÜÇÜK HARFLE yazın. Birden fazla öğretmen: ["a@example.com", "b@example.com"]
+    // Ayrıntı: docs/DEPLOY.md, adım 4.
+    // ================================================================
+    function teacherEmails() {
+      return ["ogretmen@example.com"];
+    }
+
+    function isTeacher() {
+      return request.auth != null
+        && request.auth.token.email is string
+        && request.auth.token.email.lower() in teacherEmails();
+    }
+
+    // ---------- yardımcılar ----------
+    function strOrNull(v, maxLen) {
+      return v == null || (v is string && v.size() <= maxLen);
+    }
+    function boolOrNull(v) {
+      return v == null || v is bool;
+    }
+    function intOrNull(v, minV, maxV) {
+      return v == null || (v is int && v >= minV && v <= maxV);
+    }
+
+    // contracts.md §4 — olay kaydı (tüm alanlar her zaman var; yoksa null) + server_ts
+    function eventKeys() {
+      return ["id", "student", "type", "expression_id", "phase", "item_id", "answer",
+              "correct", "auto_match", "feedback", "attempt_no", "ms", "ts", "v", "server_ts"];
+    }
+
+    function isValidEvent(eventId) {
+      let d = request.resource.data;
+      return d.keys().hasAll(eventKeys())
+        && d.keys().hasOnly(eventKeys())
+        && d.id is string
+        && d.id == eventId
+        && d.id.matches('^[A-Za-z0-9-]{16,40}$')
+        && d.student is string
+        && d.student.matches('^[A-Z0-9-]{3,20}$')
+        && d.type in ["session_start", "card_view", "quiz", "sentence", "test_a", "test_b", "survey"]
+        && (d.phase == null || d.phase in ["pre", "post", "delayed"])
+        && strOrNull(d.expression_id, 40)
+        && strOrNull(d.item_id, 40)
+        && strOrNull(d.answer, 1000)
+        && boolOrNull(d.correct)
+        && boolOrNull(d.auto_match)
+        && strOrNull(d.feedback, 6000)
+        && intOrNull(d.attempt_no, 1, 100000)
+        && intOrNull(d.ms, 0, 2592000000)
+        && d.ts is string && d.ts.size() >= 10 && d.ts.size() <= 40
+        && d.v is string && d.v.size() <= 20
+        && d.server_ts == request.time;
+    }
+
+    match /events/{eventId} {
+      allow create: if isValidEvent(eventId);
+      // Aynı olayın tekrar gönderilmesi (ör. cevabı kaybolan bir senkronizasyon) yalnızca server_ts'yi
+      // değiştirebilir; içerik asla değiştirilemez. Böylece tekrar gönderim "başarılı" sayılır.
+      allow update: if isValidEvent(eventId)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["server_ts"]);
+      allow read: if isTeacher();
+      allow delete: if false;
+    }
+
+    // contracts.md §4 — öğretmen onay/ret kayıtları: { event_id, decision, note, ts, teacher }
+    function isValidReview(reviewId) {
+      let d = request.resource.data;
+      return d.keys().hasAll(["event_id", "decision", "note", "ts", "teacher"])
+        && d.keys().hasOnly(["event_id", "decision", "note", "ts", "teacher"])
+        && d.event_id is string
+        && d.event_id == reviewId
+        && d.event_id.size() <= 40
+        && d.decision in ["approve", "reject"]
+        && d.note is string && d.note.size() <= 2000
+        && d.ts is string && d.ts.size() <= 40
+        && d.teacher == request.auth.token.email;
+    }
+
+    match /reviews/{reviewId} {
+      allow read: if isTeacher();
+      allow create, update: if isTeacher() && isValidReview(reviewId);
+      allow delete: if isTeacher();
+    }
+
+    // Geri kalan her şey kapalı.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

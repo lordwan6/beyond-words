@@ -1,0 +1,1279 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "daily",
+      "en": "Daily Expressions",
+      "tr": "Günlük ifadeler"
+    },
+    {
+      "id": "idioms",
+      "en": "Idioms",
+      "tr": "Deyimler"
+    },
+    {
+      "id": "social",
+      "en": "Social Expressions",
+      "tr": "Sosyal ifadeler"
+    },
+    {
+      "id": "feelings",
+      "en": "Feelings and Reactions",
+      "tr": "Duygular ve tepkiler"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "e02",
+      "text": "No worries.",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Sorun değil, dert etme.",
+      "tr_equivalent": null,
+      "literal_tr": "Hiç endişeler yok.",
+      "en_explanation": "A friendly way to say “It's OK” or “Don't worry about it”, for example after someone says thank you or sorry.",
+      "usage_note_tr": "Çok samimi ve rahat bir ifade; arkadaşlar arasında kullanılır. “Thank you” ya da “Sorry” diyen birine cevap olarak söylenir. Resmî yazılarda kullanma.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Sorry I'm late! The bus didn't come."
+        },
+        {
+          "speaker": "B",
+          "text": "No worries. The movie hasn't started yet."
+        }
+      ],
+      "quiz": {
+        "question": "Someone says, “Thanks for waiting!” and you answer, “No worries.” What do you mean?",
+        "options": [
+          "I'm very worried now.",
+          "I don't have any problems in my life.",
+          "It's OK, it was no problem.",
+          "Please don't wait for me again."
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e02p1",
+          "situation_tr": "Sınıf arkadaşın, yanlışlıkla sıranın üstüne su döktüğü için özür diliyor. Sorun olmadığını rahat bir şekilde söyle.",
+          "situation_en": "Your classmate says sorry because they spilled some water on your desk by mistake. Tell them it's OK in a relaxed way."
+        },
+        {
+          "id": "e02p2",
+          "situation_tr": "Bir turiste müzenin yolunu tarif ettin, sana teşekkür ediyor. Samimi bir şekilde cevap ver.",
+          "situation_en": "You showed a tourist the way to the museum, and they thank you. Answer in a friendly way."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bno\\s+worr(?:y|ies)\\b"
+        ],
+        "positive": [
+          "No worries, I can wait.",
+          "Oh, no worries at all!",
+          "He just smiled and said no worries."
+        ],
+        "negative": [
+          "Don't worry, everything will be fine.",
+          "There is no reason to worry about the test."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e04",
+      "text": "Take your time.",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Acele etme, rahat rahat yap.",
+      "tr_equivalent": null,
+      "literal_tr": "Zamanını al.",
+      "en_explanation": "You say it to tell someone that they don't need to hurry; they can do it slowly.",
+      "usage_note_tr": "Kibar ve sıcak bir ifade; arkadaşa, öğretmene ya da bir müşteriye söylenebilir. Birini rahatlatmak için kullanılır. “time” çoğul yapılmaz: “times” deme.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Sorry, I'm still looking for my keys."
+        },
+        {
+          "speaker": "B",
+          "text": "Take your time. We aren't late."
+        }
+      ],
+      "quiz": {
+        "question": "The shop assistant says, “Take your time.” What does she mean?",
+        "options": [
+          "Please be quick.",
+          "Look at the clock.",
+          "Come back tomorrow.",
+          "You don't need to hurry."
+        ],
+        "answer": 3
+      },
+      "practice": [
+        {
+          "id": "e04p1",
+          "situation_tr": "Küçük kardeşin ödevini yaparken çok heyecanlanıyor, hızlı yazıp hata yapıyor. Onu rahatlat ve yavaş yapmasını söyle.",
+          "situation_en": "Your little brother is nervous and writes too fast while doing his homework. Calm him down and tell him to go slowly."
+        },
+        {
+          "id": "e04p2",
+          "situation_tr": "Arkadaşın restoranda menüye bakıyor ve ne sipariş edeceğine karar veremiyor. Siz hiç acele etmiyorsunuz. Arkadaşına ne dersin?",
+          "situation_en": "Your friend is looking at the menu and can't decide what to order. You are not in a hurry at all. What do you say to them?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:take|takes|took|taken|taking)\\s+(?:your|my|his|her|our|their)\\s+(?:own\\s+)?time\\b",
+          "\\btake\\s+all\\s+the\\s+time\\s+you\\s+need\\b"
+        ],
+        "positive": [
+          "Take your time, there's no rush.",
+          "She always takes her time in the morning.",
+          "We took our time and enjoyed the museum."
+        ],
+        "negative": [
+          "Learning a language takes time.",
+          "Did you have a good time at the party?",
+          "Don't waste your time on that game."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e05",
+      "text": "It's on the tip of my tongue.",
+      "category": "daily",
+      "level": "B1",
+      "similarity": "direct",
+      "tr_meaning": "Dilimin ucunda ama şu an hatırlayamıyorum.",
+      "tr_equivalent": "Dilimin ucunda.",
+      "literal_tr": "Dilimin ucunun üstünde.",
+      "en_explanation": "You say it when you know a word or a name, but you can't remember it right now.",
+      "usage_note_tr": "Her durumda kullanılabilir; samimi ya da resmî fark etmez. Türkçedeki “dilimin ucunda” ile birebir aynı. “Uç” için “tip” kullan, “end” deme.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What's the name of that actor in the space movie?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, it's on the tip of my tongue! It starts with M..."
+        },
+        {
+          "speaker": "A",
+          "text": "Matthew?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that's it!"
+        }
+      ],
+      "quiz": {
+        "question": "“Her name is on the tip of my tongue.” What does this mean?",
+        "options": [
+          "I can't say her name because it is a secret.",
+          "Her name is very difficult to say.",
+          "I almost remember her name, but I can't say it now.",
+          "I bit my tongue when I said her name."
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e05p1",
+          "situation_tr": "Bir sınavda bir kelimeyi çok iyi bildiğini hissediyorsun ama tam şu an aklına gelmiyor. Arkadaşına bunu anlat.",
+          "situation_en": "In a quiz, you feel that you know a word very well, but you can't remember it right now. Tell your friend."
+        },
+        {
+          "id": "e05p2",
+          "situation_tr": "Eski bir şarkının adını hatırlamaya çalışıyorsun; neredeyse hatırlayacaksın ama bir türlü söyleyemiyorsun. Ne dersin?",
+          "situation_en": "You are trying to remember the name of an old song. You almost have it, but you can't say it. What do you say?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\btip\\s+of\\s+(?:my|your|his|her|our|their)\\s+tongue\\b"
+        ],
+        "positive": [
+          "It's on the tip of my tongue!",
+          "The answer was on the tip of her tongue.",
+          "His name is right on the tip of my tongue."
+        ],
+        "negative": [
+          "I bit my tongue at lunch.",
+          "Here is a useful tip for the exam.",
+          "The tip of the pencil broke."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e06",
+      "text": "Can you give me a hand?",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Bana yardım eder misin?",
+      "tr_equivalent": "Bir el atar mısın?",
+      "literal_tr": "Bana bir el verebilir misin?",
+      "en_explanation": "A friendly way to ask for help, especially with a physical job like carrying or moving something.",
+      "usage_note_tr": "Samimi ve günlük; arkadaşa, aileye, komşuya söylenir. Genelde taşıma, toplama gibi küçük işlerde kullanılır. Yardım teklif ederken: “Let me give you a hand.” Türkçedeki “el atmak” gibi ama “throw” değil, “give” ya da “lend” kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "These boxes are so heavy. Can you give me a hand?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure! Where do you want them?"
+        }
+      ],
+      "quiz": {
+        "question": "Your neighbour says, “Could you give me a hand with these bags?” What does she want?",
+        "options": [
+          "She wants to shake your hand.",
+          "She wants you to help her carry the bags.",
+          "She wants you to give her a present.",
+          "She wants you to clap your hands."
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e06p1",
+          "situation_tr": "Sınıfın sıralarını taşımanız gerekiyor ama sıralar çok ağır. Bir arkadaşından yardım iste.",
+          "situation_en": "You need to move the desks in your classroom, but they are very heavy. Ask a friend for help."
+        },
+        {
+          "id": "e06p2",
+          "situation_tr": "Yaşlı komşun, alışveriş poşetlerini merdivenlerden çıkarmakta zorlanıyor. Ona yardım etmeyi teklif et.",
+          "situation_en": "Your old neighbour is having trouble carrying her shopping bags up the stairs. Offer to help her."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:give|gives|gave|given|giving|lend|lends|lent|lending)\\s+(?:\\w+\\s+){0,2}a\\s+(?:helping\\s+)?hand\\b",
+          "\\b(?:need|needs|needed)\\s+a\\s+(?:helping\\s+)?hand\\b"
+        ],
+        "positive": [
+          "Can you give me a hand with this box?",
+          "I gave my dad a hand in the garden.",
+          "Do you need a hand?",
+          "Let me lend you a hand."
+        ],
+        "negative": [
+          "Raise your hand if you know the answer.",
+          "He hurt his hand playing football.",
+          "On the other hand, the bus is cheaper."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e07",
+      "text": "My bad.",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Benim hatam, kusura bakma.",
+      "tr_equivalent": null,
+      "literal_tr": "Benim kötüm.",
+      "en_explanation": "A very informal way to say “Sorry, it was my mistake.” People use it for small mistakes.",
+      "usage_note_tr": "Çok samimi, gençlerin sık kullandığı bir ifade. Arkadaşlar arasında küçük hatalar için söylenir. Öğretmene ya da büyüklere söyleme; onlara “I'm sorry, it was my mistake.” de.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Hey, that's my water bottle!"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, my bad! They look the same."
+        },
+        {
+          "speaker": "A",
+          "text": "No problem."
+        }
+      ],
+      "quiz": {
+        "question": "Your friend sits in your seat by mistake and says, “My bad!” What does he mean?",
+        "options": [
+          "Sorry, that was my mistake.",
+          "I feel very bad and sick.",
+          "That is my seat, not yours.",
+          "You are a bad friend."
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e07p1",
+          "situation_tr": "Basketbol oynarken topu yanlışlıkla rakip takımdan birine attın. Hatanı samimi bir şekilde kabul et.",
+          "situation_en": "While playing basketball, you passed the ball to the other team by mistake. Admit your mistake in a casual way."
+        },
+        {
+          "id": "e07p2",
+          "situation_tr": "Grup sohbetine yanlış fotoğraf gönderdin. Arkadaşlarına kısa ve samimi bir şekilde özür dile.",
+          "situation_en": "You sent the wrong photo to your group chat. Say sorry to your friends in a short, casual way."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bmy\\s+bad\\s*(?:[.,!?;:)]|$)",
+          "\\bmy\\s+bad\\s+(?:for|again|guys|everyone|everybody|man|bro|dude|sorry|i|i'm|i'll|i've|we|totally|really|though)\\b"
+        ],
+        "positive": [
+          "My bad, I forgot to call you.",
+          "Oops, my bad!",
+          "Sorry guys, that was my bad.",
+          "My bad for being late."
+        ],
+        "negative": [
+          "My bad grades made my parents angry.",
+          "I had a bad day at school.",
+          "Is this my bag or yours?"
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e09",
+      "text": "Break the ice.",
+      "category": "idioms",
+      "level": "B1",
+      "similarity": "direct",
+      "tr_meaning": "İlk tanışmadaki sessizliği ve gerginliği bozup sohbeti başlatmak.",
+      "tr_equivalent": "Buzları kırmak.",
+      "literal_tr": "Buzu kır.",
+      "en_explanation": "To say or do something that helps people feel relaxed when they meet for the first time.",
+      "usage_note_tr": "Yeni tanışılan ortamlarda (yeni sınıf, kamp, parti) kullanılır; hem samimi hem resmî. Türkçedeki “buzları kırmak” ile aynı; ama İngilizcede “ice” tekil kalır: “break the ice”.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Nobody is talking. It's the first day and everyone is shy."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's play a name game to break the ice."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea!"
+        }
+      ],
+      "quiz": {
+        "question": "At the start of the camp, the teacher told a funny story to break the ice. Why did she do it?",
+        "options": [
+          "To make the room colder.",
+          "To help everyone feel relaxed and start talking.",
+          "To stop the students from talking.",
+          "To break something in the room."
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e09p1",
+          "situation_tr": "Yeni bir okula başladın ve sınıfta kimse konuşmuyor. Tanışmak için bir oyun öneriyorsun. Neden önerdiğini açıkla.",
+          "situation_en": "You have started at a new school and nobody in the class is talking. You suggest a game to get to know each other. Explain why."
+        },
+        {
+          "id": "e09p2",
+          "situation_tr": "Bir doğum günü partisinde birbirini tanımayan misafirler sessizce oturuyor. Ortamı rahatlatmak için ne yaparsın ya da ne dersin?",
+          "situation_en": "At a birthday party, the guests don't know each other and are sitting quietly. What do you do or say to help everyone relax?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:break|breaks|broke|broken|breaking)\\s+the\\s+ice\\b"
+        ],
+        "positive": [
+          "A funny joke can break the ice.",
+          "She broke the ice by asking about my hobbies.",
+          "We played a game, and it really helped to break the ice.",
+          "Breaking the ice is hard for shy people."
+        ],
+        "negative": [
+          "The ice on the lake broke yesterday.",
+          "Don't break the glass!",
+          "Can I have some ice in my drink?"
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e11",
+      "text": "Once in a blue moon.",
+      "category": "idioms",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Çok nadiren, arada bir.",
+      "tr_equivalent": "Kırk yılda bir.",
+      "literal_tr": "Bir kere mavi bir ayda.",
+      "en_explanation": "Very rarely; almost never.",
+      "usage_note_tr": "Samimi konuşmada çok kullanılır. Türkçedeki “kırk yılda bir” gibi; ama “once in forty years” deme, İngilizcede “once in a blue moon” denir.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Do you eat fast food a lot?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, only once in a blue moon. My mum cooks every day."
+        }
+      ],
+      "quiz": {
+        "question": "“My cousin visits us once in a blue moon.” How often does the cousin visit?",
+        "options": [
+          "Very rarely.",
+          "Every month, when the moon is full.",
+          "Every night.",
+          "Only at night."
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e11p1",
+          "situation_tr": "Arkadaşın sinemaya sık gidip gitmediğini soruyor. Sen neredeyse hiç gitmiyorsun. Cevap ver.",
+          "situation_en": "Your friend asks if you often go to the cinema. You almost never go. Answer them."
+        },
+        {
+          "id": "e11p2",
+          "situation_tr": "Başka bir şehirde yaşayan kuzenini çok nadir görüyorsun. Bir arkadaşına onu ne sıklıkla gördüğünü anlat.",
+          "situation_en": "Your cousin lives in another city and you see him very rarely. Tell a friend how often you see him."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bonce\\s+in\\s+a\\s+blue\\s+moon\\b"
+        ],
+        "positive": [
+          "I go to the cinema once in a blue moon.",
+          "Once in a blue moon, my brother cleans his room.",
+          "She only calls me once in a blue moon."
+        ],
+        "negative": [
+          "There was a full moon last night.",
+          "I see my grandparents once a week.",
+          "The sky was blue and the moon was bright."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e12",
+      "text": "A piece of cake.",
+      "category": "idioms",
+      "level": "A2",
+      "similarity": "different_image",
+      "tr_meaning": "Çok kolay.",
+      "tr_equivalent": "Çocuk oyuncağı.",
+      "literal_tr": "Bir dilim kek.",
+      "en_explanation": "Something that is very easy to do.",
+      "usage_note_tr": "Samimi; bir işin ya da sınavın çok kolay olduğunu söylerken kullanılır. Genelde “It was a piece of cake.” ya da kısaca “Piece of cake!” denir.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "How was the English quiz?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was a piece of cake! I finished in ten minutes."
+        }
+      ],
+      "quiz": {
+        "question": "“Don't worry about the test. It's a piece of cake.” What does the speaker mean?",
+        "options": [
+          "There will be cake after the test.",
+          "The test is only a small part of the exam.",
+          "The test is very easy.",
+          "The test is very difficult."
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e12p1",
+          "situation_tr": "Kardeşin bisiklete binmekten korkuyor. Ona bunun aslında çok kolay olduğunu söyle.",
+          "situation_en": "Your little sister is afraid of riding a bike. Tell her that it is actually very easy."
+        },
+        {
+          "id": "e12p2",
+          "situation_tr": "Arkadaşın, yeni telefonunu kurmanın zor olup olmadığını soruyor. Senin için hiç zor olmadı. Cevap ver.",
+          "situation_en": "Your friend asks if it was difficult to set up your new phone. It wasn't hard for you at all. Answer."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "(?:'s|'re|\\b(?:is|was|be|been|are|were|seems?|seemed|looks?|looked|sounds?|sounded|feels?|felt|it))\\s+(?:(?:really|just|totally|such|literally|honestly|basically|always|so|definitely|like|not|never|going\\s+to\\s+be)\\s+)*a\\s+piece\\s+of\\s+cake(?:\\s*[.,!;:)]|\\s*$|\\s+(?:for|compared|because|but|and|so|now|honestly|really|thanks|after|if|when|once|to|anyway|with|i|you|my|mum|mom|dad|bro|guys|teacher|too|even|before|since|or|by)\\b)",
+          "(?:^|[.!?]\\s+)(?:(?:oh|yeah|yes|honestly|easy|nah|pfft|well|that's|that\\s+was|it's|it\\s+was)[,!]?\\s+)?(?:just\\s+)?(?:a\\s+)?piece\\s+of\\s+cake\\s*(?:[.!]|$)"
+        ],
+        "positive": [
+          "The test was a piece of cake!",
+          "Don't worry, it's going to be a piece of cake for you.",
+          "Piece of cake!",
+          "For my brother, maths is a piece of cake."
+        ],
+        "negative": [
+          "Would you like a piece of cake?",
+          "I ate a piece of chocolate cake.",
+          "There's a piece of cake in the fridge for you."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e15",
+      "text": "It's raining cats and dogs.",
+      "category": "idioms",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Çok şiddetli yağmur yağıyor.",
+      "tr_equivalent": "Bardaktan boşanırcasına yağıyor.",
+      "literal_tr": "Kediler ve köpekler yağıyor.",
+      "en_explanation": "It is raining very, very heavily.",
+      "usage_note_tr": "Samimi ve eğlenceli bir ifade. Biraz eski moda sayılır ama herkes anlar. Sadece yağmur için kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Are you walking home?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way! It's raining cats and dogs. My dad is picking me up."
+        }
+      ],
+      "quiz": {
+        "question": "“Take an umbrella. It's raining cats and dogs!” What is the weather like?",
+        "options": [
+          "Animals are falling from the sky.",
+          "It is a little cloudy.",
+          "There are many pets outside.",
+          "It is raining very heavily."
+        ],
+        "answer": 3
+      },
+      "practice": [
+        {
+          "id": "e15p1",
+          "situation_tr": "Pencereden bakıyorsun; dışarıda sağanak var, sokaklar su dolu. Arkadaşın “Parka gidelim mi?” diyor. Cevap ver.",
+          "situation_en": "You look out of the window. There is a huge storm and the streets are full of water. Your friend says, “Shall we go to the park?” Answer."
+        },
+        {
+          "id": "e15p2",
+          "situation_tr": "Okuldan eve sırılsıklam geldin. Annen “Ne oldu sana?” diye soruyor. Havayı anlat.",
+          "situation_en": "You came home from school completely wet. Your mum asks, “What happened to you?” Describe the weather."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:rain|rains|rained|raining|pour|pours|poured|pouring)\\s+cats\\s+and\\s+dogs\\b"
+        ],
+        "positive": [
+          "It's raining cats and dogs outside.",
+          "Yesterday it rained cats and dogs all afternoon.",
+          "It was raining cats and dogs when we left the cinema."
+        ],
+        "negative": [
+          "I have two cats and a dog.",
+          "It's raining a little today.",
+          "Cats and dogs don't like the rain."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e16",
+      "text": "That rings a bell.",
+      "category": "idioms",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Bu bana tanıdık geliyor, bir yerden hatırlıyorum.",
+      "tr_equivalent": null,
+      "literal_tr": "Bu bir zil çalıyor.",
+      "en_explanation": "Something sounds familiar; you think you have heard it before, but you don't remember it well.",
+      "usage_note_tr": "Hem samimi hem resmî konuşmada kullanılır. Genelde bir isim, yer ya da şarkı tanıdık gelince söylenir. Olumsuzu: “It doesn't ring a bell.” (Hiç tanıdık gelmiyor.)",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Do you know a girl called Elif Demir?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hmm, that name rings a bell. Was she at our summer camp?"
+        }
+      ],
+      "quiz": {
+        "question": "“The name of the hotel rings a bell.” What does the speaker mean?",
+        "options": [
+          "The hotel has a loud bell.",
+          "Someone is calling the hotel.",
+          "The name sounds familiar.",
+          "The speaker has never heard the name."
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e16p1",
+          "situation_tr": "Arkadaşın sana bir şarkıcının adını söylüyor. Bu adı bir yerden duymuş gibisin ama emin değilsin. Ne dersin?",
+          "situation_en": "Your friend tells you the name of a singer. You think you've heard the name before, but you aren't sure. What do you say?"
+        },
+        {
+          "id": "e16p2",
+          "situation_tr": "Annen “Kuzenimin kızı Zeynep'i hatırlıyor musun?” diye soruyor. Zeynep adı sana hiç tanıdık gelmiyor. Cevap ver.",
+          "situation_en": "Your mum asks, “Do you remember my cousin's daughter, Zeynep?” The name isn't familiar to you at all. Answer."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:ring|rings|rang|ringing|rung)\\s+(?:a|any)\\s+bells?\\b"
+        ],
+        "positive": [
+          "That name rings a bell.",
+          "Does this song ring a bell?",
+          "Sorry, it doesn't ring any bells.",
+          "His face rang a bell, but I couldn't remember him."
+        ],
+        "negative": [
+          "The school bell rang at three o'clock.",
+          "Someone is ringing the doorbell.",
+          "Please ring the bell twice."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e17",
+      "text": "You made my day!",
+      "category": "social",
+      "level": "B1",
+      "similarity": "direct",
+      "tr_meaning": "Beni çok mutlu ettin, günümü güzelleştirdin!",
+      "tr_equivalent": "Günümü güzelleştirdin!",
+      "literal_tr": "Günümü yaptın!",
+      "en_explanation": "You say it when someone does or says something that makes you very happy.",
+      "usage_note_tr": "Samimi ve sıcak bir ifade; arkadaşına, ailene, hatta öğretmenine söyleyebilirsin. Biri seni sevindirdiğinde teşekkür etmek için kullanılır. “make” fiiliyle kurulur; “did my day” deme.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Here, I bought you a hot chocolate. You looked tired."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, thank you! You made my day!"
+        }
+      ],
+      "quiz": {
+        "question": "Your friend draws a funny picture of you and you say, “You made my day!” What do you mean?",
+        "options": [
+          "You planned my whole day.",
+          "You made me very happy today.",
+          "You made me angry.",
+          "You did my homework today."
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e17p1",
+          "situation_tr": "Öğretmenin, kompozisyonunun sınıftaki en iyi kompozisyon olduğunu söyledi. Çok mutlu oldun. Öğretmenine ne dersin?",
+          "situation_en": "Your teacher says your essay was the best in the class. You feel very happy. What do you say to your teacher?"
+        },
+        {
+          "id": "e17p2",
+          "situation_tr": "Kötü geçen bir öğleden sonranın ardından en iyi arkadaşın sana komik ve tatlı bir mesaj attı. Ona cevap yaz.",
+          "situation_en": "You had a terrible afternoon, and then your best friend sent you a funny, kind message. Write a reply."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:make|makes|made|making)\\s+(?:my|your|his|her|our|their)\\s+(?:whole\\s+|entire\\s+)?day\\b"
+        ],
+        "positive": [
+          "Thanks for the flowers, you made my day!",
+          "Your message really made her day.",
+          "This good news will make our day.",
+          "That joke made my whole day."
+        ],
+        "negative": [
+          "I made my bed this morning.",
+          "Have a nice day!",
+          "She made a cake for my birthday."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e20",
+      "text": "I couldn't agree more.",
+      "category": "social",
+      "level": "B1",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Sonuna kadar katılıyorum, kesinlikle haklısın.",
+      "tr_equivalent": null,
+      "literal_tr": "Daha fazla katılamazdım.",
+      "en_explanation": "You say it when you agree with someone completely (100%).",
+      "usage_note_tr": "Hem samimi hem resmî; tartışmalarda ve sohbetlerde kullanılır. Olumsuz gibi görünür ama anlamı tam tersi: “tamamen katılıyorum”. “I am agree” deme.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "I think we need longer breaks between lessons."
+        },
+        {
+          "speaker": "B",
+          "text": "I couldn't agree more! Ten minutes isn't enough."
+        }
+      ],
+      "quiz": {
+        "question": "Mert says, “Homework at the weekend is a bad idea.” Ayşe answers, “I couldn't agree more.” What does Ayşe think?",
+        "options": [
+          "She doesn't agree with Mert at all.",
+          "She can't decide.",
+          "She wants more homework.",
+          "She agrees with Mert completely."
+        ],
+        "answer": 3
+      },
+      "practice": [
+        {
+          "id": "e20p1",
+          "situation_tr": "Arkadaşın “Okul kantininde daha sağlıklı yiyecekler olmalı.” diyor. Sen de tamamen aynı fikirdesin. Cevap ver.",
+          "situation_en": "Your friend says, “The school canteen should sell healthier food.” You think exactly the same. Answer."
+        },
+        {
+          "id": "e20p2",
+          "situation_tr": "Bir sınıf tartışmasında arkadaşın, derste telefonların kapalı olması gerektiğini söylüyor. Ona yüzde yüz katılıyorsun. Ne dersin?",
+          "situation_en": "In a class discussion, a classmate says phones should be off during lessons. You think she is 100% right. What do you say?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:couldn'?t|could\\s+not|could\\s+never)\\s+agree\\s+(?:with\\s+(?:you|him|her|them|that|this)\\s+)?more\\b"
+        ],
+        "positive": [
+          "I couldn't agree more!",
+          "We could not agree more with you.",
+          "My dad couldn't agree with you more.",
+          "I couldnt agree more about that."
+        ],
+        "negative": [
+          "I couldn't agree with him at all.",
+          "I don't agree with you anymore.",
+          "We agreed to do more homework."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e21",
+      "text": "Speak of the devil!",
+      "category": "social",
+      "level": "B2",
+      "similarity": "different_image",
+      "tr_meaning": "Tam da ondan bahsediyorduk, işte geldi!",
+      "tr_equivalent": "İti an, çomağı hazırla.",
+      "literal_tr": "Şeytandan bahset!",
+      "en_explanation": "You say it when the person you are talking about suddenly arrives or calls.",
+      "usage_note_tr": "Samimi ve şakacı bir ifade; arkadaşlar arasında kullanılır. Türkçedeki “iti an, çomağı hazırla” ile aynı durumda söylenir ama İngilizcede kaba değildir, gülerek söylenir. Öğretmen ya da büyükler için kullanma.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Where's Can? He's always late."
+        },
+        {
+          "speaker": "B",
+          "text": "Speak of the devil! Here he comes."
+        },
+        {
+          "speaker": "A",
+          "text": "Hi, Can! We were just talking about you."
+        }
+      ],
+      "quiz": {
+        "question": "Two friends are talking about Selin. Then Selin walks into the room, and one of them says, “Speak of the devil!” Why?",
+        "options": [
+          "Because Selin is a bad person.",
+          "Because they were just talking about Selin and she arrived.",
+          "Because they are telling a scary story.",
+          "Because Selin wants to speak first."
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e21p1",
+          "situation_tr": "Arkadaşlarınla kantinde Burak'ın yeni saç kesimini konuşuyorsunuz. Tam o anda Burak içeri giriyor. Ne dersin?",
+          "situation_en": "You and your friends are chatting in the canteen about Burak's new haircut. At that moment, Burak walks in. What do you say?"
+        },
+        {
+          "id": "e21p2",
+          "situation_tr": "Annene teyzenden bahsediyordun ki telefon çaldı; arayan teyzen. Ne dersin?",
+          "situation_en": "You were telling your mum about your aunt, and suddenly the phone rings. It's your aunt! What do you say?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:speak|speaking|talk|talking)\\s+of\\s+the\\s+devil\\b"
+        ],
+        "positive": [
+          "Speak of the devil! Hi, Ali!",
+          "Well, speak of the devil, here she is.",
+          "Talk of the devil, he just texted me."
+        ],
+        "negative": [
+          "The devil is in the details.",
+          "Let's speak about the new movie.",
+          "He played the devil in the school play."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e22",
+      "text": "It's a small world!",
+      "category": "social",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Dünya ne kadar küçük! (Tanıdık birine beklenmedik bir yerde rastlayınca)",
+      "tr_equivalent": "Dünya küçük!",
+      "literal_tr": "O küçük bir dünya!",
+      "en_explanation": "You say it when you meet someone you know in a place you didn't expect, or when you find out that you know the same people.",
+      "usage_note_tr": "Samimi ve günlük; arkadaşa da yeni tanıştığın birine de söylenebilir. Türkçedeki “Dünya küçük!” ile aynı anlamda. İngilizcede “It's a small world!” ya da “What a small world!” denir; “The world is small.” pek söylenmez.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Wait, you know my cousin Deniz? She's my neighbour!"
+        },
+        {
+          "speaker": "B",
+          "text": "Really? It's a small world!"
+        }
+      ],
+      "quiz": {
+        "question": "You are on holiday in another city and you meet your old teacher at a café. You say, “It's a small world!” What do you mean?",
+        "options": [
+          "It's surprising to meet someone you know in an unexpected place.",
+          "The city is very small.",
+          "You want to travel around the world.",
+          "The café is too small."
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e22p1",
+          "situation_tr": "Yaz kampında tanıştığın biri, en iyi arkadaşının kuzeni çıkıyor. Çok şaşırdın. Ne dersin?",
+          "situation_en": "Someone you meet at summer camp turns out to be your best friend's cousin. You are very surprised. What do you say?"
+        },
+        {
+          "id": "e22p2",
+          "situation_tr": "İstanbul'da bir müzeyi gezerken aynı apartmanda oturduğun komşunla karşılaştın. Ne dersin?",
+          "situation_en": "You are visiting a museum in Istanbul and you run into your neighbour from your building. What do you say?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bsmall\\s+world\\b"
+        ],
+        "positive": [
+          "It's a small world!",
+          "What a small world! You know my brother too?",
+          "Wow, small world, isn't it?"
+        ],
+        "negative": [
+          "We live in a small town.",
+          "The world is a big place.",
+          "My world is not that small."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e23",
+      "text": "Long time no see!",
+      "category": "social",
+      "level": "A2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Görüşmeyeli uzun zaman oldu! Nerelerdesin?",
+      "tr_equivalent": null,
+      "literal_tr": "Uzun zaman hiç görmek!",
+      "en_explanation": "A friendly greeting when you meet someone you haven't seen for a long time.",
+      "usage_note_tr": "Samimi bir selamlaşma; arkadaşlara, akrabalara söylenir. Dil bilgisi olarak garip görünür ama kalıplaşmış, doğru bir ifadedir. Resmî ortamlarda “It's been a long time.” daha uygun.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Hey, Emre! Long time no see! How are you?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hi! I'm great. We moved to Izmir, that's why."
+        }
+      ],
+      "quiz": {
+        "question": "You meet a friend from primary school and he says, “Long time no see!” What does he mean?",
+        "options": [
+          "I can't see you very well.",
+          "We will not see each other for a long time.",
+          "We haven't seen each other for a long time.",
+          "I have waited for you for hours today."
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e23p1",
+          "situation_tr": "Bayramda, iki yıldır görüşmediğin kuzenin kapıdan giriyor. Onu samimi bir şekilde selamla.",
+          "situation_en": "During a holiday, your cousin walks in. You haven't met him for two years. Greet him in a friendly way."
+        },
+        {
+          "id": "e23p2",
+          "situation_tr": "Alışveriş merkezinde eski komşunuzun oğluyla karşılaşıyorsun; yıllardır görüşmüyordunuz. İlk ne dersin?",
+          "situation_en": "At the shopping centre, you meet your old neighbour's son. You haven't talked to each other for years. What do you say first?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\blong\\s+time,?\\s+no\\s+see\\b"
+        ],
+        "positive": [
+          "Long time no see!",
+          "Hey, long time, no see! How are you?",
+          "Oh wow, Ayşe, long time no see."
+        ],
+        "negative": [
+          "I haven't seen him for a long time.",
+          "It's been a long time.",
+          "It takes a long time to see the doctor."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e24",
+      "text": "I'm over the moon.",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Çok mutluyum, sevinçten uçuyorum.",
+      "tr_equivalent": "Sevinçten havalara uçmak.",
+      "literal_tr": "Ayın üzerindeyim.",
+      "en_explanation": "To be extremely happy about something.",
+      "usage_note_tr": "Samimi; güzel bir haber aldığında kullanılır (sınav sonucu, hediye, kazanılan maç). Türkçede “havalara uçmak” deriz, İngilizcede ise ayın üzerine çıkılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Did you hear? You got into the school basketball team!"
+        },
+        {
+          "speaker": "B",
+          "text": "Really? I'm over the moon!"
+        }
+      ],
+      "quiz": {
+        "question": "“Ece passed her driving test. She's over the moon.” How does Ece feel?",
+        "options": [
+          "Nervous and scared.",
+          "Extremely happy.",
+          "Tired after a long night.",
+          "A little sad."
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e24p1",
+          "situation_tr": "Uzun zamandır istediğin konserin biletini doğum günü hediyesi olarak aldın. Ne kadar mutlu olduğunu anlat.",
+          "situation_en": "You got tickets for the concert you wanted for a long time as a birthday present. Say how happy you are."
+        },
+        {
+          "id": "e24p2",
+          "situation_tr": "Kız kardeşin resim yarışmasında birinci oldu. Onun nasıl hissettiğini annene anlat.",
+          "situation_en": "Your sister won first prize in a drawing competition. Tell your mum how she feels."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "(?:'m|'s|'re|\\b(?:am|is|are|was|were|be|been|being|feel|feels|felt|feeling|seem|seems|seemed|look|looks|looked|get|gets|got|getting))\\s+(?:(?:so|totally|absolutely|completely|really|just|literally|simply|all|quite|still|definitely|probably|not)\\s+)*over\\s+the\\s+moon\\b"
+        ],
+        "positive": [
+          "I'm over the moon!",
+          "My parents were over the moon when they heard the news.",
+          "She'll be over the moon with her new bike.",
+          "He felt over the moon after the match."
+        ],
+        "negative": [
+          "The cow jumped over the moon.",
+          "Look at the moon over the sea!",
+          "The plane flew over the mountains."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e25",
+      "text": "I'm a bit under the weather.",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Biraz keyifsizim, hafif hastayım.",
+      "tr_equivalent": null,
+      "literal_tr": "Biraz havanın altındayım.",
+      "en_explanation": "To feel a little ill or not very well.",
+      "usage_note_tr": "Hem samimi hem resmî kullanılabilir; öğretmenine de söyleyebilirsin. Ağır hastalıklar için değil, hafif rahatsızlıklar (soğuk algınlığı, halsizlik) için kullanılır. “the” kelimesini unutma: “under the weather”.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "You look pale. Are you OK?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm a bit under the weather today. I think I'm getting a cold."
+        }
+      ],
+      "quiz": {
+        "question": "“Sorry, I can't come to practice. I'm a bit under the weather.” What is the problem?",
+        "options": [
+          "It is raining heavily.",
+          "The speaker is afraid of storms.",
+          "The speaker is very busy.",
+          "The speaker feels a little ill."
+        ],
+        "answer": 3
+      },
+      "practice": [
+        {
+          "id": "e25p1",
+          "situation_tr": "Sabah uyandığında boğazın ağrıyor ve kendini halsiz hissediyorsun. Arkadaşına bugün neden dışarı çıkmak istemediğini söyle.",
+          "situation_en": "You woke up with a sore throat and you feel tired and weak. Tell your friend why you don't want to go out today."
+        },
+        {
+          "id": "e25p2",
+          "situation_tr": "Öğretmenin bugün neden bu kadar sessiz ve solgun olduğunu soruyor. Kendini pek iyi hissetmiyorsun. Cevap ver.",
+          "situation_en": "Your teacher asks why you are so quiet and pale today. You don't feel very well. Answer."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bunder\\s+the\\s+weather\\b"
+        ],
+        "positive": [
+          "I'm a bit under the weather today.",
+          "My mum was under the weather last week.",
+          "He's feeling under the weather, so he stayed home."
+        ],
+        "negative": [
+          "We played football in bad weather.",
+          "I don't like this weather at all.",
+          "The cat is under the table."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e26",
+      "text": "I'm fed up with it.",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Bıktım artık, yeter!",
+      "tr_equivalent": "Gına geldi. / Burama kadar geldi.",
+      "literal_tr": "Onunla yukarı beslendim.",
+      "en_explanation": "To feel bored, angry or unhappy about something because it has continued for too long.",
+      "usage_note_tr": "Samimi; şikâyet ederken kullanılır. Arkadaşa ve aileye söylenir; öğretmene söylerken dikkatli ol, kaba görünebilir. “with” ile kullanılır: “fed up with”; “from” deme.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Why are you so angry?"
+        },
+        {
+          "speaker": "B",
+          "text": "My brother takes my charger every day. I'm fed up with it!"
+        }
+      ],
+      "quiz": {
+        "question": "“I'm fed up with this rain. It has rained for ten days!” How does the speaker feel?",
+        "options": [
+          "Annoyed because it has continued for too long.",
+          "Hungry and wants to eat something.",
+          "Happy because the rain is nice.",
+          "Full after a big meal."
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e26p1",
+          "situation_tr": "Komşunun köpeği her gece saatlerce havlıyor ve uyuyamıyorsun. Bu durumdan ne kadar bıktığını anlat.",
+          "situation_en": "Your neighbour's dog barks for hours every night, and you can't sleep. Say how tired and angry you are about it."
+        },
+        {
+          "id": "e26p2",
+          "situation_tr": "Bu hafta Wi-Fi her gün bağlantıyı kesiyor ve ödevlerini yapamıyorsun. Arkadaşına şikâyet et.",
+          "situation_en": "This week the Wi-Fi disconnects every day and you can't do your homework. Complain to your friend."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bfed[\\s-]+up\\b"
+        ],
+        "positive": [
+          "I'm fed up with my phone.",
+          "She was fed up with waiting.",
+          "We are so fed up with this homework!"
+        ],
+        "negative": [
+          "I fed the cat this morning.",
+          "My dog is well fed.",
+          "He picked up his bag and left."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e29",
+      "text": "My mouth is watering.",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "direct",
+      "tr_meaning": "Ağzım sulandı, canım çok çekti.",
+      "tr_equivalent": "Ağzım sulandı.",
+      "literal_tr": "Ağzım sulanıyor (çiçek gibi).",
+      "en_explanation": "You say it when food looks or smells so good that you really want to eat it.",
+      "usage_note_tr": "Samimi ve günlük; lezzetli bir yemeği görünce ya da kokusunu alınca söylenir. Türkçedeki “ağzım sulandı” ile birebir aynı. “That smell makes my mouth water.” da denir.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "Grandma is baking her famous apple pie."
+        },
+        {
+          "speaker": "B",
+          "text": "I can smell it from here. My mouth is watering!"
+        }
+      ],
+      "quiz": {
+        "question": "“Stop showing me photos of pizza! My mouth is watering.” What does the speaker mean?",
+        "options": [
+          "The food looks so good that I want to eat it.",
+          "I need a glass of water.",
+          "My teeth hurt.",
+          "I don't like pizza."
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e29p1",
+          "situation_tr": "Bir arkadaşın sana annesinin yaptığı mantının fotoğrafını gönderdi. Çok acıktın ve canın çekti. Ona cevap yaz.",
+          "situation_en": "A friend sends you a photo of her mum's homemade mantı. You are hungry and you really want some. Reply to her."
+        },
+        {
+          "id": "e29p2",
+          "situation_tr": "Fırının önünden geçerken taze ekmek ve simit kokusu geliyor. Yanındaki arkadaşına ne dersin?",
+          "situation_en": "You are walking past a bakery and you can smell fresh bread and simit. What do you say to the friend next to you?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bmouths?(?:'s|\\s+is|\\s+was|\\s+are|\\s+were|\\s+(?:starts?|started|starting|began|begins?)\\s+(?:to\\s+)?)?\\s*-?\\s*water(?:s|ed|ing)?\\b"
+        ],
+        "positive": [
+          "My mouth is watering!",
+          "That smell makes my mouth water.",
+          "His mouth was watering when he saw the cake.",
+          "What a mouth-watering dessert!"
+        ],
+        "negative": [
+          "Open your mouth and drink some water.",
+          "She washed her mouth with water.",
+          "I need water, my mouth is dry."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    },
+    {
+      "id": "e30",
+      "text": "Hang in there!",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Dayan, pes etme!",
+      "tr_equivalent": "Dişini sık!",
+      "literal_tr": "Orada asılı kal!",
+      "en_explanation": "You say it to encourage someone in a difficult situation: don't give up, it will get better.",
+      "usage_note_tr": "Samimi ve destekleyici; zor bir dönemden geçen arkadaşına, kardeşine söylenir. Türkçedeki “dişini sık” gibi; ama İngilizcede diş değil, “tutunup asılı kalmak” imgesi var.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "I have four exams this week. I'm so stressed."
+        },
+        {
+          "speaker": "B",
+          "text": "Hang in there! It's only one more week, and then it's the holiday."
+        }
+      ],
+      "quiz": {
+        "question": "Your friend is having a really hard week and you say, “Hang in there!” What do you mean?",
+        "options": [
+          "Stay there and don't move.",
+          "Hang your coat over there.",
+          "Go home and have a rest.",
+          "Don't give up; things will get better."
+        ],
+        "answer": 3
+      },
+      "practice": [
+        {
+          "id": "e30p1",
+          "situation_tr": "Arkadaşın kolunu kırdı ve altı hafta alçıda kalacak; çok sıkıldığını söylüyor. Onu cesaretlendir.",
+          "situation_en": "Your friend broke his arm and has to wear a cast for six weeks. He says he is very bored. Encourage him."
+        },
+        {
+          "id": "e30p2",
+          "situation_tr": "Kardeşin bir koşu yarışı için antrenman yapıyor ama çok yoruldu ve bırakmak istiyor; yarışa sadece bir hafta kaldı. Ona ne dersin?",
+          "situation_en": "Your sister is very tired from training for a race and wants to quit. The race is in only one week. What do you say to her?"
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\b(?:hang|hangs|hanging|hung)\\s+in\\s+there\\b"
+        ],
+        "positive": [
+          "Hang in there, it will get better!",
+          "She's hanging in there, but it's hard.",
+          "We hung in there and finished the race."
+        ],
+        "negative": [
+          "Hang your jacket on the door.",
+          "Let's hang out after school.",
+          "The picture is hanging on the wall."
+        ]
+      },
+      "group": "taught",
+      "verified": false
+    }
+  ]
+}

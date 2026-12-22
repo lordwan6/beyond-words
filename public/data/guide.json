@@ -1,0 +1,1858 @@
+{
+ "version": 1,
+ "expressions": {
+  "e02": {
+   "frame": "No worries. / No worries, + cümle",
+   "frame_tr": "Tek başına cevap olur. Arkasına virgül koyup devam edebilirsin.",
+   "forms": [
+    "no* worries*"
+   ],
+   "synonyms": [
+    "\\bdon'?t\\s+worry\\b",
+    "\\bno\\s+problem\\b",
+    "\\bit(?:'s|\\s+is)\\s+(?:ok|okay|fine|alright|all\\s+right)\\b",
+    "\\bnot\\s+a\\s+(?:problem|big\\s+deal)\\b",
+    "\\byou(?:'re|\\s+are)\\s+welcome\\b",
+    "\\bnot\\s+at\\s+all\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bno\\s+worry\\b"
+     ],
+     "tr": "Bu ifade hep çoğul söylenir: worries.",
+     "id": "e02a",
+     "fix": [
+      [
+       "\\bno worry\\b",
+       "no worries"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e02p1": {
+     "samples": [
+      "No worries! It's only water.",
+      "No worries, I can clean it.",
+      "Oh, no worries. My books are fine."
+     ]
+    },
+    "e02p2": {
+     "samples": [
+      "No worries! Enjoy the museum.",
+      "No worries, have a nice trip!",
+      "No worries. It's very close."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Oops, I took your pencil by mistake."
+     },
+     {
+      "speaker": "B",
+      "text": "No worries. I have another one."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Thanks for helping me with my homework!"
+     },
+     {
+      "speaker": "B",
+      "text": "No worries! It was fun."
+     },
+     {
+      "speaker": "A",
+      "text": "See you tomorrow!"
+     }
+    ]
+   ]
+  },
+  "e04": {
+   "frame": "Take your time.",
+   "frame_tr": "Karşındakine söylersin: take + your + time.",
+   "forms": [
+    "take*|takes|took|taking {poss} time*"
+   ],
+   "synonyms": [
+    "\\bdon'?t\\s+(?:hurry|rush|worry)\\b",
+    "\\b(?:there(?:'s|\\s+is)\\s+)?no\\s+(?:rush|hurry)\\b",
+    "\\bslow\\s+down\\b",
+    "\\bbe\\s+slow\\b",
+    "\\bdo\\s+it\\s+slowly\\b",
+    "\\bwe\\s+have\\s+(?:a\\s+lot\\s+of\\s+|enough\\s+|lots\\s+of\\s+)?time\\b"
+   ],
+   "checks": [],
+   "situations": {
+    "e04p1": {
+     "must": [
+      {
+       "patterns": [
+        "\\byour\\s+(?:own\\s+)?time\\b",
+        "\\ball\\s+the\\s+time\\s+you\\s+need\\b"
+       ],
+       "tr": "Kardeşinle konuşuyorsun, “your time” demelisin."
+      }
+     ],
+     "samples": [
+      "Take your time. You don't need to write so fast.",
+      "Relax and take your time. We have all afternoon.",
+      "Take your time, then you won't make mistakes."
+     ]
+    },
+    "e04p2": {
+     "must": [
+      {
+       "patterns": [
+        "\\byour\\s+(?:own\\s+)?time\\b",
+        "\\ball\\s+the\\s+time\\s+you\\s+need\\b"
+       ],
+       "tr": "Arkadaşınla konuşuyorsun, “your time” demelisin."
+      }
+     ],
+     "samples": [
+      "Take your time. I'm not very hungry yet.",
+      "Take your time, everything looks delicious.",
+      "Take your time! We don't have any plans today."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I can't choose between these two T-shirts."
+     },
+     {
+      "speaker": "B",
+      "text": "Take your time. The shop closes at nine."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Wait, I need to tie my shoes!"
+     },
+     {
+      "speaker": "B",
+      "text": "Take your time. The bus isn't here yet."
+     },
+     {
+      "speaker": "A",
+      "text": "Thanks!"
+     }
+    ]
+   ]
+  },
+  "e05": {
+   "frame": "It's / The word is / His name is + on the tip of my tongue.",
+   "frame_tr": "Başına hatırlayamadığın şeyi koy: it, the word, his name…",
+   "forms": [
+    "on the tip* of {poss} tongue*"
+   ],
+   "synonyms": [
+    "\\bi\\s+(?:can'?t|cannot|don'?t|couldn'?t)\\s+remember\\b",
+    "\\bi\\s+forgot\\b",
+    "\\bi\\s+almost\\s+(?:remember|have\\s+it)\\b",
+    "\\bi\\s+know\\s+it\\s+but\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bon\\s+tip\\s+of\\b"
+     ],
+     "tr": "“tip” önüne “the” gelir: on the tip.",
+     "id": "e05a",
+     "fix": [
+      [
+       "\\bon tip of\\b",
+       "on the tip of"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e05p1": {
+     "must": [
+      {
+       "patterns": [
+        "\\bmy\\s+tongue\\b"
+       ],
+       "tr": "Hatırlayamayan sensin: my tongue."
+      }
+     ],
+     "samples": [
+      "I know this word! It's on the tip of my tongue.",
+      "Wait, don't tell me. The word is on the tip of my tongue.",
+      "It's on the tip of my tongue, but I can't say it."
+     ]
+    },
+    "e05p2": {
+     "must": [
+      {
+       "patterns": [
+        "\\bmy\\s+tongue\\b"
+       ],
+       "tr": "Hatırlayamayan sensin: my tongue."
+      }
+     ],
+     "samples": [
+      "The name of the song is on the tip of my tongue.",
+      "I love this song! Its name is on the tip of my tongue.",
+      "What was it called? It's on the tip of my tongue!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "What's the capital of Australia?"
+     },
+     {
+      "speaker": "B",
+      "text": "Oh, I know it! It's on the tip of my tongue."
+     },
+     {
+      "speaker": "A",
+      "text": "It starts with C."
+     },
+     {
+      "speaker": "B",
+      "text": "Canberra!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Which film did we watch last week?"
+     },
+     {
+      "speaker": "B",
+      "text": "Hmm, the name is on the tip of my tongue."
+     }
+    ]
+   ]
+  },
+  "e06": {
+   "frame": "Can you give me a hand (with + iş/eşya)?  /  Let me give you a hand.",
+   "frame_tr": "Yardım isterken “give me”, yardım teklif ederken “give you”. Neyle ilgili olduğunu “with” ile söyle.",
+   "forms": [
+    "give*|gives|gave|giving|lend {obj} a hand*"
+   ],
+   "synonyms": [
+    "\\bhelp\\s+(?:me|you|us|her|him|them)\\b",
+    "\\bi\\s+can\\s+help\\b",
+    "\\bneed\\s+(?:some\\s+|any\\s+)?help\\b",
+    "\\bhelp\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:give|lend)\\s+a\\s+hand\\s+(?:me|us|you)\\b"
+     ],
+     "tr": "Kişi araya girer: give me a hand.",
+     "id": "e06a",
+     "fix": [
+      [
+       "\\b(give|lend) a hand (me|us|you)\\b",
+       "$1 $2 a hand"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\b(?:give|lend)\\s+a\\s+hand\\s+to\\s+(?:me|us|you)\\b"
+     ],
+     "tr": "Daha doğal söylenişi: give me a hand.",
+     "id": "e06b",
+     "sev": "tip",
+     "fix": [
+      [
+       "\\b(give|lend) a hand to (me|us|you)\\b",
+       "$1 $2 a hand"
+      ]
+     ]
+    },
+    {
+     "patterns": [
+      "\\ba\\s+hand\\s+(?:for|about)\\s+(?:the|this|these|my|your|our)\\b"
+     ],
+     "tr": "Neye yardım edileceği “with” ile söylenir: a hand with these desks.",
+     "id": "e06c",
+     "fix": [
+      [
+       "\\ba hand (?:for|about) (the|this|these|my|your|our)\\b",
+       "a hand with $1"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e06p1": {
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:give|lend)\\s+(?:me|us)\\b",
+        "\\b(?:i|we)\\s+(?:really\\s+|just\\s+)?need\\s+a\\b",
+        "\\bcould\\s+(?:i|we)\\s+(?:get|have)\\s+a\\b"
+       ],
+       "tr": "Yardım isteyen sensin: give me a hand (ya da give us a hand)."
+      }
+     ],
+     "samples": [
+      "Can you give me a hand with these desks? They're too heavy.",
+      "Could you give us a hand, please? We need to move the desks.",
+      "Hey, I need a hand with this desk!"
+     ]
+    },
+    "e06p2": {
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:give|lend)\\s+(?:you|her)\\b",
+        "\\b(?:do|would)\\s+you\\s+(?:need|like|want)\\s+a\\b",
+        "^\\s*need\\s+a\\b"
+       ],
+       "tr": "Burada yardım eden sensin: Let me give you a hand."
+      }
+     ],
+     "samples": [
+      "Let me give you a hand with those bags.",
+      "Do you need a hand with your shopping?",
+      "Can I give you a hand? Those bags look heavy."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I can't open this jar. Can you give me a hand?"
+     },
+     {
+      "speaker": "B",
+      "text": "Of course. Here you are!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Do you need a hand with the dishes?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, please! There are so many plates."
+     },
+     {
+      "speaker": "A",
+      "text": "OK, you wash and I dry."
+     }
+    ]
+   ]
+  },
+  "e07": {
+   "frame": "My bad. / My bad, + açıklama",
+   "frame_tr": "Kısa bir özürdür. Arkasına virgülle ne olduğunu ekleyebilirsin.",
+   "forms": [
+    "my* bad*"
+   ],
+   "synonyms": [
+    "\\bmy\\s+(?:mistake|fault)\\b",
+    "\\b(?:i'?m\\s+|i\\s+am\\s+)?(?:so\\s+|very\\s+|really\\s+)?sorry\\b",
+    "\\bi\\s+made\\s+a\\s+mistake\\b",
+    "\\bit\\s+was\\s+me\\b"
+   ],
+   "literal_note_tr": "“bad” burada bir ismi niteliyor. İfade tek başına durur: My bad! ya da My bad, I …",
+   "checks": [
+    {
+     "patterns": [
+      "^\\s*(?:oh\\s+|oops,?\\s+|sorry,?\\s+)?my\\s+bed\\s*(?:[.,!]|$)"
+     ],
+     "tr": "“bed” yatak demek. Doğrusu: my bad.",
+     "id": "e07a",
+     "fix": [
+      [
+       "\\bmy bed\\b",
+       "my bad"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bi(?:'m|\\s+am)\\s+my\\s+bad\\b"
+     ],
+     "tr": "“I'm” gerekmez. Ya “My bad” ya “That was my bad” denir.",
+     "id": "e07b",
+     "fix": [
+      [
+       "\\bi(?:'m| am) my bad\\b",
+       "my bad"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e07p1": {
+     "samples": [
+      "My bad! I didn't see you.",
+      "Oh no, my bad. I passed it to the wrong team.",
+      "My bad, guys! I'll be more careful."
+     ]
+    },
+    "e07p2": {
+     "samples": [
+      "Oops, wrong photo. My bad!",
+      "My bad, guys. Please delete that photo.",
+      "Sorry, my bad! That was for my mum."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "You're standing on my foot!"
+     },
+     {
+      "speaker": "B",
+      "text": "Oh, my bad!"
+     },
+     {
+      "speaker": "A",
+      "text": "It's OK."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "You gave me the blue pen, but I asked for the red one."
+     },
+     {
+      "speaker": "B",
+      "text": "My bad. Here's the red one."
+     }
+    ]
+   ]
+  },
+  "e09": {
+   "needs_sentence": true,
+   "frame": "… to break the ice / Let's + eylem + to break the ice.",
+   "frame_tr": "Bir fiil ifadesidir, cümle içinde kullanılır: kim, ne yaparak buzları kırıyor?",
+   "forms": [
+    "break*|breaks|broke|breaking the ice*"
+   ],
+   "synonyms": [
+    "\\bstart\\s+a\\s+conversation\\b",
+    "\\b(?:get|to)\\s+know\\s+each\\s+other\\b",
+    "\\bmeet\\s+each\\s+other\\b",
+    "\\b(?:make|help)\\s+(?:everyone|everybody|them|people|us)\\s+(?:to\\s+)?(?:relax|talk|comfortable)\\b"
+   ],
+   "checks": [],
+   "situations": {
+    "e09p1": {
+     "samples": [
+      "Let's play a short game to break the ice.",
+      "Nobody is talking, so a game can break the ice.",
+      "I think a game will break the ice because we don't know each other."
+     ]
+    },
+    "e09p2": {
+     "samples": [
+      "I would tell a funny story to break the ice.",
+      "Let's dance! It will break the ice.",
+      "I can break the ice with a quiz about the birthday girl."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "My new neighbours are very quiet."
+     },
+     {
+      "speaker": "B",
+      "text": "Take them some cookies. It's a good way to break the ice."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "How did you two become friends?"
+     },
+     {
+      "speaker": "B",
+      "text": "Our dogs started playing in the park, and that broke the ice."
+     }
+    ]
+   ]
+  },
+  "e11": {
+   "frame": "I + fiil + once in a blue moon.",
+   "frame_tr": "Genelde cümlenin sonuna gelir. Zaten “çok nadir” demektir, cümle olumlu kurulur.",
+   "forms": [
+    "once* in a blue* moon*"
+   ],
+   "synonyms": [
+    "\\brarely\\b",
+    "\\bhardly\\s+ever\\b",
+    "\\bseldom\\b",
+    "\\balmost\\s+never\\b",
+    "\\bnot\\s+(?:very\\s+)?often\\b",
+    "\\bnever\\b",
+    "\\bonce\\s+a\\s+(?:year|month)\\b",
+    "\\bdon'?t\\s+(?:\\w+\\s+){1,6}(?:often|much|a\\s+lot)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:don'?t|doesn'?t|didn'?t|never|do not|does not)\\b[^.!?]{1,40}\\bonce in a blue moon\\b"
+     ],
+     "tr": "“Once in a blue moon” zaten “çok nadiren” demek. Cümleyi olumlu kur: I eat chips once in a blue moon.",
+     "id": "e11a",
+     "fix": [
+      [
+       "\\b(?:don'?t|do not|never) (\\w+)(?=[^.!?]*once in a blue moon)",
+       "$1"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e11p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:don'?t|do\\s+not|never|doesn'?t|didn'?t)\\b[^.!?,;]*\\bonce\\s+in\\s+a\\s+blue\\s+moon\\b"
+       ],
+       "tr": "“once in a blue moon” zaten “çok nadir” demek. Cümleyi olumlu kur: I go … once in a blue moon."
+      }
+     ],
+     "samples": [
+      "No, I go to the cinema once in a blue moon.",
+      "Once in a blue moon. I usually watch films at home.",
+      "Not really. We go there once in a blue moon."
+     ]
+    },
+    "e11p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:don'?t|do\\s+not|never|doesn'?t|didn'?t)\\b[^.!?,;]*\\bonce\\s+in\\s+a\\s+blue\\s+moon\\b"
+       ],
+       "tr": "“once in a blue moon” zaten “çok nadir” demek. Cümleyi olumlu kur: I go … once in a blue moon."
+      }
+     ],
+     "samples": [
+      "I see my cousin once in a blue moon because he lives in Van.",
+      "We meet once in a blue moon, usually on holidays.",
+      "He visits us once in a blue moon."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Does your brother ever clean his room?"
+     },
+     {
+      "speaker": "B",
+      "text": "Once in a blue moon!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Do you write letters?"
+     },
+     {
+      "speaker": "B",
+      "text": "Once in a blue moon. I usually send messages."
+     }
+    ]
+   ]
+  },
+  "e12": {
+   "frame": "It's / It was + a piece of cake.",
+   "frame_tr": "Kolay olan şeyi özne yap, sonra “is” ya da “was” kullan.",
+   "forms": [
+    "a piece* of cake*"
+   ],
+   "synonyms": [
+    "\\b(?:very|so|really|super|too)\\s+easy\\b",
+    "\\beasy\\b",
+    "\\bnot\\s+(?:difficult|hard)\\b",
+    "\\b(?:isn'?t|wasn'?t)\\s+(?:difficult|hard)\\b",
+    "\\bsimple\\b"
+   ],
+   "literal_note_tr": "Burada gerçek bir pastadan söz ediyor gibisin. Deyimde kolay olan şey özne olur: Riding a bike is a piece of cake.",
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:is|was|it's)\\s+(?:very|so|too)\\s+a\\s+piece\\s+of\\s+cake\\b"
+     ],
+     "tr": "Önüne “very” ya da “so” gelmez, zaten “çok kolay” demek.",
+     "id": "e12a",
+     "fix": [
+      [
+       "\\b(is|was|it's) (?:very|so|too) a piece\\b",
+       "$1 a piece"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e12p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:isn'?t|wasn'?t|not|won'?t\\s+be)\\s+(?:really\\s+)?a\\s+piece\\s+of\\s+cake\\b"
+       ],
+       "tr": "Kardeşine bunun kolay olduğunu söylüyorsun, cümle olumlu olmalı."
+      }
+     ],
+     "samples": [
+      "Don't be afraid. Riding a bike is a piece of cake!",
+      "It's a piece of cake. I'll hold the bike for you.",
+      "Trust me, it's a piece of cake after five minutes."
+     ]
+    },
+    "e12p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:isn'?t|wasn'?t|not|won'?t\\s+be)\\s+(?:really\\s+)?a\\s+piece\\s+of\\s+cake\\b"
+       ],
+       "tr": "Kurulum senin için kolaydı, cümle olumlu olmalı."
+      }
+     ],
+     "samples": [
+      "No, it was a piece of cake!",
+      "It was a piece of cake. I finished in ten minutes.",
+      "Not at all. Setting it up was a piece of cake."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Is it hard to make pancakes?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, it's a piece of cake! I can show you."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Did you find our house easily?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, it was a piece of cake with the map."
+     }
+    ]
+   ]
+  },
+  "e15": {
+   "frame": "It's raining / It was raining + cats and dogs.",
+   "frame_tr": "Özne her zaman “it”: It's raining…",
+   "forms": [
+    "raining*|rains|rained cats* and dogs*"
+   ],
+   "synonyms": [
+    "\\brain(?:s|ing|ed|y)?\\b(?:\\s+\\w+){0,4}\\s+(?:a\\s+lot|heavily|hard|very\\s+much|too\\s+much|so\\s+much)\\b",
+    "\\b(?:very|really|so)\\s+rainy\\b",
+    "\\bheavy\\s+rain\\b",
+    "\\b(?:it's|it\\s+is|it\\s+was)\\s+raining\\b",
+    "\\bpouring\\b",
+    "\\bstorm\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bit(?:'s|\\s+is|\\s+was)\\s+rain\\s+cats\\b"
+     ],
+     "tr": "Şu an yağıyorsa fiil -ing alır: raining.",
+     "id": "e15a",
+     "fix": [
+      [
+       "\\brain cats\\b",
+       "raining cats"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bit\\s+raining\\s+cats\\b"
+     ],
+     "tr": "“it” ile “raining” arasında “is” ya da “was” gerekir: It's raining.",
+     "id": "e15b",
+     "fix": [
+      [
+       "\\bit raining\\b",
+       "it's raining"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bit\\s+rains\\s+cats\\s+and\\s+dogs\\b[^.!?]*\\b(?:now|today|tonight|outside)\\b",
+      "\\blook\\b[^?]*\\bit\\s+rains\\s+cats\\s+and\\s+dogs\\b"
+     ],
+     "tr": "Şu anda yağıyorsa -ing gerekir: It's raining cats and dogs.",
+     "id": "e15c",
+     "fix": [
+      [
+       "\\bit rains\\b",
+       "it's raining"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e15p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:rained|poured|was\\s+raining|was\\s+pouring)\\b"
+       ],
+       "tr": "Yağmur şu an yağıyor: It's raining…"
+      }
+     ],
+     "samples": [
+      "No way! It's raining cats and dogs.",
+      "Look outside! It's raining cats and dogs. Let's stay at home.",
+      "Not today. It's raining cats and dogs, so we'll get wet."
+     ]
+    },
+    "e15p2": {
+     "samples": [
+      "I forgot my umbrella, and it's raining cats and dogs!",
+      "It was raining cats and dogs when I left school.",
+      "It's raining cats and dogs outside, Mum. I need a towel."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Why is your umbrella broken?"
+     },
+     {
+      "speaker": "B",
+      "text": "It was windy and it was raining cats and dogs!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Can we have the picnic today?"
+     },
+     {
+      "speaker": "B",
+      "text": "I don't think so. It's raining cats and dogs."
+     },
+     {
+      "speaker": "A",
+      "text": "Maybe tomorrow, then."
+     }
+    ]
+   ]
+  },
+  "e16": {
+   "frame": "That name / It + rings a bell.  Olumsuzu: It doesn't ring a bell.",
+   "frame_tr": "Tanıdık gelen şey özne olur, kişi değil: That name rings a bell.",
+   "forms": [
+    "rings*|ring|rang|ringing a bell*"
+   ],
+   "synonyms": [
+    "\\b(?:sounds?|looks?|seems?|is)\\s+(?:very\\s+|a\\s+bit\\s+|so\\s+)?familiar\\b",
+    "\\bi(?:'ve|\\s+have)?\\s+(?:think\\s+i(?:'ve|\\s+have)\\s+)?heard\\b",
+    "\\bi\\s+(?:don'?t|can'?t)\\s+(?:know|remember)\\b",
+    "\\bi\\s+think\\s+i\\s+know\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:that|it|this|name|he|she|song|face)\\s+ring\\s+a\\s+bell\\b"
+     ],
+     "tr": "“that, it, name” tekildir, fiil -s alır: rings.",
+     "id": "e16a",
+     "unless": [
+      "\\b(?:do|does|did|doesn'?t|didn'?t|don'?t|will|would|might|may|can|could)\\b"
+     ],
+     "fix": [
+      [
+       "\\bring a bell\\b",
+       "rings a bell"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bi\\s+(?:ring|rang|rings)\\s+a\\s+bell\\b"
+     ],
+     "tr": "Tanıdık gelen şey özne olur: That name rings a bell.",
+     "id": "e16b",
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\b(?:doesn'?t|didn'?t|don'?t|does\\s+not|did\\s+not)\\s+(?:rings|rang)\\b"
+     ],
+     "tr": "“doesn't / didn't” sonrasında fiil yalın kalır: ring.",
+     "id": "e16c",
+     "fix": [
+      [
+       "\\b(doesn'?t|didn'?t|don'?t|does not|did not) (?:rings|rang)\\b",
+       "$1 ring"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e16p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:doesn'?t|didn'?t|does\\s+not|did\\s+not|don'?t)\\s+(?:\\w+\\s+)?ring\\b"
+       ],
+       "tr": "Bu adı duymuş gibisin, cümle olumlu olmalı: That name rings a bell."
+      }
+     ],
+     "samples": [
+      "That name rings a bell. Is she on TV?",
+      "Hmm, it rings a bell, but I'm not sure.",
+      "Her name rings a bell. What songs does she sing?"
+     ]
+    },
+    "e16p2": {
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:doesn'?t|didn'?t|does\\s+not|did\\s+not|don'?t|not|never|isn'?t)\\b[^.!?]*\\b(?:ring|rings|rang|ringing)\\b"
+       ],
+       "tr": "Zeynep adı sana tanıdık gelmiyor, cümle olumsuz olmalı: That name doesn't ring a bell."
+      }
+     ],
+     "samples": [
+      "No, that name doesn't ring a bell.",
+      "Zeynep? Sorry, it doesn't ring a bell.",
+      "I'm not sure, Mum. Her name doesn't ring any bells."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Have you read a book called The Blue Door?"
+     },
+     {
+      "speaker": "B",
+      "text": "The title rings a bell, but I don't think I've read it."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Does this address ring a bell?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes! My dentist is on that street."
+     }
+    ]
+   ]
+  },
+  "e17": {
+   "frame": "You / Your message + made my day!",
+   "frame_tr": "Seni mutlu eden kişi ya da şey özne olur. Çoğunlukla geçmiş zaman: made.",
+   "forms": [
+    "made*|make|makes|making {poss} day*"
+   ],
+   "synonyms": [
+    "\\b(?:made|make|makes)\\s+me\\s+(?:so\\s+|very\\s+|really\\s+)?happy\\b",
+    "\\bi(?:'m|\\s+am)\\s+(?:so\\s+|very\\s+|really\\s+)?happy\\b",
+    "\\bthank(?:s|\\s+you)\\b",
+    "\\b(?:that|this|it)\\s+is\\s+(?:so\\s+|very\\s+)?(?:kind|nice|sweet)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\byou\\s+(?:are|were|'re)\\s+(?:made|make|making)\\s+my\\s+day\\b"
+     ],
+     "tr": "“are” gerekmez: You made my day!",
+     "id": "e17a",
+     "fix": [
+      [
+       "\\byou (?:are|were|'re) (?:made|make|making) my\\b",
+       "you made my"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\byou\\s+make\\s+my\\s+day\\b"
+     ],
+     "tr": "Az önce olan bir şey için geçmiş zaman daha doğal: You made my day!",
+     "id": "e17b",
+     "sev": "tip"
+    },
+    {
+     "patterns": [
+      "\\bmy\\s+day\\s+(?:very\\s+|so\\s+|more\\s+)?(?:beautiful|happy|good|nice|perfect|great|wonderful)\\b"
+     ],
+     "tr": "Sıfat eklemeye gerek yok: “made my day” zaten “günümü güzelleştirdin” demek.",
+     "id": "e17c",
+     "sev": "tip"
+    }
+   ],
+   "situations": {
+    "e17p1": {
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:my|our)\\s+(?:whole\\s+|entire\\s+)?day\\b"
+       ],
+       "tr": "Mutlu olan sensin: my day."
+      }
+     ],
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:didn'?t|don'?t|did\\s+not)\\s+make\\s+my\\b"
+       ],
+       "tr": "Mutlu oldun, cümle olumlu olmalı: You made my day!"
+      }
+     ],
+     "samples": [
+      "Thank you so much! You made my day!",
+      "Really? That made my day, teacher!",
+      "Your words made my day. I worked hard on that essay."
+     ]
+    },
+    "e17p2": {
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:my|our)\\s+(?:whole\\s+|entire\\s+)?day\\b"
+       ],
+       "tr": "Mutlu olan sensin: my day."
+      }
+     ],
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:didn'?t|don'?t|did\\s+not)\\s+make\\s+my\\b"
+       ],
+       "tr": "Mutlu oldun, cümle olumlu olmalı: You made my day!"
+      }
+     ],
+     "samples": [
+      "Haha, your message made my day!",
+      "You made my day! I really needed a laugh.",
+      "I had a terrible afternoon, but you made my day."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Your drawing is on the school website!"
+     },
+     {
+      "speaker": "B",
+      "text": "Really? You made my day!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Why are you smiling?"
+     },
+     {
+      "speaker": "B",
+      "text": "A little girl said I look like a princess. It made my day!"
+     }
+    ]
+   ]
+  },
+  "e20": {
+   "frame": "I couldn't agree more (with you).",
+   "frame_tr": "Olumsuz görünür ama “tamamen katılıyorum” demektir. “couldn't” hiç değişmez.",
+   "forms": [
+    "couldn't* agree* more*",
+    "could* not agree* more*"
+   ],
+   "synonyms": [
+    "\\bi\\s+(?:totally|completely|really|absolutely|also|strongly)?\\s*agree\\b",
+    "\\byou(?:'re|\\s+are)\\s+(?:so\\s+|totally\\s+|absolutely\\s+|completely\\s+)?right\\b",
+    "\\bme\\s+too\\b",
+    "\\bi\\s+think\\s+so\\b",
+    "\\b(?:exactly|absolutely|definitely)\\b",
+    "\\bsame\\s+(?:idea|opinion)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bagree\\s+(?:you|him|her|them)\\s+more\\b"
+     ],
+     "tr": "“agree” kişiyle “with” ister: agree with you more.",
+     "id": "e20a",
+     "fix": [
+      [
+       "\\bagree (you|him|her|them) more\\b",
+       "agree with $1 more"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bcouldn'?t\\s+(?:be\\s+)?agreed?\\s+more\\s+(?:to|for)\\s+(?:you|him|her|them)\\b"
+     ],
+     "tr": "Kişi “with” ile gelir: agree more with you.",
+     "id": "e20b",
+     "fix": [
+      [
+       "\\bmore (?:to|for) (you|him|her|them)\\b",
+       "more with $1"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e20p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:disagree|don'?t\\s+agree|do\\s+not\\s+agree)\\b"
+       ],
+       "tr": "Tamamen katılıyorsun. Cümlenin devamı da bunu söylemeli."
+      }
+     ],
+     "samples": [
+      "I couldn't agree more! We need more fruit and salad.",
+      "I couldn't agree more. Chips every day isn't healthy.",
+      "I couldn't agree more with you. Let's talk to the head teacher."
+     ]
+    },
+    "e20p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:disagree|don'?t\\s+agree|do\\s+not\\s+agree)\\b"
+       ],
+       "tr": "Tamamen katılıyorsun. Cümlenin devamı da bunu söylemeli."
+      }
+     ],
+     "samples": [
+      "I couldn't agree more. Phones are very distracting.",
+      "I couldn't agree more with you. We can't listen with our phones on.",
+      "I couldn't agree more! We can use them at break time."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Cats are the best pets."
+     },
+     {
+      "speaker": "B",
+      "text": "I couldn't agree more! Mine sleeps on my bed every night."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "This town needs a cinema."
+     },
+     {
+      "speaker": "B",
+      "text": "I couldn't agree more. There's nothing to do at the weekend."
+     }
+    ]
+   ]
+  },
+  "e21": {
+   "frame": "Speak of the devil! (+ Hi, … / Here he comes.)",
+   "frame_tr": "Tek başına söylenen bir ünlemdir. Hiç değişmez.",
+   "forms": [
+    "speak*|talk|speaking|talking of the devil*"
+   ],
+   "synonyms": [
+    "\\bwe\\s+were\\s+(?:just\\s+)?(?:talking|speaking)\\s+about\\s+(?:you|him|her)\\b",
+    "\\b(?:here|there)\\s+(?:he|she)\\s+(?:is|comes)\\b",
+    "\\blook\\s+who(?:'s|\\s+is)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:say|says|tell|talking|speaking)\\s+(?:of|about)\\s+(?:the\\s+)?devil\\b"
+     ],
+     "tr": "Kalıp değişmez: Speak of the devil!",
+     "id": "e21a",
+     "fix": [
+      [
+       "\\b(?:say|says|tell|talking|speaking) (?:of|about) (?:the )?devil\\b",
+       "speak of the devil"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e21p1": {
+     "samples": [
+      "Speak of the devil! Hi, Burak. Nice haircut!",
+      "Well, speak of the devil! We were just talking about your hair.",
+      "Speak of the devil, here comes Burak!"
+     ]
+    },
+    "e21p2": {
+     "samples": [
+      "Speak of the devil! It's Auntie on the phone.",
+      "Speak of the devil, she's calling us right now!",
+      "Wow, speak of the devil! Do you want to talk to her, Mum?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Has Mr Kaya checked our projects yet?"
+     },
+     {
+      "speaker": "B",
+      "text": "Speak of the devil! He's right behind you."
+     },
+     {
+      "speaker": "A",
+      "text": "Oh! Good morning, sir."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "I wonder what Grandpa is doing now."
+     },
+     {
+      "speaker": "B",
+      "text": "Speak of the devil! He's at the door with a cake."
+     }
+    ]
+   ]
+  },
+  "e22": {
+   "frame": "It's a small world! / What a small world!",
+   "frame_tr": "Bir tesadüfe şaşırınca söylenir. Önünde “a” olur.",
+   "forms": [
+    "small* world*"
+   ],
+   "synonyms": [
+    "\\bwhat\\s+a\\s+(?:coincidence|surprise)\\b",
+    "\\bi\\s+can'?t\\s+believe\\b",
+    "\\b(?:i'm|i\\s+am)\\s+(?:so\\s+|very\\s+|really\\s+)?surprised\\b"
+   ],
+   "literal_note_tr": "Kelimeler var ama ifade şöyle söylenir: It's a small world!",
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:it's|it\\s+is|what|such)\\s+(?:so\\s+|very\\s+)?small\\s+world\\b"
+     ],
+     "tr": "“small world” önüne “a” gelir: a small world.",
+     "id": "e22a",
+     "fix": [
+      [
+       "\\b(it's|it is|what|such) (?:so |very )?small world\\b",
+       "$1 a small world"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e22p1": {
+     "samples": [
+      "You're Ece's cousin? It's a small world!",
+      "Wow, it's a small world! She's my best friend.",
+      "No way! What a small world!"
+     ]
+    },
+    "e22p2": {
+     "samples": [
+      "Hi! It's a small world! Do you like the museum?",
+      "What a small world! We live in the same building.",
+      "I didn't expect to see you here. It's a small world!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "My uncle works at your dad's office."
+     },
+     {
+      "speaker": "B",
+      "text": "Really? What a small world!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "I was born in Trabzon."
+     },
+     {
+      "speaker": "B",
+      "text": "Me too! It's a small world. Which hospital?"
+     }
+    ]
+   ]
+  },
+  "e23": {
+   "frame": "Long time no see! (+ How are you?)",
+   "frame_tr": "Kalıp hiç değişmez. Sonuna “you” gelmez.",
+   "forms": [
+    "long* time* no* see"
+   ],
+   "synonyms": [
+    "\\bhaven'?t\\s+seen\\s+you\\b",
+    "\\b(?:it's|it\\s+has)\\s+been\\s+(?:a\\s+long\\s+time|years|ages)\\b",
+    "\\bi\\s+(?:really\\s+)?missed\\s+you\\b",
+    "\\b(?:nice|good|great|happy)\\s+to\\s+see\\s+you\\b",
+    "\\bhow\\s+are\\s+you\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\blong\\s+time,?\\s+no\\s+see\\s+(?:you|u|each)\\b"
+     ],
+     "tr": "Sonuna “you” gelmez: Long time no see!",
+     "id": "e23a",
+     "fix": [
+      [
+       "\\b(long time,? no see) (?:you|u|each other)\\b",
+       "$1"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e23p1": {
+     "samples": [
+      "Long time no see! You're so tall now!",
+      "Hey, long time no see! How are you?",
+      "Long time no see, cousin! Come in!"
+     ]
+    },
+    "e23p2": {
+     "samples": [
+      "Hi, Kerem! Long time no see!",
+      "Wow, long time no see! Do you still live near here?",
+      "Long time no see! How is your family?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Hi, coach! Do you remember me?"
+     },
+     {
+      "speaker": "B",
+      "text": "Of course! Long time no see! Do you still play volleyball?"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Long time no see! Where have you been?"
+     },
+     {
+      "speaker": "B",
+      "text": "I was in Germany for a year."
+     },
+     {
+      "speaker": "A",
+      "text": "Wow, tell me everything!"
+     }
+    ]
+   ]
+  },
+  "e24": {
+   "needs_be": "over the moon",
+   "frame": "I'm / She's / They were + over the moon (about / because …).",
+   "frame_tr": "“be” ya da “feel” ister: I'm over the moon.",
+   "forms": [
+    "over the moon*"
+   ],
+   "synonyms": [
+    "\\b(?:very|so|really|extremely|super)\\s+(?:happy|excited|glad)\\b",
+    "\\bhappy\\b",
+    "\\bexcited\\b",
+    "\\bhappiest\\b"
+   ],
+   "literal_note_tr": "Deyimde “over the moon” önünde bir his fiili olur: I'm over the moon.",
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:very|so)\\s+over\\s+the\\s+moon\\b"
+     ],
+     "tr": "Önüne “very” gelmez, zaten “çok mutlu” demek.",
+     "id": "e24a",
+     "sev": "tip",
+     "fix": [
+      [
+       "\\b(?:very|so) over the moon\\b",
+       "over the moon"
+      ]
+     ]
+    }
+   ],
+   "situations": {
+    "e24p1": {
+     "must": [
+      {
+       "patterns": [
+        "\\bi(?:'m|\\s+am|\\s+was|\\s+feel|\\s+felt)\\b[^.!?]*\\bover\\s+the\\s+moon\\b"
+       ],
+       "tr": "Mutlu olan sensin: I'm over the moon."
+      }
+     ],
+     "avoid": [
+      {
+       "patterns": [
+        "\\bnot\\s+(?:\\w+\\s+)?over\\s+the\\s+moon\\b"
+       ],
+       "tr": "Çok mutlusun, cümle olumlu olmalı."
+      }
+     ],
+     "samples": [
+      "I'm over the moon! This is the best present ever.",
+      "I'm over the moon because I'm going to the concert!",
+      "Thank you! I'm over the moon about these tickets."
+     ]
+    },
+    "e24p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\bi(?:'m|\\s+am|\\s+was|\\s+feel|\\s+felt)\\s+(?:\\w+\\s+)?over\\s+the\\s+moon\\b"
+       ],
+       "tr": "Burada mutlu olan kız kardeşin: She's over the moon."
+      },
+      {
+       "patterns": [
+        "\\bnot\\s+(?:\\w+\\s+)?over\\s+the\\s+moon\\b"
+       ],
+       "tr": "Kardeşin çok mutlu, cümle olumlu olmalı."
+      }
+     ],
+     "samples": [
+      "She won first prize, Mum! She's over the moon.",
+      "She's over the moon because her picture won.",
+      "My sister was over the moon when she heard her name."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "We're getting a puppy tomorrow!"
+     },
+     {
+      "speaker": "B",
+      "text": "Wow! Is your little brother excited?"
+     },
+     {
+      "speaker": "A",
+      "text": "He's over the moon!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "How did your parents feel about the new house?"
+     },
+     {
+      "speaker": "B",
+      "text": "They were over the moon."
+     }
+    ]
+   ]
+  },
+  "e25": {
+   "needs_be": "under the weather",
+   "frame": "I'm / I feel + (a bit) under the weather.",
+   "frame_tr": "“be” ya da “feel” ister. Hafif hastalıklar için söylenir.",
+   "forms": [
+    "under the weather*"
+   ],
+   "synonyms": [
+    "\\b(?:i'm|i\\s+am|i\\s+feel)\\s+(?:\\w+\\s+){0,2}(?:sick|ill|bad|tired|terrible|weak)\\b",
+    "\\b(?:don'?t|do\\s+not|not)\\s+feel(?:ing)?\\s+(?:\\w+\\s+)?(?:well|good)\\b",
+    "\\b(?:have|got|caught)\\s+a\\s+(?:cold|sore\\s+throat|fever|headache)\\b"
+   ],
+   "checks": [],
+   "situations": {
+    "e25p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:he|she|you|they)(?:'s|'re|\\s+is|\\s+are|\\s+feels?)\\s+(?:\\w+\\s+){0,2}under\\s+the\\s+weather\\b"
+       ],
+       "tr": "Hasta olan sensin: I'm a bit under the weather."
+      },
+      {
+       "patterns": [
+        "\\bnot\\s+(?:\\w+\\s+){0,2}under\\s+the\\s+weather\\b"
+       ],
+       "tr": "Kendini iyi hissetmiyorsun, cümle olumlu olmalı: I'm under the weather."
+      }
+     ],
+     "samples": [
+      "Sorry, I can't come today. I'm a bit under the weather.",
+      "I'm under the weather, so I want to stay at home.",
+      "Can we meet tomorrow? I feel a bit under the weather."
+     ]
+    },
+    "e25p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\b(?:he|she|you|they)(?:'s|'re|\\s+is|\\s+are|\\s+feels?)\\s+(?:\\w+\\s+){0,2}under\\s+the\\s+weather\\b"
+       ],
+       "tr": "Hasta olan sensin: I'm a bit under the weather."
+      },
+      {
+       "patterns": [
+        "\\bnot\\s+(?:\\w+\\s+){0,2}under\\s+the\\s+weather\\b"
+       ],
+       "tr": "Kendini iyi hissetmiyorsun, cümle olumlu olmalı: I'm under the weather."
+      }
+     ],
+     "samples": [
+      "I'm a bit under the weather today, teacher.",
+      "I'm OK, but I feel a bit under the weather.",
+      "I'm under the weather. Can I sit near the window?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Why didn't you eat your breakfast?"
+     },
+     {
+      "speaker": "B",
+      "text": "I'm a bit under the weather."
+     },
+     {
+      "speaker": "A",
+      "text": "Drink some hot tea, then."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Is Grandma coming with us?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, she's a bit under the weather today."
+     }
+    ]
+   ]
+  },
+  "e26": {
+   "needs_be": "fed up",
+   "frame": "I'm + fed up with + isim / -ing.",
+   "frame_tr": "Bıktığın şey “with” ile gelir. Fiil kullanırsan -ing alır: fed up with waiting.",
+   "forms": [
+    "fed* up"
+   ],
+   "synonyms": [
+    "\\b(?:sick|tired)\\s+of\\b",
+    "\\bi\\s+(?:really\\s+)?hate\\b",
+    "\\b(?:i'm|i\\s+am)\\s+(?:so\\s+|very\\s+|really\\s+)?(?:angry|tired|bored)\\b",
+    "\\bi\\s+can'?t\\s+(?:stand|take)\\b",
+    "\\bannoy(?:ing|ed|s)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bfed\\s+up\\s+of\\b"
+     ],
+     "tr": "“of” günlük konuşmada duyulur ama “with” her zaman doğrudur.",
+     "id": "e26a",
+     "sev": "tip",
+     "fix": [
+      [
+       "\\bfed up of\\b",
+       "fed up with"
+      ]
+     ]
+    },
+    {
+     "patterns": [
+      "\\bfed\\s+up\\s+(?:it|this|that|these|those|my|his|her|our|their|the|your)\\b"
+     ],
+     "tr": "Araya “with” gerekir: fed up with it.",
+     "id": "e26b",
+     "fix": [
+      [
+       "\\bfed up (it|this|that|these|those|my|his|her|our|their|the|your)\\b",
+       "fed up with $1"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bfed\\s+up\\s+with\\s+(?:wait|do|eat|study|listen|clean|hear|wake|work|watch|write|walk|go|wash|see)\\b"
+     ],
+     "tr": "“with” sonrasında fiil -ing alır: fed up with waiting.",
+     "id": "e26c",
+     "fix": [
+      [
+       "\\bfed up with (wait|do|eat|study|listen|clean|hear|work|watch|walk|go|wash|see)\\b",
+       "fed up with $1ing"
+      ],
+      [
+       "\\bfed up with (wak|writ)e\\b",
+       "fed up with $1ing"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bfed\\s+up\\s+to\\s+(?:wait|do|eat|study|listen|clean|hear|wake|work|watch|write|walk|go|wash|see)\\b"
+     ],
+     "tr": "“to” değil “with” gelir ve fiil -ing alır: fed up with waiting.",
+     "id": "e26d",
+     "fix": [
+      [
+       "\\bfed up to (wait|do|eat|study|listen|clean|hear|work|watch|walk|go|wash|see)\\b",
+       "fed up with $1ing"
+      ],
+      [
+       "\\bfed up to (wak|writ)e\\b",
+       "fed up with $1ing"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e26p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\bnot\\s+(?:\\w+\\s+)?fed\\s+up\\b"
+       ],
+       "tr": "Bundan bıktın, cümle olumlu olmalı: I'm fed up with…"
+      }
+     ],
+     "samples": [
+      "I'm fed up with that dog! It barks all night.",
+      "I'm so fed up with the noise. I can't sleep.",
+      "We're fed up with our neighbour's dog."
+     ]
+    },
+    "e26p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\bnot\\s+(?:\\w+\\s+)?fed\\s+up\\b"
+       ],
+       "tr": "Bundan bıktın, cümle olumlu olmalı: I'm fed up with…"
+      }
+     ],
+     "samples": [
+      "I'm fed up with this Wi-Fi! It never works.",
+      "The Wi-Fi is off again. I'm so fed up with it!",
+      "I'm fed up with losing my homework every day."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Is the lift broken again?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes! I'm fed up with climbing six floors."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "You look angry. What happened?"
+     },
+     {
+      "speaker": "B",
+      "text": "My sister uses my things without asking. I'm fed up with it."
+     }
+    ]
+   ]
+  },
+  "e29": {
+   "frame": "My mouth is watering. / It makes my mouth water.",
+   "frame_tr": "“is” ile watering, “makes” ile water kullanılır.",
+   "forms": [
+    "{poss} mouth* {be} watering*"
+   ],
+   "synonyms": [
+    "\\b(?:looks?|smells?|seems?)\\s+(?:so\\s+|very\\s+|really\\s+)?(?:delicious|good|great|amazing|tasty|yummy|nice)\\b",
+    "\\bi(?:'m|\\s+am)\\s+(?:so\\s+|very\\s+|really\\s+)?hungry\\b",
+    "\\bi\\s+want\\s+(?:to\\s+eat|some)\\b",
+    "\\bdelicious\\b",
+    "\\byummy\\b"
+   ],
+   "literal_note_tr": "Su içmekten söz ediyor gibisin. İfade şöyle: My mouth is watering.",
+   "checks": [
+    {
+     "patterns": [
+      "\\bmouth(?:'s|\\s+is|\\s+was)\\s+water\\b"
+     ],
+     "tr": "“is” sonrasında fiil -ing alır: watering.",
+     "id": "e29a",
+     "fix": [
+      [
+       "\\bmouth('s| is| was) water\\b",
+       "mouth$1 watering"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bmy\\s+mouth\\s+watering\\b"
+     ],
+     "tr": "“is” eksik: My mouth is watering.",
+     "id": "e29b",
+     "unless": [
+      "\\b(?:makes?|made|making|keeps?)\\b"
+     ],
+     "fix": [
+      [
+       "\\bmy mouth watering\\b",
+       "my mouth is watering"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bmakes?\\s+my\\s+mouth\\s+(?:watering|waters|watered)\\b"
+     ],
+     "tr": "“makes my mouth” sonrasında yalın hâl gelir: water.",
+     "id": "e29c",
+     "fix": [
+      [
+       "\\b(makes? my mouth) (?:watering|waters|watered)\\b",
+       "$1 water"
+      ]
+     ],
+     "sev": "error"
+    },
+    {
+     "patterns": [
+      "\\bmouth\\s+is\\s+watered\\b"
+     ],
+     "tr": "Şu an sulanıyor: watering.",
+     "id": "e29d",
+     "fix": [
+      [
+       "\\bmouth is watered\\b",
+       "mouth is watering"
+      ]
+     ],
+     "sev": "error"
+    }
+   ],
+   "situations": {
+    "e29p1": {
+     "must": [
+      {
+       "patterns": [
+        "\\bmy\\s+mouth\\b",
+        "\\bmouth-?\\s?watering\\b"
+       ],
+       "tr": "Ağzı sulanan sensin: my mouth."
+      }
+     ],
+     "avoid": [
+      {
+       "patterns": [
+        "\\bmouth\\s+(?:isn'?t|is\\s+not|doesn'?t)\\b"
+       ],
+       "tr": "Canın çekiyor, cümle olumlu olmalı: My mouth is watering."
+      }
+     ],
+     "samples": [
+      "Wow, my mouth is watering! Can I come to your house?",
+      "My mouth is watering! Please save some for me.",
+      "That photo makes my mouth water. I'm so hungry!"
+     ]
+    },
+    "e29p2": {
+     "must": [
+      {
+       "patterns": [
+        "\\bmy\\s+mouth\\b",
+        "\\bmouth-?\\s?watering\\b"
+       ],
+       "tr": "Ağzı sulanan sensin: my mouth."
+      }
+     ],
+     "avoid": [
+      {
+       "patterns": [
+        "\\bmouth\\s+(?:isn'?t|is\\s+not|doesn'?t)\\b"
+       ],
+       "tr": "Canın çekiyor, cümle olumlu olmalı: My mouth is watering."
+      }
+     ],
+     "samples": [
+      "Mmm, can you smell that? My mouth is watering.",
+      "My mouth is watering! Let's buy two simits.",
+      "Fresh bread always makes my mouth water."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Dad is grilling meatballs in the garden."
+     },
+     {
+      "speaker": "B",
+      "text": "I know. My mouth is watering!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Do you want to see the menu?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes! Oh, look at that burger. My mouth is watering."
+     }
+    ]
+   ]
+  },
+  "e30": {
+   "frame": "Hang in there! (+ cesaret veren bir cümle)",
+   "frame_tr": "Zorlanan birine söylenir. Kelimeleri değişmez.",
+   "forms": [
+    "hang*|hanging in there*"
+   ],
+   "synonyms": [
+    "\\b(?:don'?t|do\\s+not|never)\\s+(?:give|stop)\\s*(?:up)?\\b",
+    "\\bkeep\\s+going\\b",
+    "\\bbe\\s+(?:strong|patient)\\b",
+    "\\bstay\\s+strong\\b",
+    "\\byou\\s+can\\s+do\\s+it\\b",
+    "\\bget\\s+well\\b",
+    "\\bcome\\s+on\\b"
+   ],
+   "checks": [],
+   "situations": {
+    "e30p1": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\bi(?:'m|\\s+am)\\s+hanging\\s+in\\s+there\\b"
+       ],
+       "tr": "Karşındakine cesaret veriyorsun: Hang in there!"
+      }
+     ],
+     "samples": [
+      "Hang in there! Six weeks will pass quickly.",
+      "Hang in there, I'll visit you every weekend.",
+      "I know it's boring, but hang in there!"
+     ]
+    },
+    "e30p2": {
+     "avoid": [
+      {
+       "patterns": [
+        "\\bi(?:'m|\\s+am)\\s+hanging\\s+in\\s+there\\b"
+       ],
+       "tr": "Karşındakine cesaret veriyorsun: Hang in there!"
+      }
+     ],
+     "samples": [
+      "Hang in there! There's only one week left.",
+      "Hang in there, you're almost ready for the race.",
+      "You're doing great. Hang in there!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I miss my family so much. This camp is too long."
+     },
+     {
+      "speaker": "B",
+      "text": "Hang in there! We're going home on Sunday."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "The dentist says I need braces for a year."
+     },
+     {
+      "speaker": "B",
+      "text": "Hang in there. Your teeth will look great!"
+     }
+    ]
+   ]
+  }
+ }
+}

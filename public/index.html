@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Beyond Words</title>
+  <meta name="description" content="İngilizce deyim ve günlük ifadeleri bağlam içinde öğren.">
+  <meta name="theme-color" content="#2b5cff">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Beyond Words">
+  <link rel="stylesheet" href="/css/app.css">
+  <!-- Yazı tipleri: sayfayı bekletmeden yüklenir; ulaşılamazsa cihazın kendi yazı tipi kullanılır. -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" crossorigin media="print" onload="this.media='all'"
+        href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Gabarito:wght@400..900&display=swap">
+</head>
+<body data-view="boot">
+  <div class="shell">
+    <header class="side">
+      <a href="#/home" class="brand">Beyond Words</a>
+      <nav id="menu" class="menu" aria-label="Ana menü"></nav>
+      <div class="side-foot">
+        <p id="status" class="status" aria-live="polite"></p>
+        <div id="side-links" class="side-links"></div>
+      </div>
+    </header>
+    <main id="app" class="main">Yükleniyor…</main>
+  </div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Bu uygulama için JavaScript gerekli.</noscript>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

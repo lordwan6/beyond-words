@@ -1,0 +1,1797 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "daily",
+      "en": "Daily Expressions",
+      "tr": "Günlük ifadeler"
+    },
+    {
+      "id": "idioms",
+      "en": "Idioms",
+      "tr": "Deyimler"
+    },
+    {
+      "id": "social",
+      "en": "Social Expressions",
+      "tr": "Sosyal ifadeler"
+    },
+    {
+      "id": "feelings",
+      "en": "Feelings and Reactions",
+      "tr": "Duygular ve tepkiler"
+    }
+  ],
+  "expressions": [
+    {
+      "id": "e01",
+      "text": "Look at the red fox!",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 01",
+      "tr_equivalent": "test deyimi 01",
+      "literal_tr": "red fox kelimesi kelimesine 01",
+      "en_explanation": "Test explanation number 01.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a red fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 01 mean?",
+        "options": [
+          "quiz meaning 01-0",
+          "quiz meaning 01-1",
+          "quiz meaning 01-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e01p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 01-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 01-1)."
+        },
+        {
+          "id": "e01p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 01-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 01-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bred fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a red fox today.",
+          "They have two red foxes at home.",
+          "My RED  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is red.",
+          "A red car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e02",
+      "text": "Look at the blue fox!",
+      "category": "idioms",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 02",
+      "tr_equivalent": "test deyimi 02",
+      "literal_tr": "blue fox kelimesi kelimesine 02",
+      "en_explanation": "Test explanation number 02.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a blue fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 02 mean?",
+        "options": [
+          "quiz meaning 02-0",
+          "quiz meaning 02-1",
+          "quiz meaning 02-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e02p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 02-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 02-1)."
+        },
+        {
+          "id": "e02p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 02-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 02-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bblue fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a blue fox today.",
+          "They have two blue foxes at home.",
+          "My BLUE  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is blue.",
+          "A blue car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e03",
+      "text": "Look at the green fox!",
+      "category": "social",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 03",
+      "tr_equivalent": null,
+      "literal_tr": "green fox kelimesi kelimesine 03",
+      "en_explanation": "Test explanation number 03.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a green fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 03 mean?",
+        "options": [
+          "quiz meaning 03-0",
+          "quiz meaning 03-1",
+          "quiz meaning 03-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e03p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 03-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 03-1)."
+        },
+        {
+          "id": "e03p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 03-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 03-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bgreen fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a green fox today.",
+          "They have two green foxes at home.",
+          "My GREEN  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is green.",
+          "A green car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e04",
+      "text": "Look at the yellow fox!",
+      "category": "feelings",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 04",
+      "tr_equivalent": "test deyimi 04",
+      "literal_tr": "yellow fox kelimesi kelimesine 04",
+      "en_explanation": "Test explanation number 04.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a yellow fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 04 mean?",
+        "options": [
+          "quiz meaning 04-0",
+          "quiz meaning 04-1",
+          "quiz meaning 04-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e04p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 04-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 04-1)."
+        },
+        {
+          "id": "e04p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 04-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 04-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\byellow fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a yellow fox today.",
+          "They have two yellow foxes at home.",
+          "My YELLOW  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is yellow.",
+          "A yellow car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e05",
+      "text": "Look at the purple fox!",
+      "category": "daily",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 05",
+      "tr_equivalent": "test deyimi 05",
+      "literal_tr": "purple fox kelimesi kelimesine 05",
+      "en_explanation": "Test explanation number 05.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a purple fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 05 mean?",
+        "options": [
+          "quiz meaning 05-0",
+          "quiz meaning 05-1",
+          "quiz meaning 05-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e05p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 05-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 05-1)."
+        },
+        {
+          "id": "e05p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 05-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 05-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bpurple fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a purple fox today.",
+          "They have two purple foxes at home.",
+          "My PURPLE  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is purple.",
+          "A purple car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e06",
+      "text": "Look at the orange fox!",
+      "category": "idioms",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 06",
+      "tr_equivalent": null,
+      "literal_tr": "orange fox kelimesi kelimesine 06",
+      "en_explanation": "Test explanation number 06.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a orange fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 06 mean?",
+        "options": [
+          "quiz meaning 06-0",
+          "quiz meaning 06-1",
+          "quiz meaning 06-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e06p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 06-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 06-1)."
+        },
+        {
+          "id": "e06p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 06-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 06-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\borange fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a orange fox today.",
+          "They have two orange foxes at home.",
+          "My ORANGE  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is orange.",
+          "A orange car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e07",
+      "text": "Look at the pink fox!",
+      "category": "social",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 07",
+      "tr_equivalent": "test deyimi 07",
+      "literal_tr": "pink fox kelimesi kelimesine 07",
+      "en_explanation": "Test explanation number 07.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a pink fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 07 mean?",
+        "options": [
+          "quiz meaning 07-0",
+          "quiz meaning 07-1",
+          "quiz meaning 07-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e07p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 07-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 07-1)."
+        },
+        {
+          "id": "e07p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 07-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 07-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bpink fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a pink fox today.",
+          "They have two pink foxes at home.",
+          "My PINK  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is pink.",
+          "A pink car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e08",
+      "text": "Look at the brown fox!",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 08",
+      "tr_equivalent": "test deyimi 08",
+      "literal_tr": "brown fox kelimesi kelimesine 08",
+      "en_explanation": "Test explanation number 08.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a brown fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 08 mean?",
+        "options": [
+          "quiz meaning 08-0",
+          "quiz meaning 08-1",
+          "quiz meaning 08-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e08p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 08-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 08-1)."
+        },
+        {
+          "id": "e08p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 08-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 08-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bbrown fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a brown fox today.",
+          "They have two brown foxes at home.",
+          "My BROWN  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is brown.",
+          "A brown car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e09",
+      "text": "Look at the silver fox!",
+      "category": "daily",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 09",
+      "tr_equivalent": null,
+      "literal_tr": "silver fox kelimesi kelimesine 09",
+      "en_explanation": "Test explanation number 09.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a silver fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 09 mean?",
+        "options": [
+          "quiz meaning 09-0",
+          "quiz meaning 09-1",
+          "quiz meaning 09-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e09p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 09-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 09-1)."
+        },
+        {
+          "id": "e09p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 09-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 09-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bsilver fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a silver fox today.",
+          "They have two silver foxes at home.",
+          "My SILVER  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is silver.",
+          "A silver car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e10",
+      "text": "Look at the golden fox!",
+      "category": "idioms",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 10",
+      "tr_equivalent": "test deyimi 10",
+      "literal_tr": "golden fox kelimesi kelimesine 10",
+      "en_explanation": "Test explanation number 10.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a golden fox near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 10 mean?",
+        "options": [
+          "quiz meaning 10-0",
+          "quiz meaning 10-1",
+          "quiz meaning 10-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e10p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 10-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 10-1)."
+        },
+        {
+          "id": "e10p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 10-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 10-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bgolden fox(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a golden fox today.",
+          "They have two golden foxes at home.",
+          "My GOLDEN  Fox is sleeping."
+        ],
+        "negative": [
+          "The fox is golden.",
+          "A golden car stopped near the fox."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e11",
+      "text": "Look at the red cat!",
+      "category": "social",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 11",
+      "tr_equivalent": "test deyimi 11",
+      "literal_tr": "red cat kelimesi kelimesine 11",
+      "en_explanation": "Test explanation number 11.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a red cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 11 mean?",
+        "options": [
+          "quiz meaning 11-0",
+          "quiz meaning 11-1",
+          "quiz meaning 11-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e11p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 11-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 11-1)."
+        },
+        {
+          "id": "e11p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 11-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 11-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bred cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a red cat today.",
+          "They have two red cats at home.",
+          "My RED  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is red.",
+          "A red car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e12",
+      "text": "Look at the blue cat!",
+      "category": "feelings",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 12",
+      "tr_equivalent": null,
+      "literal_tr": "blue cat kelimesi kelimesine 12",
+      "en_explanation": "Test explanation number 12.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a blue cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 12 mean?",
+        "options": [
+          "quiz meaning 12-0",
+          "quiz meaning 12-1",
+          "quiz meaning 12-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e12p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 12-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 12-1)."
+        },
+        {
+          "id": "e12p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 12-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 12-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bblue cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a blue cat today.",
+          "They have two blue cats at home.",
+          "My BLUE  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is blue.",
+          "A blue car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e13",
+      "text": "Look at the green cat!",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 13",
+      "tr_equivalent": "test deyimi 13",
+      "literal_tr": "green cat kelimesi kelimesine 13",
+      "en_explanation": "Test explanation number 13.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a green cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 13 mean?",
+        "options": [
+          "quiz meaning 13-0",
+          "quiz meaning 13-1",
+          "quiz meaning 13-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e13p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 13-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 13-1)."
+        },
+        {
+          "id": "e13p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 13-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 13-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bgreen cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a green cat today.",
+          "They have two green cats at home.",
+          "My GREEN  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is green.",
+          "A green car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e14",
+      "text": "Look at the yellow cat!",
+      "category": "idioms",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 14",
+      "tr_equivalent": "test deyimi 14",
+      "literal_tr": "yellow cat kelimesi kelimesine 14",
+      "en_explanation": "Test explanation number 14.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a yellow cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 14 mean?",
+        "options": [
+          "quiz meaning 14-0",
+          "quiz meaning 14-1",
+          "quiz meaning 14-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e14p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 14-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 14-1)."
+        },
+        {
+          "id": "e14p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 14-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 14-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\byellow cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a yellow cat today.",
+          "They have two yellow cats at home.",
+          "My YELLOW  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is yellow.",
+          "A yellow car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e15",
+      "text": "Look at the purple cat!",
+      "category": "social",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 15",
+      "tr_equivalent": null,
+      "literal_tr": "purple cat kelimesi kelimesine 15",
+      "en_explanation": "Test explanation number 15.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a purple cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 15 mean?",
+        "options": [
+          "quiz meaning 15-0",
+          "quiz meaning 15-1",
+          "quiz meaning 15-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e15p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 15-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 15-1)."
+        },
+        {
+          "id": "e15p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 15-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 15-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bpurple cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a purple cat today.",
+          "They have two purple cats at home.",
+          "My PURPLE  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is purple.",
+          "A purple car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e16",
+      "text": "Look at the orange cat!",
+      "category": "feelings",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 16",
+      "tr_equivalent": "test deyimi 16",
+      "literal_tr": "orange cat kelimesi kelimesine 16",
+      "en_explanation": "Test explanation number 16.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a orange cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 16 mean?",
+        "options": [
+          "quiz meaning 16-0",
+          "quiz meaning 16-1",
+          "quiz meaning 16-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e16p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 16-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 16-1)."
+        },
+        {
+          "id": "e16p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 16-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 16-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\borange cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a orange cat today.",
+          "They have two orange cats at home.",
+          "My ORANGE  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is orange.",
+          "A orange car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e17",
+      "text": "Look at the pink cat!",
+      "category": "daily",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 17",
+      "tr_equivalent": "test deyimi 17",
+      "literal_tr": "pink cat kelimesi kelimesine 17",
+      "en_explanation": "Test explanation number 17.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a pink cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 17 mean?",
+        "options": [
+          "quiz meaning 17-0",
+          "quiz meaning 17-1",
+          "quiz meaning 17-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e17p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 17-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 17-1)."
+        },
+        {
+          "id": "e17p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 17-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 17-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bpink cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a pink cat today.",
+          "They have two pink cats at home.",
+          "My PINK  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is pink.",
+          "A pink car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e18",
+      "text": "Look at the brown cat!",
+      "category": "idioms",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 18",
+      "tr_equivalent": null,
+      "literal_tr": "brown cat kelimesi kelimesine 18",
+      "en_explanation": "Test explanation number 18.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a brown cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 18 mean?",
+        "options": [
+          "quiz meaning 18-0",
+          "quiz meaning 18-1",
+          "quiz meaning 18-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e18p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 18-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 18-1)."
+        },
+        {
+          "id": "e18p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 18-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 18-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bbrown cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a brown cat today.",
+          "They have two brown cats at home.",
+          "My BROWN  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is brown.",
+          "A brown car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e19",
+      "text": "Look at the silver cat!",
+      "category": "social",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 19",
+      "tr_equivalent": "test deyimi 19",
+      "literal_tr": "silver cat kelimesi kelimesine 19",
+      "en_explanation": "Test explanation number 19.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a silver cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 19 mean?",
+        "options": [
+          "quiz meaning 19-0",
+          "quiz meaning 19-1",
+          "quiz meaning 19-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e19p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 19-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 19-1)."
+        },
+        {
+          "id": "e19p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 19-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 19-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bsilver cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a silver cat today.",
+          "They have two silver cats at home.",
+          "My SILVER  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is silver.",
+          "A silver car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e20",
+      "text": "Look at the golden cat!",
+      "category": "feelings",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 20",
+      "tr_equivalent": "test deyimi 20",
+      "literal_tr": "golden cat kelimesi kelimesine 20",
+      "en_explanation": "Test explanation number 20.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a golden cat near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 20 mean?",
+        "options": [
+          "quiz meaning 20-0",
+          "quiz meaning 20-1",
+          "quiz meaning 20-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e20p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 20-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 20-1)."
+        },
+        {
+          "id": "e20p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 20-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 20-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bgolden cat(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a golden cat today.",
+          "They have two golden cats at home.",
+          "My GOLDEN  Cat is sleeping."
+        ],
+        "negative": [
+          "The cat is golden.",
+          "A golden car stopped near the cat."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e21",
+      "text": "Look at the red owl!",
+      "category": "daily",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 21",
+      "tr_equivalent": null,
+      "literal_tr": "red owl kelimesi kelimesine 21",
+      "en_explanation": "Test explanation number 21.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a red owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 21 mean?",
+        "options": [
+          "quiz meaning 21-0",
+          "quiz meaning 21-1",
+          "quiz meaning 21-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e21p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 21-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 21-1)."
+        },
+        {
+          "id": "e21p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 21-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 21-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bred owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a red owl today.",
+          "They have two red owls at home.",
+          "My RED  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is red.",
+          "A red car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e22",
+      "text": "Look at the blue owl!",
+      "category": "idioms",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 22",
+      "tr_equivalent": "test deyimi 22",
+      "literal_tr": "blue owl kelimesi kelimesine 22",
+      "en_explanation": "Test explanation number 22.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a blue owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 22 mean?",
+        "options": [
+          "quiz meaning 22-0",
+          "quiz meaning 22-1",
+          "quiz meaning 22-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e22p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 22-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 22-1)."
+        },
+        {
+          "id": "e22p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 22-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 22-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bblue owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a blue owl today.",
+          "They have two blue owls at home.",
+          "My BLUE  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is blue.",
+          "A blue car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e23",
+      "text": "Look at the green owl!",
+      "category": "social",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 23",
+      "tr_equivalent": "test deyimi 23",
+      "literal_tr": "green owl kelimesi kelimesine 23",
+      "en_explanation": "Test explanation number 23.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a green owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 23 mean?",
+        "options": [
+          "quiz meaning 23-0",
+          "quiz meaning 23-1",
+          "quiz meaning 23-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e23p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 23-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 23-1)."
+        },
+        {
+          "id": "e23p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 23-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 23-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bgreen owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a green owl today.",
+          "They have two green owls at home.",
+          "My GREEN  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is green.",
+          "A green car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e24",
+      "text": "Look at the yellow owl!",
+      "category": "feelings",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 24",
+      "tr_equivalent": null,
+      "literal_tr": "yellow owl kelimesi kelimesine 24",
+      "en_explanation": "Test explanation number 24.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a yellow owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 24 mean?",
+        "options": [
+          "quiz meaning 24-0",
+          "quiz meaning 24-1",
+          "quiz meaning 24-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e24p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 24-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 24-1)."
+        },
+        {
+          "id": "e24p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 24-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 24-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\byellow owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a yellow owl today.",
+          "They have two yellow owls at home.",
+          "My YELLOW  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is yellow.",
+          "A yellow car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e25",
+      "text": "Look at the purple owl!",
+      "category": "daily",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 25",
+      "tr_equivalent": "test deyimi 25",
+      "literal_tr": "purple owl kelimesi kelimesine 25",
+      "en_explanation": "Test explanation number 25.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a purple owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 25 mean?",
+        "options": [
+          "quiz meaning 25-0",
+          "quiz meaning 25-1",
+          "quiz meaning 25-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e25p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 25-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 25-1)."
+        },
+        {
+          "id": "e25p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 25-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 25-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bpurple owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a purple owl today.",
+          "They have two purple owls at home.",
+          "My PURPLE  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is purple.",
+          "A purple car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e26",
+      "text": "Look at the orange owl!",
+      "category": "idioms",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 26",
+      "tr_equivalent": "test deyimi 26",
+      "literal_tr": "orange owl kelimesi kelimesine 26",
+      "en_explanation": "Test explanation number 26.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a orange owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 26 mean?",
+        "options": [
+          "quiz meaning 26-0",
+          "quiz meaning 26-1",
+          "quiz meaning 26-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e26p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 26-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 26-1)."
+        },
+        {
+          "id": "e26p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 26-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 26-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\borange owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a orange owl today.",
+          "They have two orange owls at home.",
+          "My ORANGE  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is orange.",
+          "A orange car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e27",
+      "text": "Look at the pink owl!",
+      "category": "social",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 27",
+      "tr_equivalent": null,
+      "literal_tr": "pink owl kelimesi kelimesine 27",
+      "en_explanation": "Test explanation number 27.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a pink owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 27 mean?",
+        "options": [
+          "quiz meaning 27-0",
+          "quiz meaning 27-1",
+          "quiz meaning 27-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e27p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 27-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 27-1)."
+        },
+        {
+          "id": "e27p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 27-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 27-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bpink owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a pink owl today.",
+          "They have two pink owls at home.",
+          "My PINK  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is pink.",
+          "A pink car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e28",
+      "text": "Look at the brown owl!",
+      "category": "feelings",
+      "level": "A2",
+      "similarity": "direct",
+      "tr_meaning": "Test anlamı 28",
+      "tr_equivalent": "test deyimi 28",
+      "literal_tr": "brown owl kelimesi kelimesine 28",
+      "en_explanation": "Test explanation number 28.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a brown owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 28 mean?",
+        "options": [
+          "quiz meaning 28-0",
+          "quiz meaning 28-1",
+          "quiz meaning 28-2"
+        ],
+        "answer": 0
+      },
+      "practice": [
+        {
+          "id": "e28p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 28-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 28-1)."
+        },
+        {
+          "id": "e28p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 28-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 28-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bbrown owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a brown owl today.",
+          "They have two brown owls at home.",
+          "My BROWN  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is brown.",
+          "A brown car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e29",
+      "text": "Look at the silver owl!",
+      "category": "daily",
+      "level": "B1",
+      "similarity": "different_image",
+      "tr_meaning": "Test anlamı 29",
+      "tr_equivalent": "test deyimi 29",
+      "literal_tr": "silver owl kelimesi kelimesine 29",
+      "en_explanation": "Test explanation number 29.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a silver owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 29 mean?",
+        "options": [
+          "quiz meaning 29-0",
+          "quiz meaning 29-1",
+          "quiz meaning 29-2"
+        ],
+        "answer": 1
+      },
+      "practice": [
+        {
+          "id": "e29p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 29-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 29-1)."
+        },
+        {
+          "id": "e29p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 29-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 29-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bsilver owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a silver owl today.",
+          "They have two silver owls at home.",
+          "My SILVER  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is silver.",
+          "A silver car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    },
+    {
+      "id": "e30",
+      "text": "Look at the golden owl!",
+      "category": "idioms",
+      "level": "B2",
+      "similarity": "no_equivalent",
+      "tr_meaning": "Test anlamı 30",
+      "tr_equivalent": null,
+      "literal_tr": "golden owl kelimesi kelimesine 30",
+      "en_explanation": "Test explanation number 30.",
+      "usage_note_tr": "Arkadaşlar arasında kullanılır.",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": "What did you see in the garden?"
+        },
+        {
+          "speaker": "B",
+          "text": "I saw a golden owl near the tree!"
+        }
+      ],
+      "quiz": {
+        "question": "What does the expression number 30 mean?",
+        "options": [
+          "quiz meaning 30-0",
+          "quiz meaning 30-1",
+          "quiz meaning 30-2"
+        ],
+        "answer": 2
+      },
+      "practice": [
+        {
+          "id": "e30p1",
+          "situation_tr": "Arkadaşına bahçede gördüğün hayvanı anlat (alıştırma 30-1).",
+          "situation_en": "Tell your friend about the animal you saw in the garden (practice 30-1)."
+        },
+        {
+          "id": "e30p2",
+          "situation_tr": "Kardeşin hayvanların rengini soruyor (alıştırma 30-2).",
+          "situation_en": "Your brother asks about the colours of the animals (practice 30-2)."
+        }
+      ],
+      "match": {
+        "patterns": [
+          "\\bgolden owl(?:es|s)?\\b"
+        ],
+        "positive": [
+          "I saw a golden owl today.",
+          "They have two golden owls at home.",
+          "My GOLDEN  Owl is sleeping."
+        ],
+        "negative": [
+          "The owl is golden.",
+          "A golden car stopped near the owl."
+        ]
+      },
+      "group": null,
+      "verified": false
+    }
+  ]
+}

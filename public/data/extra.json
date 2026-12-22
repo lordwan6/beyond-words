@@ -1,0 +1,4867 @@
+{
+ "version": 1,
+ "expressions": [
+  {
+   "id": "x01",
+   "text": "I could eat a horse!",
+   "category": "feelings",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Çok açım!",
+   "tr_equivalent": "Kurt gibi açım!",
+   "literal_tr": "Bir at yiyebilirim!",
+   "en_explanation": "You say it when you are extremely hungry.",
+   "usage_note_tr": "Samimi ve şakacı bir abartı. Tek başına ya da “I'm so hungry (that) I could eat a horse” diye söylenir. “Could” değişmez.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "When's dinner? I could eat a horse!"
+    },
+    {
+     "speaker": "B",
+     "text": "In ten minutes. Have some bread first."
+    }
+   ],
+   "quiz": {
+    "question": "“I missed lunch. I could eat a horse!” What does the speaker mean?",
+    "options": [
+     "I like horses very much.",
+     "I'm extremely hungry.",
+     "I want to try new food.",
+     "I'm too full to eat."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x01p1",
+     "situation_tr": "Bütün gün yürüyüş yaptın, hiçbir şey yemedin. Eve girince ne dersin?",
+     "situation_en": "You walked all day and didn't eat anything. What do you say when you get home?"
+    },
+    {
+     "id": "x01p2",
+     "situation_tr": "Yüzme antrenmanı bitti, arkadaşın “Bir şeyler yiyelim mi?” diye soruyor.",
+     "situation_en": "Swimming practice is over and your friend asks, “Shall we get some food?”"
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bcould\\s+(?:\\w+\\s+)?eat\\s+a\\s+(?:whole\\s+)?horse\\b"
+    ],
+    "positive": [
+     "I'm so hungry that I could eat a horse.",
+     "I could eat a horse right now!",
+     "We could eat a horse after the match."
+    ],
+    "negative": [
+     "I could eat a sandwich.",
+     "My uncle has a horse.",
+     "The horse is eating grass."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x02",
+   "text": "I have a sweet tooth.",
+   "category": "feelings",
+   "level": "B1",
+   "similarity": "no_equivalent",
+   "tr_meaning": "Tatlıya bayılırım.",
+   "tr_equivalent": null,
+   "literal_tr": "Tatlı bir dişim var.",
+   "en_explanation": "To like sweet food, such as cake and chocolate, very much.",
+   "usage_note_tr": "Her ortamda söylenir. Tek bir diş vardır: “sweet teeth” olmaz. Türkçede hazır bir deyimi yok, “tatlıya düşkünüm” deriz.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "You're having dessert again?"
+    },
+    {
+     "speaker": "B",
+     "text": "I can't help it. I have a sweet tooth."
+    }
+   ],
+   "quiz": {
+    "question": "“My grandpa has a sweet tooth.” What does he like?",
+    "options": [
+     "Going to the dentist with me.",
+     "Salty snacks.",
+     "Cakes, chocolate and candy.",
+     "Brushing his teeth."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x02p1",
+     "situation_tr": "Arkadaşın dondurma, kurabiye ve çikolata aldığını görüp şaşırıyor. Açıkla.",
+     "situation_en": "Your friend is surprised that you bought ice cream, cookies and chocolate. Explain."
+    },
+    {
+     "id": "x02p2",
+     "situation_tr": "Kız kardeşine doğum günü hediyesi olarak neden çikolata aldığını soruyorlar. Onu anlat.",
+     "situation_en": "People ask why you bought your sister chocolate for her birthday. Tell them about her."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:a|an|my|your|his|her|our|their)\\s+(?:\\w+\\s+){0,2}sweet\\s+tooth\\b"
+    ],
+    "positive": [
+     "I have a sweet tooth.",
+     "My dad has a real sweet tooth.",
+     "She's got a sweet tooth like her mum."
+    ],
+    "negative": [
+     "This tea is very sweet.",
+     "My tooth hurts.",
+     "Sweets are bad for your teeth."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x03",
+   "text": "It's not my cup of tea.",
+   "category": "daily",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Bana göre değil.",
+   "tr_equivalent": "Bana göre değil. / Benim harcım değil.",
+   "literal_tr": "Benim bir fincan çayım değil.",
+   "en_explanation": "A polite way to say that you don't like something or it isn't interesting for you.",
+   "usage_note_tr": "Kibar bir “sevmiyorum”. Müzik, film, spor, yemek, hobi için kullanılır. Genelde olumsuz söylenir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Do you want to come to the opera with us?"
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks, but opera is not my cup of tea."
+    }
+   ],
+   "quiz": {
+    "question": "“Horror films aren't my cup of tea.” What does the speaker mean?",
+    "options": [
+     "I always drink tea when I watch films.",
+     "I want to make a horror film.",
+     "I watch them every weekend.",
+     "I don't really like horror films."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x03p1",
+     "situation_tr": "Kuzenin seni balık tutmaya çağırıyor. Balık tutmak sana sıkıcı geliyor ama onu kırmak istemiyorsun.",
+     "situation_en": "Your cousin invites you to go fishing. You find it boring, but you don't want to be rude."
+    },
+    {
+     "id": "x03p2",
+     "situation_tr": "Arkadaşın en sevdiği rap şarkısını dinletip ne düşündüğünü soruyor. Rap sevmiyorsun.",
+     "situation_en": "Your friend plays their favourite rap song and asks what you think. You don't like rap."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:is|was|are|were|be|been|'s|'re|not|isn'?t|aren'?t|wasn'?t|weren'?t)\\s+(?:\\w+\\s+){0,2}(?:my|your|his|her|our|their|everyone's|everybody's)\\s+cup\\s+of\\s+tea\\b"
+    ],
+    "positive": [
+     "Golf is not my cup of tea.",
+     "Loud parties aren't really her cup of tea.",
+     "Is camping your cup of tea?"
+    ],
+    "negative": [
+     "Would you like a cup of tea?",
+     "I drink tea every morning.",
+     "Coffee is better than tea."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x04",
+   "text": "It costs an arm and a leg.",
+   "category": "idioms",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Çok pahalı.",
+   "tr_equivalent": "Ateş pahası.",
+   "literal_tr": "Bir kola ve bir bacağa mal oluyor.",
+   "en_explanation": "It is very, very expensive.",
+   "usage_note_tr": "Samimi bir abartı. “Cost” fiiliyle kurulur; geçmişi de “cost”tur. “Pay an arm and a leg for” da denir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Nice trainers! Are they new?"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, but they cost an arm and a leg."
+    }
+   ],
+   "quiz": {
+    "question": "“The concert tickets cost an arm and a leg.” What do we learn about the tickets?",
+    "options": [
+     "They were very expensive.",
+     "They were free.",
+     "They were dangerous.",
+     "They were hard to carry."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x04p1",
+     "situation_tr": "Babana istediğin bilgisayarın fiyatını anlatıyorsun. Fiyat inanılmaz yüksek.",
+     "situation_en": "You are telling your dad about the computer you want. The price is unbelievably high."
+    },
+    {
+     "id": "x04p2",
+     "situation_tr": "Tatilde havaalanında iki sandviç aldınız, çok para ödediniz. Arkadaşına anlat.",
+     "situation_en": "On holiday you bought two sandwiches at the airport and paid a lot. Tell your friend."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:cost|costs|costing|pay|pays|paid|paying|charge|charges|charged|spend|spent)\\b[^.!?]{0,30}\\ban\\s+arm\\s+and\\s+a\\s+leg\\b"
+    ],
+    "positive": [
+     "That car costs an arm and a leg.",
+     "I paid an arm and a leg for this phone.",
+     "The repair cost us an arm and a leg."
+    ],
+    "negative": [
+     "He broke his arm and his leg.",
+     "This book costs ten pounds.",
+     "Her arm hurts."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x05",
+   "text": "It's on me.",
+   "category": "social",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Benden! Ben ısmarlıyorum.",
+   "tr_equivalent": "Bu benden.",
+   "literal_tr": "O benim üstümde.",
+   "en_explanation": "You say it when you want to pay for someone's food or drink.",
+   "usage_note_tr": "Samimi ve cömert bir söz. “Lunch is on me”, “The drinks are on me” diye de kurulur. Türkçede “benden” deriz ama “from me” olmaz.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "How much is my hot chocolate?"
+    },
+    {
+     "speaker": "B",
+     "text": "Put your money away. It's on me!"
+    }
+   ],
+   "quiz": {
+    "question": "At the café your friend says, “It's on me.” What does your friend mean?",
+    "options": [
+     "The coffee fell on my shirt.",
+     "I will pay.",
+     "You should pay.",
+     "The table is too small."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x05p1",
+     "situation_tr": "Sınavı geçtin, mutlusun. Arkadaşlarına dondurma ısmarlamak istiyorsun.",
+     "situation_en": "You have some good news and want to buy ice cream for your friends."
+    },
+    {
+     "id": "x05p2",
+     "situation_tr": "Kuzenin geçen hafta öğle yemeğini ödemişti. Bugün sıra sende.",
+     "situation_en": "Your cousin paid for lunch last week. Today it's your turn."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:is|are|was|were|be|'s|'re|it's|all)\\s+(?:\\w+\\s+)?on\\s+(?:me|us)\\b",
+     "\\b(?:lunch|dinner|breakfast|coffee|tea|dessert|pizza|drinks?|tickets?|cream)\\s+on\\s+(?:me|us)\\b"
+    ],
+    "positive": [
+     "Dinner is on me tonight.",
+     "Don't worry, it's on me.",
+     "The drinks are on us!"
+    ],
+    "negative": [
+     "Can you give it to me?",
+     "The cat jumped on me.",
+     "Put the book on the table."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x06",
+   "text": "My lips are sealed.",
+   "category": "social",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Kimseye söylemem.",
+   "tr_equivalent": "Ağzım sıkıdır.",
+   "literal_tr": "Dudaklarım mühürlü.",
+   "en_explanation": "You say it to promise that you will keep a secret.",
+   "usage_note_tr": "Samimi ve biraz şakacı bir söz verme. Kalıp değişmez, çoğul kalır: lips are.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Please don't tell Mum about the vase."
+    },
+    {
+     "speaker": "B",
+     "text": "Don't worry. My lips are sealed."
+    }
+   ],
+   "quiz": {
+    "question": "“My lips are sealed.” What does the speaker promise?",
+    "options": [
+     "To stop eating.",
+     "To send a letter.",
+     "To keep a secret.",
+     "To speak louder."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x06p1",
+     "situation_tr": "Arkadaşın sana bir sır verdi ve “Sakın kimseye söyleme!” dedi.",
+     "situation_en": "Your friend told you a secret and said, “Please don't tell anyone!”"
+    },
+    {
+     "id": "x06p2",
+     "situation_tr": "Ablan annene alacağı hediyeyi sana gösterdi. Söylemeyeceğine söz ver.",
+     "situation_en": "Your sister showed you the present for your mum. Promise that you won't tell."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:my|our|her|his|their)\\s+lips\\s+(?:are|were)\\s+sealed\\b"
+    ],
+    "positive": [
+     "My lips are sealed.",
+     "Our lips are sealed until Friday.",
+     "I know the answer, but my lips are sealed."
+    ],
+    "negative": [
+     "My lips are dry.",
+     "The letter was sealed.",
+     "She has red lips."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x07",
+   "text": "Don't spill the beans!",
+   "category": "idioms",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Sırrı ağzından kaçırma!",
+   "tr_equivalent": "Baklayı ağzından çıkarma!",
+   "literal_tr": "Fasulyeleri dökme!",
+   "en_explanation": "“To spill the beans” means to tell people a secret, often by mistake.",
+   "usage_note_tr": "Samimi. Türkçede baklayı ağızdan çıkarırız, İngilizcede fasulye dökülür. “The” unutulmaz.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Does Ben know about the party?"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, his sister spilled the beans."
+    }
+   ],
+   "quiz": {
+    "question": "“Tom spilled the beans about the trip.” What did Tom do?",
+    "options": [
+     "He dropped his lunch.",
+     "He cooked beans on the trip.",
+     "He planned the trip.",
+     "He told people the secret."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x07p1",
+     "situation_tr": "Kardeşin babanıza alınan sürpriz hediyeyi biliyor ve heyecandan yerinde duramıyor. Onu uyar.",
+     "situation_en": "Your brother knows about your dad's surprise present and is very excited. Warn him."
+    },
+    {
+     "id": "x07p2",
+     "situation_tr": "Gizli piknik planını herkes öğrenmiş. Kimin söylediğini merak ediyorsun.",
+     "situation_en": "Everybody has heard about your secret picnic plan. You want to know who told them."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:spill|spills|spilled|spilt|spilling)\\s+(?:all\\s+)?the\\s+beans\\b"
+    ],
+    "positive": [
+     "Don't spill the beans about the party.",
+     "She spilled the beans at dinner.",
+     "I almost spilt the beans!"
+    ],
+    "negative": [
+     "I spilled some water on the floor.",
+     "Beans are good for you.",
+     "He ate all the beans."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x08",
+   "text": "I'm all ears.",
+   "category": "social",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Can kulağıyla dinliyorum.",
+   "tr_equivalent": "Can kulağıyla dinliyorum. / Kulağım sende.",
+   "literal_tr": "Tamamen kulağım.",
+   "en_explanation": "You say it when you are ready and very interested to listen.",
+   "usage_note_tr": "Samimi ve sıcak. Biri bir şey anlatacakken “Hadi, dinliyorum” anlamında söylenir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "I have a funny story for you."
+    },
+    {
+     "speaker": "B",
+     "text": "Go on, I'm all ears!"
+    }
+   ],
+   "quiz": {
+    "question": "“Tell me about your trip. I'm all ears!” What does the speaker want?",
+    "options": [
+     "To listen carefully.",
+     "To buy earrings.",
+     "To see a doctor.",
+     "To tell a story."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x08p1",
+     "situation_tr": "Kardeşin okulda çok ilginç bir şey olduğunu söylüyor. Merakla dinlemek istiyorsun.",
+     "situation_en": "Your brother says something very interesting happened at school. You really want to hear it."
+    },
+    {
+     "id": "x08p2",
+     "situation_tr": "Grup ödevi için kimsenin fikri yok. Bir arkadaşın “Bir fikrim var” diyor.",
+     "situation_en": "Nobody has an idea for the group project. A friend says, “I have an idea.”"
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\ball\\s+ears\\b"
+    ],
+    "positive": [
+     "I'm all ears.",
+     "Tell us your plan, we're all ears.",
+     "She was all ears when Grandpa talked."
+    ],
+    "negative": [
+     "My ears hurt.",
+     "The rabbit has long ears.",
+     "I heard all of it."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x09",
+   "text": "Cat got your tongue?",
+   "category": "social",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Neden konuşmuyorsun?",
+   "tr_equivalent": "Dilini mi yuttun?",
+   "literal_tr": "Dilini kedi mi aldı?",
+   "en_explanation": "You ask it when someone is strangely quiet and doesn't answer.",
+   "usage_note_tr": "Samimi ve takılan bir soru; arkadaşa, kardeşe söylenir. Gerçekten üzgün ya da utangaç birine sorma, kırıcı olabilir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Where were you last night?"
+    },
+    {
+     "speaker": "B",
+     "text": "Er..."
+    },
+    {
+     "speaker": "A",
+     "text": "What's wrong? Cat got your tongue?"
+    }
+   ],
+   "quiz": {
+    "question": "Your sister asks, “Cat got your tongue?” Why?",
+    "options": [
+     "Because your cat is lost.",
+     "Because you aren't saying anything.",
+     "Because you're eating too fast.",
+     "Because you're speaking too loudly in the room."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x09p1",
+     "situation_tr": "Kardeşine “Son kurabiyeyi kim yedi?” diye sordun. Ağzı kırıntı dolu ama susuyor.",
+     "situation_en": "You asked your brother, “Who ate the last cookie?” He has crumbs on his face, but he says nothing."
+    },
+    {
+     "id": "x09p2",
+     "situation_tr": "Çok konuşkan arkadaşın, sevdiği şarkıcıyı görünce donup kaldı. Ona takıl.",
+     "situation_en": "Your talkative friend sees their favourite singer and can't say a word. Tease them."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bcat(?:'s|\\s+has)?\\s+got\\s+(?:your|his|her|their|my)\\s+tongue\\b"
+    ],
+    "positive": [
+     "Cat got your tongue?",
+     "Has the cat got your tongue?",
+     "What's the matter? Cat got your tongue?"
+    ],
+    "negative": [
+     "The cat has a pink tongue.",
+     "My cat got a new toy.",
+     "She speaks two languages."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x10",
+   "text": "Can you keep an eye on my bag?",
+   "category": "daily",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Çantama göz kulak olur musun?",
+   "tr_equivalent": "Göz kulak ol.",
+   "literal_tr": "Çantamın üstünde bir göz tutabilir misin?",
+   "en_explanation": "“To keep an eye on” something means to watch it and make sure it is safe.",
+   "usage_note_tr": "Her ortamda olur. “On” ile kurulur ve “an eye” tekildir. Eşya, çocuk, yemek ya da yol için kullanılır.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "I need to buy a ticket. Can you keep an eye on my bag?"
+    },
+    {
+     "speaker": "B",
+     "text": "Sure, no problem."
+    }
+   ],
+   "quiz": {
+    "question": "“Please keep an eye on the soup.” What should you do?",
+    "options": [
+     "Eat the soup.",
+     "Put an egg in the soup.",
+     "Watch the soup carefully.",
+     "Close your eyes."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x10p1",
+     "situation_tr": "Kütüphanede su almaya gidiyorsun. Yanındaki kişiden bilgisayarına bakmasını iste.",
+     "situation_en": "At the library, you want to get some water. Ask the person next to you to watch your laptop."
+    },
+    {
+     "id": "x10p2",
+     "situation_tr": "Annen bahçeye çıkıyor ve küçük kardeşin parkta oynuyor. Annene yardım teklif et.",
+     "situation_en": "Your mum is busy and your little brother is playing in the garden. Offer to help her."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:keep|keeps|kept|keeping)\\s+(?:an|a\\s+close|a\\s+careful|one|your|my|his|her)\\s+eye\\s+on\\b"
+    ],
+    "positive": [
+     "Can you keep an eye on my bike?",
+     "I kept an eye on the baby.",
+     "Please keep a close eye on the milk."
+    ],
+    "negative": [
+     "I have something in my eye.",
+     "Keep your room clean.",
+     "Look at my new bag!"
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x11",
+   "text": "I have butterflies in my stomach.",
+   "category": "feelings",
+   "level": "B1",
+   "similarity": "direct",
+   "tr_meaning": "Çok heyecanlıyım, içim kıpır kıpır.",
+   "tr_equivalent": "Karnımda kelebekler uçuşuyor.",
+   "literal_tr": "Karnımda kelebekler var.",
+   "en_explanation": "To feel nervous or excited before something important.",
+   "usage_note_tr": "Samimi. Türkçede genelde aşk için söyleriz; İngilizcede sahne, sınav, maç öncesi heyecanı için de çok kullanılır.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Are you ready for your speech?"
+    },
+    {
+     "speaker": "B",
+     "text": "I think so, but I have butterflies in my stomach."
+    }
+   ],
+   "quiz": {
+    "question": "“I always get butterflies in my stomach before a race.” How does the speaker feel?",
+    "options": [
+     "Hungry.",
+     "Sick after dinner.",
+     "Bored.",
+     "Nervous."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x11p1",
+     "situation_tr": "Birazdan sahneye çıkıp şarkı söyleyeceksin. Arkadaşına nasıl hissettiğini anlat.",
+     "situation_en": "You are going to sing on stage in a few minutes. Tell your friend how you feel."
+    },
+    {
+     "id": "x11p2",
+     "situation_tr": "Yarın yeni okuluna başlıyorsun. Annen nasıl hissettiğini soruyor.",
+     "situation_en": "Tomorrow you start at your new school. Your mum asks how you feel."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bbutterflies\\s+in\\s+(?:my|your|his|her|their|our|the)\\s+(?:stomach|stomachs|tummy|belly)\\b"
+    ],
+    "positive": [
+     "I have butterflies in my stomach.",
+     "She had butterflies in her stomach before the show.",
+     "Do you get butterflies in your stomach too?"
+    ],
+    "negative": [
+     "There are butterflies in the garden.",
+     "My stomach hurts.",
+     "I saw a yellow butterfly."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x12",
+   "text": "I know it by heart.",
+   "category": "daily",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Ezbere biliyorum.",
+   "tr_equivalent": "Ezbere biliyorum.",
+   "literal_tr": "Onu kalpten biliyorum.",
+   "en_explanation": "To remember something so well that you can say it without looking.",
+   "usage_note_tr": "Her ortamda olur. “Know / learn … by heart” diye kurulur. “From heart” ya da “with heart” denmez.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Do you need the lyrics?"
+    },
+    {
+     "speaker": "B",
+     "text": "No, I know this song by heart."
+    }
+   ],
+   "quiz": {
+    "question": "“Ada knows the poem by heart.” What does it mean?",
+    "options": [
+     "She can say it without looking.",
+     "She wrote it for her boyfriend.",
+     "She doesn't like it.",
+     "She always reads it with a loud voice."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x12p1",
+     "situation_tr": "Annenin telefon numarasını hiç bakmadan söyleyebiliyorsun. Öğretmenine anlat.",
+     "situation_en": "You can say your mum's phone number without looking. Tell your teacher."
+    },
+    {
+     "id": "x12p2",
+     "situation_tr": "Arkadaşın en sevdiğin filmin sözlerini nasıl bildiğine şaşırıyor.",
+     "situation_en": "Your friend is surprised that you know every word of your favourite film."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bby\\s+heart\\b"
+    ],
+    "positive": [
+     "I know this song by heart.",
+     "We learned the poem by heart.",
+     "She knows every line by heart."
+    ],
+    "negative": [
+     "My heart is beating fast.",
+     "He has a kind heart.",
+     "I know this song."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x13",
+   "text": "Don't get cold feet!",
+   "category": "feelings",
+   "level": "B1",
+   "similarity": "no_equivalent",
+   "tr_meaning": "Son anda korkup vazgeçme!",
+   "tr_equivalent": null,
+   "literal_tr": "Soğuk ayaklar edinme!",
+   "en_explanation": "“To get cold feet” means to become too nervous to do something you planned.",
+   "usage_note_tr": "Samimi. Planladığın büyük bir şeyden son anda korkunca kullanılır: sahne, yarış, yolculuk, düğün. “Get” fiiliyle kurulur.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Is Leo going to jump?"
+    },
+    {
+     "speaker": "B",
+     "text": "No, he got cold feet at the last minute."
+    }
+   ],
+   "quiz": {
+    "question": "“I wanted to sing, but I got cold feet.” What happened?",
+    "options": [
+     "The speaker needed some warmer socks.",
+     "The speaker was too nervous to sing.",
+     "The speaker sang very well.",
+     "The room was too cold."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x13p1",
+     "situation_tr": "Arkadaşınla dev kaydıraktan kayacaktınız. Sıra ona gelince korkup geri dönmek istiyor. Onu cesaretlendir.",
+     "situation_en": "You and your friend want to go down a giant slide. When it's their turn, they want to go back. Encourage them."
+    },
+    {
+     "id": "x13p2",
+     "situation_tr": "Geçen yıl yarışmaya katılacaktın ama son anda korkup vazgeçtin. Anlat.",
+     "situation_en": "Last year you wanted to enter a competition, but you were too nervous and changed your mind. Explain."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:get|gets|got|getting|gotten|have|has|had|having)\\s+(?:\\w+\\s+)?cold\\s+feet\\b"
+    ],
+    "positive": [
+     "He got cold feet before the show.",
+     "Don't get cold feet now!",
+     "I had cold feet, so I didn't go on stage."
+    ],
+    "negative": [
+     "My feet are cold.",
+     "It's a cold day.",
+     "She has small feet."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x14",
+   "text": "Break a leg!",
+   "category": "social",
+   "level": "B1",
+   "similarity": "no_equivalent",
+   "tr_meaning": "Bol şans!",
+   "tr_equivalent": null,
+   "literal_tr": "Bir bacak kır!",
+   "en_explanation": "You say it to wish someone good luck, usually before they go on stage.",
+   "usage_note_tr": "Sahneye çıkan birine söylenir: tiyatro, konser, dans, sunum. Bilmeyen birine söylersen şaşırabilir! Kalıp hiç değişmez.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "The play starts in five minutes."
+    },
+    {
+     "speaker": "B",
+     "text": "Break a leg! I'm in the front row."
+    }
+   ],
+   "quiz": {
+    "question": "Before the concert, a friend tells you, “Break a leg!” What do they want?",
+    "options": [
+     "They want you to fall.",
+     "They want you to stop.",
+     "They want you to do well.",
+     "They want to help you walk."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x14p1",
+     "situation_tr": "Kuzenin birazdan dans gösterisine çıkacak. Ona sahne arkasında ne dersin?",
+     "situation_en": "Your cousin is going to dance on stage in a few minutes. What do you say to her backstage?"
+    },
+    {
+     "id": "x14p2",
+     "situation_tr": "Arkadaşın bugün bütün okulun önünde şiir okuyacak. Ona mesaj yaz.",
+     "situation_en": "Your friend is going to read a poem in front of the whole school today. Write a message."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bbreak\\s+a\\s+leg\\b"
+    ],
+    "positive": [
+     "Break a leg!",
+     "Break a leg tonight, Mia!",
+     "“You're next.” “Thanks!” “Break a leg!”"
+    ],
+    "negative": [
+     "He broke his leg last year.",
+     "The table has a broken leg.",
+     "Take a break."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x15",
+   "text": "You stole the show!",
+   "category": "idioms",
+   "level": "B2",
+   "similarity": "no_equivalent",
+   "tr_meaning": "Bütün ilgiyi sen topladın, en çok sen beğenildin!",
+   "tr_equivalent": null,
+   "literal_tr": "Gösteriyi çaldın!",
+   "en_explanation": "“To steal the show” means to get more attention or praise than anyone else.",
+   "usage_note_tr": "Övgüdür, hırsızlıkla ilgisi yok. Gösteri, parti, düğün gibi her ortamda olur. “Steal, stole, stolen” fiiliyle kurulur.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "How was the wedding?"
+    },
+    {
+     "speaker": "B",
+     "text": "Lovely! The bride's little dog stole the show."
+    }
+   ],
+   "quiz": {
+    "question": "“The baby stole the show at the party.” What does it mean?",
+    "options": [
+     "The baby took a present.",
+     "The baby cried, so the family left early.",
+     "The party was cancelled.",
+     "Everyone looked at and loved the baby."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x15p1",
+     "situation_tr": "Kız kardeşin dans gösterisinde o kadar iyiydi ki herkes ondan söz ediyor. Ona ne dersin?",
+     "situation_en": "Your sister was so good in the dance show that everybody is talking about her. What do you tell her?"
+    },
+    {
+     "id": "x15p2",
+     "situation_tr": "Aile pikniğinde komik köpeğiniz herkesi güldürdü, herkes onunla ilgilendi. Arkadaşına anlat.",
+     "situation_en": "At the family picnic, your funny dog made everyone laugh and got all the attention. Tell your friend."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:steal|steals|stole|stolen|stealing)\\s+the\\s+(?:whole\\s+)?show\\b"
+    ],
+    "positive": [
+     "You stole the show last night!",
+     "The little boy stole the show.",
+     "Her red dress is going to steal the show."
+    ],
+    "negative": [
+     "Someone stole my bike.",
+     "The show starts at eight.",
+     "I love this show."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x16",
+   "text": "I'm a night owl.",
+   "category": "daily",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Geceleri geç yatarım, gece daha enerjiğim.",
+   "tr_equivalent": "Ben gece kuşuyum.",
+   "literal_tr": "Ben bir gece baykuşuyum.",
+   "en_explanation": "A person who likes to stay up late and feels more active at night.",
+   "usage_note_tr": "Her ortamda olur. Bir alışkanlığı anlatır; tek bir gece geç yatmak yetmez. Türkçede “gece kuşu” deriz, İngilizcede kuşun türü belli: baykuş.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "It's 1 a.m. Why are you still awake?"
+    },
+    {
+     "speaker": "B",
+     "text": "I'm a night owl. I read best at night."
+    }
+   ],
+   "quiz": {
+    "question": "“My sister is a night owl.” What is true about her?",
+    "options": [
+     "She likes staying up late.",
+     "She has a pet bird.",
+     "She gets up very early.",
+     "She is afraid of the dark."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x16p1",
+     "situation_tr": "Arkadaşın gece yarısı neden hâlâ çizim yaptığını soruyor. Bu senin alışkanlığın.",
+     "situation_en": "Your friend asks why you are still drawing at midnight. It's your habit."
+    },
+    {
+     "id": "x16p2",
+     "situation_tr": "Yaz kampında oda arkadaşın erken yatıyor. Ona geç yattığını önceden söyle.",
+     "situation_en": "At summer camp, your roommate goes to bed early. Tell them that you usually stay up late."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bnight\\s+owls?\\b"
+    ],
+    "positive": [
+     "I'm a night owl.",
+     "My dad is a real night owl.",
+     "We are both night owls."
+    ],
+    "negative": [
+     "I saw an owl last night.",
+     "Good night!",
+     "The bird sings at night."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x17",
+   "text": "The early bird catches the worm.",
+   "category": "idioms",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Erken davranan kazanır.",
+   "tr_equivalent": "Erken kalkan yol alır.",
+   "literal_tr": "Erkenci kuş solucanı yakalar.",
+   "en_explanation": "If you start early, you have a better chance of success.",
+   "usage_note_tr": "Bir atasözüdür, cümle olarak hiç değişmez. Erken kalkmak kadar, bir işe erken başlamak için de söylenir. Kısaca “The early bird…” demek bile yeter.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Why are we going to the shop so early?"
+    },
+    {
+     "speaker": "B",
+     "text": "The sale starts at nine. The early bird catches the worm!"
+    }
+   ],
+   "quiz": {
+    "question": "You came first and got the best seat. Your friend says, “The early bird catches the worm.” Why?",
+    "options": [
+     "Because you like birds.",
+     "Because coming early helped you.",
+     "Because the seat was dirty.",
+     "Because you woke up late."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x17p1",
+     "situation_tr": "Kardeşin pazara neden bu kadar erken gittiğinizi soruyor. En güzel meyveler sabah bitiyor.",
+     "situation_en": "Your brother asks why you are going to the market so early. The best fruit sells out in the morning."
+    },
+    {
+     "id": "x17p2",
+     "situation_tr": "Konser biletleri satışa çıkar çıkmaz aldın. Geç kalan arkadaşın “Nasıl buldun?” diye soruyor.",
+     "situation_en": "You bought concert tickets as soon as they were on sale. Your friend was late and asks, “How did you get them?”"
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bearly\\s+bird\\s+(?:catches|gets|catch|get|caught|got)\\s+(?:the|a)\\s+worm\\b"
+    ],
+    "positive": [
+     "The early bird catches the worm.",
+     "Remember, the early bird gets the worm!",
+     "Get up! The early bird catches the worm."
+    ],
+    "negative": [
+     "I saw a bird early in the morning.",
+     "The bird ate a worm.",
+     "She gets up early."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x18",
+   "text": "I slept like a log.",
+   "category": "daily",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "Çok derin uyudum.",
+   "tr_equivalent": "Deliksiz uyudum. / Ölü gibi uyudum.",
+   "literal_tr": "Bir kütük gibi uyudum.",
+   "en_explanation": "To sleep very deeply, without waking up.",
+   "usage_note_tr": "Her ortamda olur. Genelde sabah, geçmiş zamanla söylenir: slept. “Log” kesilmiş kalın ağaç gövdesidir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Did the storm wake you up?"
+    },
+    {
+     "speaker": "B",
+     "text": "What storm? I slept like a log!"
+    }
+   ],
+   "quiz": {
+    "question": "“I slept like a log last night.” How was the night?",
+    "options": [
+     "The bed was very hard.",
+     "The speaker slept in the forest.",
+     "The speaker slept very well.",
+     "The speaker woke up many times."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x18p1",
+     "situation_tr": "Uzun bir yolculuktan sonra otelde uyudun. Sabah annen “Nasıl uyudun?” diye soruyor.",
+     "situation_en": "You slept in a hotel after a long trip. In the morning your mum asks, “How did you sleep?”"
+    },
+    {
+     "id": "x18p2",
+     "situation_tr": "Gece komşunun köpeği saatlerce havlamış. Sen hiç duymadın. Arkadaşına anlat.",
+     "situation_en": "Your neighbour's dog barked for hours last night, but you didn't hear it. Tell your friend."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:sleep|sleeps|slept|sleeping)\\s+like\\s+a\\s+(?:log|baby|rock)\\b"
+    ],
+    "positive": [
+     "I slept like a log.",
+     "My brother sleeps like a log.",
+     "She was sleeping like a log."
+    ],
+    "negative": [
+     "We put a log on the fire.",
+     "I like to sleep.",
+     "He sat on a log."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x19",
+   "text": "We got here in the nick of time.",
+   "category": "idioms",
+   "level": "B1",
+   "similarity": "no_equivalent",
+   "tr_meaning": "Son anda, tam zamanında yetiştik.",
+   "tr_equivalent": null,
+   "literal_tr": "Zamanın çentiğinde buraya vardık.",
+   "en_explanation": "Just before it was too late.",
+   "usage_note_tr": "Biraz heyecanlı bir hikâye tonu taşır: bir dakika geç kalınsa kötü olacaktı. “Just in the nick of time” da denir. Planlı ve rahat bir dakikliği anlatmaz.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Did you catch the ferry?"
+    },
+    {
+     "speaker": "B",
+     "text": "Yes, in the nick of time! The gate was closing."
+    }
+   ],
+   "quiz": {
+    "question": "“He caught the glass in the nick of time.” What happened?",
+    "options": [
+     "He broke it.",
+     "He bought it on sale.",
+     "He caught it an hour after it fell.",
+     "He caught it just before it fell."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x19p1",
+     "situation_tr": "Tam kapılar kapanırken trene bindiniz. Nefes nefese arkadaşına ne dersin?",
+     "situation_en": "You got on the train just as the doors were closing. What do you say to your friend?"
+    },
+    {
+     "id": "x19p2",
+     "situation_tr": "Yağmur başlamadan bir saniye önce çamaşırları içeri aldın. Annene anlat.",
+     "situation_en": "You took the clothes inside one second before the rain started. Tell your mum."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bin\\s+the\\s+(?:very\\s+)?nick\\s+of\\s+time\\b"
+    ],
+    "positive": [
+     "We got here in the nick of time.",
+     "The doctor came just in the nick of time.",
+     "She caught the vase in the nick of time."
+    ],
+    "negative": [
+     "My friend Nick is always on time.",
+     "What time is it?",
+     "We don't have time."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x20",
+   "text": "Better late than never.",
+   "category": "social",
+   "level": "A2",
+   "similarity": "direct",
+   "tr_meaning": "Hiç olmamasındansa geç olması iyidir.",
+   "tr_equivalent": "Geç olsun, güç olmasın.",
+   "literal_tr": "Hiç olmamasından geç daha iyi.",
+   "en_explanation": "It is better to do something late than not to do it at all.",
+   "usage_note_tr": "Her ortamda olur ama tona dikkat: geç kalan birine sen söylersen hafif bir iğneleme olur, kendin için söylersen özür gibi durur.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Here's your birthday present. Sorry, it's a month late!"
+    },
+    {
+     "speaker": "B",
+     "text": "Better late than never! Thank you."
+    }
+   ],
+   "quiz": {
+    "question": "Your uncle learns to swim at 60 and says, “Better late than never!” What does he mean?",
+    "options": [
+     "It's good that I did it, even late.",
+     "I will never do it again.",
+     "Swimming at night is better.",
+     "Young people are always late for swimming."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x20p1",
+     "situation_tr": "Kütüphaneden aldığın kitabı üç ay sonra geri götürüyorsun. Görevli gülümsüyor. Ne dersin?",
+     "situation_en": "You take a library book back three months late. The librarian smiles. What do you say?"
+    },
+    {
+     "id": "x20p2",
+     "situation_tr": "Babaannen yetmiş yaşında bilgisayar kullanmayı öğrendi. Onu tebrik et.",
+     "situation_en": "Your grandmother learned to use a computer at seventy. Congratulate her."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bbetter\\s+late\\s+than\\s+never\\b"
+    ],
+    "positive": [
+     "Better late than never!",
+     "It's better late than never.",
+     "He finally called. Better late than never."
+    ],
+    "negative": [
+     "Never be late again.",
+     "I feel better now.",
+     "It's too late."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x21",
+   "text": "Don't beat around the bush.",
+   "category": "idioms",
+   "level": "B2",
+   "similarity": "different_image",
+   "tr_meaning": "Doğrudan söyle.",
+   "tr_equivalent": "Lafı dolandırma.",
+   "literal_tr": "Çalının etrafına vurma.",
+   "en_explanation": "“To beat around the bush” means to avoid saying the important thing directly.",
+   "usage_note_tr": "Samimi ve biraz doğrudan bir söz. Yakın olmadığın birine sert gelebilir. İngiltere'de “beat about the bush” da duyulur.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Well... you know... about your bike..."
+    },
+    {
+     "speaker": "B",
+     "text": "Don't beat around the bush. Did you break it?"
+    }
+   ],
+   "quiz": {
+    "question": "“Stop beating around the bush!” What does the speaker want?",
+    "options": [
+     "Stop hitting the plants.",
+     "Say it directly.",
+     "Walk in the garden.",
+     "Speak more quietly."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x21p1",
+     "situation_tr": "Kardeşin bir şey isteyecek ama on dakikadır konuyu değiştirip duruyor. Ona ne dersin?",
+     "situation_en": "Your brother wants something, but he has been changing the subject for ten minutes. What do you say?"
+    },
+    {
+     "id": "x21p2",
+     "situation_tr": "Arkadaşına yeni şarkını dinlettin. Beğenmediği belli ama bir türlü söyleyemiyor.",
+     "situation_en": "You played your new song to a friend. You can see they don't like it, but they can't say it."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:beat|beats|beating)\\s+(?:around|about)\\s+the\\s+bush\\b"
+    ],
+    "positive": [
+     "Don't beat around the bush!",
+     "Stop beating around the bush.",
+     "He always beats about the bush."
+    ],
+    "negative": [
+     "There's a bird in the bush.",
+     "They beat us 3–1.",
+     "We walked around the park."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x22",
+   "text": "I put my foot in my mouth.",
+   "category": "social",
+   "level": "B2",
+   "similarity": "different_image",
+   "tr_meaning": "Yanlış, kırıcı bir şey söyledim.",
+   "tr_equivalent": "Pot kırdım.",
+   "literal_tr": "Ayağımı ağzıma koydum.",
+   "en_explanation": "To say something wrong or embarrassing without wanting to.",
+   "usage_note_tr": "Samimi. İstemeden birini üzen ya da utandıran bir söz söyleyince kullanılır. “Put” geçmişte de değişmez. Kısaca “I put my foot in it” de denir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "I asked Kim about her dog. It died last week."
+    },
+    {
+     "speaker": "B",
+     "text": "Oh dear. You really put your foot in your mouth."
+    }
+   ],
+   "quiz": {
+    "question": "“I put my foot in my mouth at dinner.” What did the speaker do?",
+    "options": [
+     "They ate too fast.",
+     "They fell off the chair.",
+     "They said something embarrassing.",
+     "They wore dirty shoes in the house."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x22p1",
+     "situation_tr": "Teyzene “Bu yemek çok tuzlu, kim yaptı?” dedin. Yemeği o yapmıştı. Arkadaşına anlat.",
+     "situation_en": "You asked your aunt, “This is too salty. Who made it?” She had made it herself. Tell your friend."
+    },
+    {
+     "id": "x22p2",
+     "situation_tr": "Yeni arkadaşına “Bu şarkıyı söyleyen berbat” dedin. Şarkıyı onun ablası söylüyormuş.",
+     "situation_en": "You told a new friend, “This singer is terrible.” The singer was their sister."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:put|puts|putting|stuck|stick)\\s+(?:my|your|his|her|their|our)\\s+foot\\s+in\\s+(?:my|your|his|her|their|our)\\s+(?:big\\s+)?mouth\\b",
+     "\\b(?:put|puts|putting)\\s+(?:my|your|his|her|their|our)\\s+foot\\s+in\\s+it\\b"
+    ],
+    "positive": [
+     "I put my foot in my mouth.",
+     "He always puts his foot in his mouth.",
+     "Sorry, I really put my foot in it."
+    ],
+    "negative": [
+     "I put my foot in the water.",
+     "Open your mouth.",
+     "My foot hurts."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x23",
+   "text": "Don't make a mountain out of a molehill.",
+   "category": "idioms",
+   "level": "B2",
+   "similarity": "different_image",
+   "tr_meaning": "Küçük şeyi büyütme.",
+   "tr_equivalent": "Pireyi deve yapma.",
+   "literal_tr": "Köstebek yuvasından dağ yapma.",
+   "en_explanation": "Don't make a small problem seem very big.",
+   "usage_note_tr": "Samimi. Karşındakini sakinleştirmek için söylenir ama gerçekten üzgün birine söylersen onu önemsemiyormuş gibi olursun.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "There's a tiny spot on my shirt! Everyone will laugh!"
+    },
+    {
+     "speaker": "B",
+     "text": "Don't make a mountain out of a molehill. Nobody can see it."
+    }
+   ],
+   "quiz": {
+    "question": "“You're making a mountain out of a molehill.” What does the speaker think?",
+    "options": [
+     "The mountain is too high.",
+     "The garden is full of animals.",
+     "The problem is very serious.",
+     "The problem is really small."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x23p1",
+     "situation_tr": "Arkadaşın mesajına on dakikadır cevap gelmediği için “Artık beni sevmiyor!” diyor.",
+     "situation_en": "Your friend didn't get an answer for ten minutes and says, “They don't like me any more!”"
+    },
+    {
+     "id": "x23p2",
+     "situation_tr": "Kardeşin kaleminin ucu kırıldı diye ağlıyor. Yedek kalemi de var.",
+     "situation_en": "Your brother is crying because his pencil broke. He has another pencil."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:make|makes|made|making)\\s+(?:a\\s+)?mountains?\\s+(?:out\\s+)?of\\s+(?:a\\s+|every\\s+)?mole\\s?hills?\\b"
+    ],
+    "positive": [
+     "Don't make a mountain out of a molehill.",
+     "You're making a mountain out of a molehill.",
+     "She always makes mountains out of molehills."
+    ],
+    "negative": [
+     "We climbed a mountain.",
+     "There's a molehill in the garden.",
+     "He made a cake."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x24",
+   "text": "You're pulling my leg!",
+   "category": "social",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Benimle şakalaşıyorsun, ciddi değilsin!",
+   "tr_equivalent": "Benimle dalga geçiyorsun!",
+   "literal_tr": "Bacağımı çekiyorsun!",
+   "en_explanation": "“To pull someone's leg” means to tell them something untrue as a joke.",
+   "usage_note_tr": "Samimi ve neşeli. Zararsız şakalar için kullanılır; kırıcı alay için kullanılmaz. “Are you pulling my leg?” diye de sorulur.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "There's a penguin in our garden."
+    },
+    {
+     "speaker": "B",
+     "text": "A penguin? You're pulling my leg!"
+    }
+   ],
+   "quiz": {
+    "question": "“Don't worry, I'm just pulling your leg.” What does the speaker mean?",
+    "options": [
+     "It was only a joke.",
+     "I'm helping you to walk.",
+     "I'm really angry with you.",
+     "Your leg is broken."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x24p1",
+     "situation_tr": "Kuzenin, dedenin gençken sirkte çalıştığını söylüyor. İnanamıyorsun.",
+     "situation_en": "Your cousin says your grandfather worked in a circus when he was young. You can't believe it."
+    },
+    {
+     "id": "x24p2",
+     "situation_tr": "Kardeşine “Yarın okul yok” diye şaka yaptın, o da çok sevindi. Şaka olduğunu açıkla.",
+     "situation_en": "You joked, “There's no school tomorrow,” and your sister was very happy. Tell her it was a joke."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:pull|pulls|pulled|pulling)\\s+(?:my|your|his|her|their|our|\\w+'s)\\s+legs?\\b"
+    ],
+    "positive": [
+     "You're pulling my leg!",
+     "I was only pulling your leg.",
+     "Is he pulling her leg?"
+    ],
+    "negative": [
+     "My leg hurts.",
+     "Pull the door, please.",
+     "The dog has a broken leg."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x25",
+   "text": "When pigs fly!",
+   "category": "idioms",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Asla olmaz!",
+   "tr_equivalent": "Balık kavağa çıkınca!",
+   "literal_tr": "Domuzlar uçunca!",
+   "en_explanation": "You say it when you think something will never happen.",
+   "usage_note_tr": "Samimi ve alaycı. “Will he…?” gibi bir soruya tek başına cevap olabilir. Kırıcı olmamaya dikkat et. İngiltere'de “Pigs might fly!” da duyulur.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "Will your brother ever clean his room?"
+    },
+    {
+     "speaker": "B",
+     "text": "Yeah, when pigs fly!"
+    }
+   ],
+   "quiz": {
+    "question": "“Will Max do the dishes?” “When pigs fly!” What does the answer mean?",
+    "options": [
+     "Max will do them tomorrow.",
+     "Max will never do the dishes.",
+     "Max is on a plane.",
+     "Max likes animals."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x25p1",
+     "situation_tr": "Arkadaşın “Sence ablan sana yeni telefonunu verir mi?” diye soruyor. Hiç şansın yok.",
+     "situation_en": "Your friend asks, “Will your sister give you her new phone?” There is no chance."
+    },
+    {
+     "id": "x25p2",
+     "situation_tr": "Kardeşin sebze yemeyi hiç sevmiyor. Annen “Bir gün brokoli yer mi?” diye soruyor.",
+     "situation_en": "Your brother hates vegetables. Your mum asks, “Will he ever eat broccoli?”"
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bwhen\\s+pigs\\s+(?:can\\s+)?fly\\b",
+     "\\bpigs\\s+(?:might|can|will)\\s+fly\\b"
+    ],
+    "positive": [
+     "When pigs fly!",
+     "He'll say sorry when pigs fly.",
+     "She will help us? Pigs might fly!"
+    ],
+    "negative": [
+     "Pigs live on farms.",
+     "I'm going to fly to London.",
+     "When do birds fly south?"
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x26",
+   "text": "Time flies!",
+   "category": "daily",
+   "level": "A2",
+   "similarity": "direct",
+   "tr_meaning": "Zaman çok hızlı geçiyor!",
+   "tr_equivalent": "Zaman uçup gidiyor!",
+   "literal_tr": "Zaman uçar!",
+   "en_explanation": "You say it when you are surprised how quickly time has passed.",
+   "usage_note_tr": "Her ortamda olur. Tek başına ya da “Time flies when you're having fun” diye söylenir. Geçmişi “time flew”.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "It's midnight already!"
+    },
+    {
+     "speaker": "B",
+     "text": "Really? Time flies!"
+    }
+   ],
+   "quiz": {
+    "question": "“You're eighteen already? Time flies!” What does the speaker feel?",
+    "options": [
+     "Time is passing much too slowly.",
+     "The clock is broken.",
+     "Time has passed very quickly.",
+     "Eighteen is too old."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x26p1",
+     "situation_tr": "Arkadaşınla oyun oynarken bir bakıyorsunuz, dört saat geçmiş.",
+     "situation_en": "You are playing a game with a friend. Then you see that four hours have passed."
+    },
+    {
+     "id": "x26p2",
+     "situation_tr": "Minik kuzenin bu yıl okula başlıyor. Daha dün bebekti. Teyzene ne dersin?",
+     "situation_en": "Your little cousin is starting school this year. She was a baby yesterday! What do you say to your aunt?"
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\btime\\s+(?:really\\s+|just\\s+)?(?:flies|flew|is\\s+flying|has\\s+flown|goes\\s+by\\s+so\\s+fast)\\b"
+    ],
+    "positive": [
+     "Time flies!",
+     "Time flew at the party.",
+     "Time really flies in summer."
+    ],
+    "negative": [
+     "What time is it?",
+     "The plane flies to Rome.",
+     "Flies are annoying."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x27",
+   "text": "We're like two peas in a pod.",
+   "category": "feelings",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Birbirimize çok benziyoruz, hep birlikteyiz.",
+   "tr_equivalent": "Bir elmanın iki yarısı gibiyiz.",
+   "literal_tr": "Bir kabuktaki iki bezelye gibiyiz.",
+   "en_explanation": "Two people who are very similar or always happy together.",
+   "usage_note_tr": "Samimi ve sıcak. Görünüş kadar huy için de söylenir. İki kişi gerekir; tek kişi için olmaz. Bu uygulamanın bezelyesiyle elması da buradan geliyor!",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "You both ordered the same soup, the same drink and the same cake."
+    },
+    {
+     "speaker": "B",
+     "text": "Of course! We're like two peas in a pod."
+    }
+   ],
+   "quiz": {
+    "question": "“My cousin and I are like two peas in a pod.” What does it mean?",
+    "options": [
+     "We live in a small house.",
+     "We are both green.",
+     "We like vegetables.",
+     "We are very similar."
+    ],
+    "answer": 3
+   },
+   "practice": [
+    {
+     "id": "x27p1",
+     "situation_tr": "Sen ve en yakın arkadaşın aynı şeylere gülüyorsunuz, aynı şeyleri seviyorsunuz. Onu annene anlat.",
+     "situation_en": "You and your best friend laugh at the same things and like the same things. Tell your mum about them."
+    },
+    {
+     "id": "x27p2",
+     "situation_tr": "Komşunun ikizleri hem aynı görünüyor hem aynı konuşuyor. Arkadaşına anlat.",
+     "situation_en": "Your neighbour's twins look the same and talk the same. Tell your friend about them."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\btwo\\s+peas\\s+in\\s+(?:a|the\\s+same|one)\\s+pod\\b"
+    ],
+    "positive": [
+     "We're like two peas in a pod.",
+     "The brothers are like two peas in a pod.",
+     "You two are two peas in a pod!"
+    ],
+    "negative": [
+     "I don't like peas.",
+     "There are two apples in the bag.",
+     "We're best friends."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x28",
+   "text": "I've got your back.",
+   "category": "social",
+   "level": "B1",
+   "similarity": "different_image",
+   "tr_meaning": "Seni desteklerim, yanındayım.",
+   "tr_equivalent": "Arkandayım.",
+   "literal_tr": "Sırtın bende.",
+   "en_explanation": "You say it to tell someone that you will help and protect them.",
+   "usage_note_tr": "Samimi ve güven veren bir söz. “I have your back” da olur. Türkçede “arkandayım” deriz ama “I'm behind you” genelde gerçekten arkasında durduğunu anlatır.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "I'm scared to talk to the coach alone."
+    },
+    {
+     "speaker": "B",
+     "text": "I'll come with you. I've got your back."
+    }
+   ],
+   "quiz": {
+    "question": "Your friend says, “Go on stage. I've got your back.” What does your friend mean?",
+    "options": [
+     "I'll support you.",
+     "Your back is dirty.",
+     "I took your bag.",
+     "I'll stand behind the door."
+    ],
+    "answer": 0
+   },
+   "practice": [
+    {
+     "id": "x28p1",
+     "situation_tr": "Arkadaşın haksız yere suçlanıyor ve müdürle konuşacak. Onun yanında olduğunu söyle.",
+     "situation_en": "Your friend is blamed for something they didn't do and has to talk to the head teacher. Tell them you support them."
+    },
+    {
+     "id": "x28p2",
+     "situation_tr": "Kız kardeşin takım kaptanı olmak istiyor ama çekiniyor. Ona güven ver.",
+     "situation_en": "Your sister wants to be the team captain, but she's shy. Make her feel supported."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:'ve\\s+got|have\\s+got|has\\s+got|'s\\s+got|got|have|has|had)\\s+(?:always\\s+)?(?:my|your|his|her|our|their|each\\s+other's)\\s+backs?\\b"
+    ],
+    "positive": [
+     "I've got your back.",
+     "Don't worry, we've got your back.",
+     "My sister always has my back."
+    ],
+    "negative": [
+     "My back hurts.",
+     "Come back soon!",
+     "I got my book back."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x29",
+   "text": "It was a blessing in disguise.",
+   "category": "idioms",
+   "level": "B2",
+   "similarity": "different_image",
+   "tr_meaning": "Kötü görünüyordu ama iyi oldu.",
+   "tr_equivalent": "Her işte bir hayır vardır.",
+   "literal_tr": "Kılık değiştirmiş bir nimetti.",
+   "en_explanation": "Something that seems bad at first but has a good result.",
+   "usage_note_tr": "Her ortamda olur. Genelde olay bittikten sonra, geçmiş zamanla söylenir: “It was…”. Üzücü olay yeni yaşanmışken söylemek için erkendir.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "You missed the train, but then you met your best friend at the station!"
+    },
+    {
+     "speaker": "B",
+     "text": "I know! It was a blessing in disguise."
+    }
+   ],
+   "quiz": {
+    "question": "“Losing that job was a blessing in disguise.” What does the speaker mean?",
+    "options": [
+     "It was the worst thing that happened in my life.",
+     "It looked bad, but it was good in the end.",
+     "I wore a costume at work.",
+     "I want my old job back."
+    ],
+    "answer": 1
+   },
+   "practice": [
+    {
+     "id": "x29p1",
+     "situation_tr": "Tatil planınız iptal oldu, çok üzüldün. Ama evde kalınca gitar çalmayı öğrendin. Arkadaşına anlat.",
+     "situation_en": "Your holiday was cancelled and you were very sad. But at home you learned to play the guitar. Tell your friend."
+    },
+    {
+     "id": "x29p2",
+     "situation_tr": "Telefonun bozuldu. O hafta üç kitap bitirdin ve çok iyi uyudun.",
+     "situation_en": "Your phone broke. That week you finished three books and slept very well."
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\bblessings?\\s+in\\s+disguise\\b"
+    ],
+    "positive": [
+     "It was a blessing in disguise.",
+     "The rain was a blessing in disguise.",
+     "Maybe this is a blessing in disguise."
+    ],
+    "negative": [
+     "He wore a disguise.",
+     "God bless you!",
+     "It was a bad day."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  },
+  {
+   "id": "x30",
+   "text": "Keep in touch!",
+   "category": "social",
+   "level": "A2",
+   "similarity": "different_image",
+   "tr_meaning": "İletişimi koparmayalım!",
+   "tr_equivalent": "Haberleşelim! / Arayı soğutmayalım!",
+   "literal_tr": "Dokunuşta kal!",
+   "en_explanation": "You say it when you want someone to write or call after you say goodbye.",
+   "usage_note_tr": "Her ortamda olur. Vedalaşırken söylenir; mesajın sonuna da yazılır. “Stay in touch” da aynı anlamda.",
+   "dialogue": [
+    {
+     "speaker": "A",
+     "text": "My train is here. I have to go."
+    },
+    {
+     "speaker": "B",
+     "text": "Have a safe trip! Keep in touch!"
+    }
+   ],
+   "quiz": {
+    "question": "At the end of the summer camp your friend says, “Keep in touch!” What does your friend want?",
+    "options": [
+     "To hold hands.",
+     "To meet every morning.",
+     "To write or call each other.",
+     "To say a final goodbye."
+    ],
+    "answer": 2
+   },
+   "practice": [
+    {
+     "id": "x30p1",
+     "situation_tr": "Kursun son günü. Çok sevdiğin öğretmeninle vedalaşıyorsun.",
+     "situation_en": "It's the last day of your course. You are saying goodbye to a teacher you really like."
+    },
+    {
+     "id": "x30p2",
+     "situation_tr": "Arkadaşın başka bir ülkeye taşınıyor. Ona kartın sonuna ne yazarsın?",
+     "situation_en": "Your friend is moving to another country. What do you write at the end of the card?"
+    }
+   ],
+   "match": {
+    "patterns": [
+     "\\b(?:keep|stay|keeps|kept|stayed|keeping|staying|be|get|lose|lost)\\s+in\\s+touch\\b"
+    ],
+    "positive": [
+     "Keep in touch!",
+     "Let's stay in touch.",
+     "We kept in touch after the camp."
+    ],
+    "negative": [
+     "Don't touch the paint.",
+     "Keep the change.",
+     "I touched the cat."
+    ]
+   },
+   "group": "extra",
+   "verified": false
+  }
+ ],
+ "guide": {
+  "x01": {
+   "frame": "I'm so hungry (that) I could eat a horse!",
+   "frame_tr": "“Could” ile söylenir ve değişmez.",
+   "forms": [
+    "could* eat* a horse*"
+   ],
+   "synonyms": [
+    "\\b(?:very|so|really|extremely|super)\\s+hungry\\b",
+    "\\bstarving\\b",
+    "\\bhungry\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:can|will|want\\s+to)\\s+eat\\s+a\\s+horse\\b"
+     ],
+     "tr": "Kalıp “could” ile kurulur: I could eat a horse.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:can|will|want to) eat a horse\\b",
+       "could eat a horse"
+      ]
+     ],
+     "id": "x01a"
+    }
+   ],
+   "situations": {
+    "x01p1": {
+     "samples": [
+      "I'm so hungry, I could eat a horse!",
+      "What's for dinner? I could eat a horse!",
+      "I walked all day. I could eat a horse now."
+     ]
+    },
+    "x01p2": {
+     "samples": [
+      "Yes, please! I could eat a horse.",
+      "Good idea. I could eat a horse after that practice!",
+      "Let's go! I'm so hungry I could eat a horse."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "The pizza is here!"
+     },
+     {
+      "speaker": "B",
+      "text": "Finally! I could eat a horse."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Why are you eating so fast?"
+     },
+     {
+      "speaker": "B",
+      "text": "I had no breakfast. I could eat a horse!"
+     }
+    ]
+   ]
+  },
+  "x02": {
+   "frame": "I have / She has + a sweet tooth.",
+   "frame_tr": "“Have / has” ile kurulur; “a” unutulmaz.",
+   "forms": [
+    "a sweet* tooth*"
+   ],
+   "synonyms": [
+    "\\b(?:love|loves|like|likes)\\s+(?:\\w+\\s+){0,2}(?:sweet|sweets|dessert|desserts|chocolate|cake|cakes|candy|sugar)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bsweet\\s+teeth\\b"
+     ],
+     "tr": "Kaç dişin olursa olsun, deyimde tek diş var: a sweet tooth.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:a )?sweet teeth\\b",
+       "a sweet tooth"
+      ]
+     ],
+     "id": "x02a"
+    },
+    {
+     "patterns": [
+      "\\b(?:have|has|got)\\s+sweet\\s+tooth\\b"
+     ],
+     "tr": "“A” eksik: a sweet tooth.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(have|has|got) sweet tooth\\b",
+       "$1 a sweet tooth"
+      ]
+     ],
+     "id": "x02b"
+    },
+    {
+     "patterns": [
+      "\\b(?:i'm|i\\s+am|he's|she's|he\\s+is|she\\s+is)\\s+(?:a\\s+)?sweet\\s+tooth\\b"
+     ],
+     "tr": "“Be” değil “have” gerekir: I have a sweet tooth.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:i'm|i am) (?:a )?sweet tooth\\b",
+       "I have a sweet tooth"
+      ],
+      [
+       "\\b(he|she)(?:'s| is) (?:a )?sweet tooth\\b",
+       "$1 has a sweet tooth"
+      ]
+     ],
+     "id": "x02c"
+    }
+   ],
+   "situations": {
+    "x02p1": {
+     "samples": [
+      "I know, I have a sweet tooth!",
+      "I have a sweet tooth, so I can't stop.",
+      "Don't laugh! I've got a real sweet tooth."
+     ]
+    },
+    "x02p2": {
+     "samples": [
+      "My sister has a sweet tooth.",
+      "She has a sweet tooth, so she'll love it.",
+      "Because she has a big sweet tooth!"
+     ],
+     "avoid": [
+      {
+       "patterns": [
+        "\\bi(?:'ve|\\s+have|\\s+got|'ve\\s+got)\\s+(?:\\w+\\s+){0,3}sweet\\s+tooth\\b"
+       ],
+       "tr": "Burada tatlıyı seven kız kardeşin: She has a sweet tooth.",
+       "sev": "error"
+      }
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Is this cake all for you?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes... I have a sweet tooth."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "What can we get for Mr Lee?"
+     },
+     {
+      "speaker": "B",
+      "text": "He has a sweet tooth. Let's buy some Turkish delight."
+     }
+    ]
+   ]
+  },
+  "x03": {
+   "frame": "… is not my cup of tea.",
+   "frame_tr": "Sevmediğin şey özne olur: Golf is not my cup of tea.",
+   "forms": [
+    "{poss} cup* of tea*"
+   ],
+   "synonyms": [
+    "\\bi\\s+(?:don'?t|do\\s+not)\\s+(?:really\\s+)?(?:like|love|enjoy)\\b",
+    "\\bnot\\s+(?:my\\s+(?:thing|style)|for\\s+me)\\b",
+    "\\bi\\s+hate\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bnot\\s+a\\s+(?:cup\\s+of\\s+my\\s+tea|my\\s+cup\\s+of\\s+tea)\\b"
+     ],
+     "tr": "Sıra şöyle: not my cup of tea.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bnot a (?:cup of my tea|my cup of tea)\\b",
+       "not my cup of tea"
+      ]
+     ],
+     "id": "x03a"
+    },
+    {
+     "patterns": [
+      "\\bmy\\s+(?:cups\\s+of\\s+tea|cup\\s+of\\s+teas|glass\\s+of\\s+tea|tea\\s+cup|cup\\s+tea)\\b"
+     ],
+     "tr": "Kalıp hiç değişmez: my cup of tea.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bmy (?:cups of tea|cup of teas|glass of tea|tea cup|cup tea)\\b",
+       "my cup of tea"
+      ]
+     ],
+     "id": "x03b"
+    }
+   ],
+   "situations": {
+    "x03p1": {
+     "samples": [
+      "Thanks, but fishing is not my cup of tea.",
+      "Fishing isn't really my cup of tea, but have fun!",
+      "It's not my cup of tea, sorry. Can we play tennis?"
+     ],
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:not|isn'?t|aren'?t|wasn'?t|never|n't)\\b"
+       ],
+       "tr": "Sevmediğini söylüyorsun, cümle olumsuz olmalı: It's not my cup of tea.",
+       "sev": "error"
+      }
+     ]
+    },
+    "x03p2": {
+     "samples": [
+      "It's OK, but rap is not my cup of tea.",
+      "Rap isn't my cup of tea. I like rock more.",
+      "Honestly, it's not my cup of tea."
+     ],
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:not|isn'?t|aren'?t|wasn'?t|never|n't)\\b"
+       ],
+       "tr": "Sevmediğini söylüyorsun, cümle olumsuz olmalı: It's not my cup of tea.",
+       "sev": "error"
+      }
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Shall we go skiing this winter?"
+     },
+     {
+      "speaker": "B",
+      "text": "You go! Cold weather is not my cup of tea."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Did you like the museum?"
+     },
+     {
+      "speaker": "B",
+      "text": "It was nice, but modern art isn't my cup of tea."
+     }
+    ]
+   ],
+   "literal_note_tr": "Burada gerçek çaydan söz ediyor gibisin. Deyimde sevmediğin şey özne olur: Golf is not my cup of tea."
+  },
+  "x04": {
+   "frame": "… costs an arm and a leg.  /  I paid an arm and a leg for …",
+   "frame_tr": "Pahalı olan şey özne olur, ya da “pay … for” ile söylersin.",
+   "forms": [
+    "an arm* and a leg*"
+   ],
+   "synonyms": [
+    "\\b(?:very|so|too|really)\\s+expensive\\b",
+    "\\bexpensive\\b",
+    "\\ba\\s+lot\\s+of\\s+money\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bcosted\\b"
+     ],
+     "tr": "“Cost”un geçmişi de “cost”tur.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bcosted\\b",
+       "cost"
+      ]
+     ],
+     "id": "x04a"
+    },
+    {
+     "patterns": [
+      "\\bcosts?\\s+(?:me\\s+|us\\s+)?(?:arm\\s+and\\s+(?:a\\s+)?leg|an\\s+arm\\s+and\\s+leg|a\\s+arm\\s+and\\s+a\\s+leg|a\\s+leg\\s+and\\s+an\\s+arm)\\b"
+     ],
+     "tr": "Sıra ve küçük kelimeler değişmez: an arm and a leg.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:an arm and leg|a arm and a leg|arm and (?:a )?leg|a leg and an arm)\\b",
+       "an arm and a leg"
+      ]
+     ],
+     "id": "x04b"
+    }
+   ],
+   "situations": {
+    "x04p1": {
+     "samples": [
+      "It's a great computer, but it costs an arm and a leg.",
+      "Dad, it costs an arm and a leg!",
+      "I love it, but it costs an arm and a leg."
+     ]
+    },
+    "x04p2": {
+     "samples": [
+      "The sandwiches cost an arm and a leg!",
+      "We paid an arm and a leg for two sandwiches.",
+      "Two sandwiches cost us an arm and a leg."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Let's eat at the hotel tonight."
+     },
+     {
+      "speaker": "B",
+      "text": "No way! It costs an arm and a leg there."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "How was the taxi?"
+     },
+     {
+      "speaker": "B",
+      "text": "Fast, but we paid an arm and a leg."
+     }
+    ]
+   ],
+   "literal_note_tr": "Kelimeler var ama “cost” ya da “pay” fiili gerekir: It costs an arm and a leg."
+  },
+  "x05": {
+   "frame": "It's on me.  /  Lunch is on me.",
+   "frame_tr": "“From” değil “on” kullanılır. Ismarladığın şey özne olabilir.",
+   "forms": [
+    "it's|is|are|was on* me*|us"
+   ],
+   "synonyms": [
+    "\\bi(?:'ll|\\s+will|'m\\s+going\\s+to|\\s+want\\s+to|\\s+can)?\\s+(?:pay|buy)\\b",
+    "\\bmy\\s+treat\\b",
+    "\\byou\\s+don'?t\\s+(?:have|need)\\s+to\\s+pay\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:it's|it\\s+is|is|are|this\\s+is)\\s+from\\s+me\\b"
+     ],
+     "tr": "“Benden” ama “from” değil “on”: It's on me.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bfrom me\\b",
+       "on me"
+      ]
+     ],
+     "id": "x05a"
+    },
+    {
+     "patterns": [
+      "\\b(?:it's|it\\s+is|is|are)\\s+on\\s+(?:my|mine|i)\\b"
+     ],
+     "tr": "“on” sonrasında “me” gelir: on me.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bon (?:my|mine|i)\\b",
+       "on me"
+      ]
+     ],
+     "id": "x05b"
+    }
+   ],
+   "situations": {
+    "x05p1": {
+     "samples": [
+      "Let's get some ice cream. It's on me!",
+      "The ice cream is on me today!",
+      "Don't pay. It's on me."
+     ]
+    },
+    "x05p2": {
+     "samples": [
+      "Lunch is on me today.",
+      "You paid last time, so it's on me.",
+      "Put your money away, this one is on me."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Can we get the bill, please?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, no. Dinner is on me."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Two teas, please."
+     },
+     {
+      "speaker": "B",
+      "text": "It's on me. You helped me a lot today."
+     }
+    ]
+   ],
+   "literal_note_tr": "“On me” ödeme anlamına ancak “is/are” ile gelir: Lunch is on me."
+  },
+  "x06": {
+   "frame": "My lips are sealed.",
+   "frame_tr": "Çoğul: “lips are”. Tek başına söylenir.",
+   "forms": [
+    "{poss} lips* {be} sealed*"
+   ],
+   "synonyms": [
+    "\\bi\\s+(?:won'?t|will\\s+not|will\\s+never)\\s+tell\\b",
+    "\\b(?:keep|keeping)\\s+(?:a|the|your|it\\s+a)\\s+secret\\b",
+    "\\bi\\s+promise\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bmy\\s+lips?\\s+is\\s+sealed\\b"
+     ],
+     "tr": "“Lips” çoğuldur: are.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bmy lips? is\\b",
+       "my lips are"
+      ]
+     ],
+     "id": "x06a"
+    },
+    {
+     "patterns": [
+      "\\bmy\\s+(?:mouth|mouths|lip)\\s+(?:is|are)\\s+(?:sealed|closed|locked)\\b"
+     ],
+     "tr": "“Ağzım” değil “dudaklarım”: My lips are sealed.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bmy (?:mouth|mouths|lip) (?:is|are) (?:sealed|closed|locked)\\b",
+       "my lips are sealed"
+      ]
+     ],
+     "id": "x06b"
+    },
+    {
+     "patterns": [
+      "\\bmy\\s+lips\\s+are\\s+(?:seal|closed|locked|stamped)\\b"
+     ],
+     "tr": "Kelime “sealed” (mühürlü).",
+     "sev": "error",
+     "fix": [
+      [
+       "\\blips are (?:seal|closed|locked|stamped)\\b",
+       "lips are sealed"
+      ]
+     ],
+     "id": "x06c"
+    }
+   ],
+   "situations": {
+    "x06p1": {
+     "samples": [
+      "Don't worry, my lips are sealed.",
+      "Your secret is safe. My lips are sealed!",
+      "I won't tell anyone. My lips are sealed."
+     ]
+    },
+    "x06p2": {
+     "samples": [
+      "It's beautiful! My lips are sealed.",
+      "My lips are sealed until Sunday.",
+      "Mum will love it. My lips are sealed!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Is it true that Mr Hall is leaving?"
+     },
+     {
+      "speaker": "B",
+      "text": "Sorry, my lips are sealed."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Can I trust you?"
+     },
+     {
+      "speaker": "B",
+      "text": "Of course. My lips are sealed."
+     }
+    ]
+   ]
+  },
+  "x07": {
+   "frame": "Don't spill the beans!  /  Who spilled the beans?",
+   "frame_tr": "Geçmişi “spilled” ya da “spilt”. “The beans” hep çoğul.",
+   "forms": [
+    "spill*|spilled|spilt|spills|spilling the beans*"
+   ],
+   "synonyms": [
+    "\\b(?:tell|told|telling)\\s+(?:\\w+\\s+){0,3}(?:secret|anyone|anybody|everyone|everybody|them|him|her)\\b",
+    "\\bkeep\\s+(?:it\\s+)?(?:a\\s+)?secret\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:spill|spilled|spilt|spills)\\s+(?:beans?|a\\s+bean|the\\s+bean)\\b"
+     ],
+     "tr": "Hep “the beans”: hem “the” hem çoğul.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(spill|spilled|spilt|spills) (?:beans?|a bean|the bean)\\b",
+       "$1 the beans"
+      ]
+     ],
+     "id": "x07a"
+    },
+    {
+     "patterns": [
+      "\\bdidn'?t\\s+(?:spilled|spilt)\\b"
+     ],
+     "tr": "“didn't” sonrasında fiil yalın kalır: spill.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(didn'?t) (?:spilled|spilt)\\b",
+       "$1 spill"
+      ]
+     ],
+     "id": "x07b"
+    }
+   ],
+   "situations": {
+    "x07p1": {
+     "samples": [
+      "Please don't spill the beans!",
+      "It's a surprise, so don't spill the beans.",
+      "Dad is coming. Don't spill the beans!"
+     ],
+     "must": [
+      {
+       "patterns": [
+        "\\b(?:don'?t|do\\s+not|never|not)\\b"
+       ],
+       "tr": "Onu uyarıyorsun, cümle olumsuz olmalı: Don't spill the beans!",
+       "sev": "error"
+      }
+     ]
+    },
+    "x07p2": {
+     "samples": [
+      "Who spilled the beans?",
+      "Someone spilled the beans! Was it you?",
+      "Everybody knows! Who spilled the beans?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Come on, tell me! What's in the box?"
+     },
+     {
+      "speaker": "B",
+      "text": "No! I'm not going to spill the beans."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "How did Grandma find out?"
+     },
+     {
+      "speaker": "B",
+      "text": "My little cousin spilled the beans."
+     }
+    ]
+   ]
+  },
+  "x08": {
+   "frame": "I'm all ears.  /  We're all ears.",
+   "frame_tr": "“Be” ile kurulur ve “ears” hep çoğuldur.",
+   "forms": [
+    "all* ears*"
+   ],
+   "synonyms": [
+    "\\bi(?:'m|\\s+am)\\s+listening\\b",
+    "\\b(?:tell|telling)\\s+me\\b",
+    "\\bi\\s+want\\s+to\\s+(?:hear|listen)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\ball\\s+ear\\b"
+     ],
+     "tr": "Deyimde iki kulak da çalışır: all ears.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\ball ear\\b",
+       "all ears"
+      ]
+     ],
+     "id": "x08a"
+    },
+    {
+     "patterns": [
+      "\\bi\\s+have\\s+all\\s+ears\\b"
+     ],
+     "tr": "“Have” değil “be”: I'm all ears.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bi have all ears\\b",
+       "I'm all ears"
+      ]
+     ],
+     "id": "x08b"
+    }
+   ],
+   "situations": {
+    "x08p1": {
+     "samples": [
+      "Tell me everything! I'm all ears.",
+      "Really? I'm all ears!",
+      "Sit down and tell me. I'm all ears."
+     ]
+    },
+    "x08p2": {
+     "samples": [
+      "Great! We're all ears.",
+      "Go on, I'm all ears.",
+      "I'm all ears. What's your idea?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Can I ask you something?"
+     },
+     {
+      "speaker": "B",
+      "text": "Sure, I'm all ears."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "I know how to fix your bike."
+     },
+     {
+      "speaker": "B",
+      "text": "Really? I'm all ears!"
+     }
+    ]
+   ],
+   "needs_be": "all ears"
+  },
+  "x09": {
+   "frame": "Cat got your tongue?  /  Has the cat got your tongue?",
+   "frame_tr": "Kısa hâli daha sık duyulur. Soru olarak söylenir.",
+   "forms": [
+    "cat* got your* tongue*"
+   ],
+   "synonyms": [
+    "\\bwhy\\s+(?:are|aren'?t|don'?t)\\s+you\\s+(?:so\\s+)?(?:quiet|silent|talking|speaking|speak|talk|answer|answering)\\b",
+    "\\bsay\\s+something\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:dog|bird|mouse|wolf|lion)s?\\s+(?:has\\s+)?got\\s+your\\s+tongue\\b"
+     ],
+     "tr": "Dili alan hayvan hep kedidir: Cat got your tongue?",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:dog|bird|mouse|wolf|lion)s? (?:has )?got your tongue\\b",
+       "cat got your tongue"
+      ]
+     ],
+     "id": "x09a"
+    },
+    {
+     "patterns": [
+      "\\b(?:cat|cats)\\s+(?:get|gets|take|took|ate|eat|has|have)\\s+your\\s+tongue\\b"
+     ],
+     "tr": "Kalıp “got” ile söylenir: Cat got your tongue?",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bcats? (?:get|gets|take|took|ate|eat|has|have) your tongue\\b",
+       "cat got your tongue"
+      ]
+     ],
+     "id": "x09b"
+    }
+   ],
+   "situations": {
+    "x09p1": {
+     "samples": [
+      "Well? Cat got your tongue?",
+      "What's wrong? Has the cat got your tongue?",
+      "Cat got your tongue? I can see the crumbs!"
+     ]
+    },
+    "x09p2": {
+     "samples": [
+      "Say hello! Cat got your tongue?",
+      "You're so quiet. Cat got your tongue?",
+      "Has the cat got your tongue? Ask for a photo!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Why is Ella so quiet today?"
+     },
+     {
+      "speaker": "B",
+      "text": "I don't know. Cat got your tongue, Ella?"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "So, who broke the window? Cat got your tongue?"
+     },
+     {
+      "speaker": "B",
+      "text": "It... it was the ball."
+     }
+    ]
+   ]
+  },
+  "x10": {
+   "frame": "Can you keep an eye on + isim?",
+   "frame_tr": "“An eye” tekil, sonra “on” gelir.",
+   "forms": [
+    "keep*|kept|keeping|keeps an eye* on"
+   ],
+   "synonyms": [
+    "\\b(?:look\\s+after|watch|take\\s+care\\s+of|look\\s+at|protect|guard)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:keep|kept|keeping)\\s+(?:eye|eyes|the\\s+eye|a\\s+eye|an\\s+eyes)\\s+(?:on|at|to)\\b"
+     ],
+     "tr": "Tek göz yeter: an eye on.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(keep|kept|keeping) (?:eye|eyes|the eye|a eye|an eyes) (?:on|at|to)\\b",
+       "$1 an eye on"
+      ]
+     ],
+     "id": "x10a"
+    },
+    {
+     "patterns": [
+      "\\b(?:keep|kept|keeping)\\s+an\\s+eye\\s+(?:to|at|for|in|with)\\b"
+     ],
+     "tr": "“Eye” sonrasında “on” gelir: keep an eye on.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\ban eye (?:to|at|for|in|with)\\b",
+       "an eye on"
+      ]
+     ],
+     "id": "x10b"
+    },
+    {
+     "patterns": [
+      "\\b(?:throw|threw|put|hold|give)\\s+an\\s+eye\\b"
+     ],
+     "tr": "Fiil “keep”: keep an eye on.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:throw|threw|put|hold|give) an eye (?:on|to|at)\\b",
+       "keep an eye on"
+      ]
+     ],
+     "id": "x10c"
+    }
+   ],
+   "situations": {
+    "x10p1": {
+     "samples": [
+      "Can you keep an eye on my laptop, please?",
+      "Excuse me, could you keep an eye on my laptop?",
+      "I'll be back soon. Can you keep an eye on my laptop?"
+     ]
+    },
+    "x10p2": {
+     "samples": [
+      "Don't worry, Mum. I'll keep an eye on him.",
+      "I can keep an eye on him.",
+      "You can rest, I'm keeping an eye on him."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I'm going to answer the door."
+     },
+     {
+      "speaker": "B",
+      "text": "OK, I'll keep an eye on the cake."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Where's the baby?"
+     },
+     {
+      "speaker": "B",
+      "text": "Dad's keeping an eye on her."
+     }
+    ]
+   ],
+   "needs_sentence": true
+  },
+  "x11": {
+   "frame": "I have / I've got + butterflies in my stomach.",
+   "frame_tr": "“Have”, “get” ya da “feel” ile kurulur; kelebekler çoğuldur.",
+   "forms": [
+    "butterflies* in {poss} stomach*|tummy|belly"
+   ],
+   "synonyms": [
+    "\\b(?:very|so|really|a\\s+bit|a\\s+little)\\s+(?:nervous|excited)\\b",
+    "\\bnervous\\b",
+    "\\bexcited\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:butterfly|butterflys|a\\s+butterfly)\\s+in\\s+(?:my|your|her|his)\\s+(?:stomach|tummy|belly)\\b"
+     ],
+     "tr": "Bir tane yetmez: butterflies.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:a )?(?:butterfly|butterflys) in\\b",
+       "butterflies in"
+      ]
+     ],
+     "id": "x11a"
+    },
+    {
+     "patterns": [
+      "\\bbutterflies\\s+(?:on|at|inside\\s+of)\\s+(?:my|your|her|his)\\s+stomach\\b"
+     ],
+     "tr": "Kelebekler karnın içinde: in my stomach.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bbutterflies (?:on|at|inside of)\\b",
+       "butterflies in"
+      ]
+     ],
+     "id": "x11b"
+    }
+   ],
+   "situations": {
+    "x11p1": {
+     "samples": [
+      "I have butterflies in my stomach!",
+      "I'm next. I've got butterflies in my stomach.",
+      "I have butterflies in my stomach, but I'm ready."
+     ]
+    },
+    "x11p2": {
+     "samples": [
+      "I'm happy, but I have butterflies in my stomach.",
+      "I've got butterflies in my stomach, Mum.",
+      "I have butterflies in my stomach because I don't know anyone."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "The results come out in an hour."
+     },
+     {
+      "speaker": "B",
+      "text": "I know! I have butterflies in my stomach."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Were you nervous on your first day?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, I had butterflies in my stomach all morning."
+     }
+    ]
+   ],
+   "needs_sentence": true
+  },
+  "x12": {
+   "frame": "know / learn + … + by heart",
+   "frame_tr": "“By heart” sona gelir: I know the song by heart.",
+   "forms": [
+    "by* heart*"
+   ],
+   "synonyms": [
+    "\\b(?:memorize|memorise|memorized|memorised)\\b",
+    "\\b(?:remember|know)\\s+(?:all|every)\\b",
+    "\\bwithout\\s+looking\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:know|knows|knew|learn|learned|learnt)\\b[^.!?]{0,30}\\b(?:from|with|in|of)\\s+(?:my\\s+|the\\s+)?heart\\b"
+     ],
+     "tr": "“Kalpten” ama “from” değil: by heart.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:from|with|in|of) (?:my |the )?heart\\b",
+       "by heart"
+      ]
+     ],
+     "id": "x12a"
+    },
+    {
+     "patterns": [
+      "\\bby\\s+(?:my|the|your)\\s+heart\\b"
+     ],
+     "tr": "Araya “my” girmez: by heart.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bby (?:my|the|your) heart\\b",
+       "by heart"
+      ]
+     ],
+     "id": "x12b"
+    }
+   ],
+   "situations": {
+    "x12p1": {
+     "samples": [
+      "I know my mum's number by heart.",
+      "I don't need my phone. I know it by heart.",
+      "I learned her number by heart when I was six."
+     ]
+    },
+    "x12p2": {
+     "samples": [
+      "I know the whole film by heart.",
+      "I've watched it ten times. I know it by heart!",
+      "It's my favourite, so I know it by heart."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Is it hard to learn your lines by heart?"
+     },
+     {
+      "speaker": "B",
+      "text": "Not really. I practise in the shower."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "How do you know this road so well?"
+     },
+     {
+      "speaker": "B",
+      "text": "I walk here every day. I know it by heart."
+     }
+    ]
+   ],
+   "needs_sentence": true
+  },
+  "x13": {
+   "frame": "Don't get cold feet!  /  I got cold feet.",
+   "frame_tr": "“Get” ile kurulur: get / got cold feet.",
+   "forms": [
+    "get*|got|gets|getting|have|had cold feet*"
+   ],
+   "synonyms": [
+    "\\bdon'?t\\s+be\\s+(?:scared|afraid|nervous)\\b",
+    "\\b(?:scared|afraid|nervous)\\b",
+    "\\bchanged\\s+my\\s+mind\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:get|got|gets|have|had)\\s+(?:a\\s+)?cold\\s+foot\\b"
+     ],
+     "tr": "İki ayak da soğur: cold feet.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:a )?cold foot\\b",
+       "cold feet"
+      ]
+     ],
+     "id": "x13a"
+    },
+    {
+     "patterns": [
+      "\\b(?:my|his|her|your)\\s+feet\\s+(?:got|get|became|become|are|were|was|is)\\s+cold\\b"
+     ],
+     "tr": "Böyle söylersen ayakların gerçekten üşür. Deyim: get cold feet.",
+     "sev": "error",
+     "id": "x13b"
+    }
+   ],
+   "situations": {
+    "x13p1": {
+     "samples": [
+      "Don't get cold feet now! We can do it.",
+      "Come on, don't get cold feet!",
+      "It's safe. Don't get cold feet now."
+     ]
+    },
+    "x13p2": {
+     "samples": [
+      "I wanted to enter, but I got cold feet.",
+      "I got cold feet and stayed at home.",
+      "I was ready, but then I got cold feet."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Are you still going to dye your hair blue?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, I got cold feet."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "What if I forget my words?"
+     },
+     {
+      "speaker": "B",
+      "text": "You won't. Don't get cold feet now!"
+     }
+    ]
+   ]
+  },
+  "x14": {
+   "frame": "Break a leg! (+ You'll be great.)",
+   "frame_tr": "Emir gibi görünür ama iyi dilektir. Hiç değişmez.",
+   "forms": [
+    "break* a leg*"
+   ],
+   "synonyms": [
+    "\\bgood\\s+luck\\b",
+    "\\byou(?:'ll|\\s+will)\\s+(?:do|be)\\s+(?:great|fine|amazing|good)\\b",
+    "\\bbest\\s+of\\s+luck\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bbreak\\s+(?:your|the|my|one|legs|your\\s+legs)\\s*(?:legs?)?\\b"
+     ],
+     "tr": "Kalıp değişmez: Break a leg! “Your” dersen gerçekten kırmasını istersin!",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bbreak (?:your|the|my|one) legs?\\b",
+       "break a leg"
+      ]
+     ],
+     "id": "x14a"
+    }
+   ],
+   "situations": {
+    "x14p1": {
+     "samples": [
+      "Break a leg! You look great.",
+      "You can do it. Break a leg!",
+      "Break a leg, everyone is waiting for you!"
+     ]
+    },
+    "x14p2": {
+     "samples": [
+      "Break a leg today! I know you'll be great.",
+      "Good morning! Break a leg on stage!",
+      "Break a leg! I'll be in the front row."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I'm playing the drums tonight."
+     },
+     {
+      "speaker": "B",
+      "text": "Cool! Break a leg!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "It's our turn. Let's go!"
+     },
+     {
+      "speaker": "B",
+      "text": "Break a leg, guys!"
+     }
+    ]
+   ]
+  },
+  "x15": {
+   "frame": "… stole the show!",
+   "frame_tr": "Geçmişi “stole”. İlgiyi toplayan kişi özne olur.",
+   "forms": [
+    "stole*|steal|steals|stolen|stealing the show*"
+   ],
+   "synonyms": [
+    "\\byou\\s+were\\s+(?:the\\s+)?(?:best|amazing|great|fantastic|wonderful|perfect|star)\\b",
+    "\\beverybody\\s+(?:loved|liked)\\b",
+    "\\beveryone\\s+(?:loved|liked)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:stealed|stoled|steeled)\\b"
+     ],
+     "tr": "“Steal” düzensizdir: stole.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:stealed|stoled|steeled)\\b",
+       "stole"
+      ]
+     ],
+     "id": "x15a"
+    },
+    {
+     "patterns": [
+      "\\b(?:stole|steal|steals)\\s+(?:a|your|my|our)\\s+show\\b"
+     ],
+     "tr": "Hep “the show”.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(stole|steal|steals) (?:a|your|my|our) show\\b",
+       "$1 the show"
+      ]
+     ],
+     "id": "x15b"
+    }
+   ],
+   "situations": {
+    "x15p1": {
+     "samples": [
+      "You stole the show!",
+      "Everyone loved you. You stole the show!",
+      "You were amazing tonight. You stole the show."
+     ]
+    },
+    "x15p2": {
+     "samples": [
+      "Our dog stole the show at the picnic.",
+      "The food was great, but our dog stole the show!",
+      "Everyone laughed. The dog stole the show."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Did you see the robot at the science fair?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes! It stole the show."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "I only had two lines in the play."
+     },
+     {
+      "speaker": "B",
+      "text": "But you stole the show!"
+     }
+    ]
+   ]
+  },
+  "x16": {
+   "frame": "I'm a night owl.  /  She's a night owl.",
+   "frame_tr": "“Be” ile kurulur, “a” unutulmaz.",
+   "forms": [
+    "night* owl*|owls"
+   ],
+   "synonyms": [
+    "\\bstay(?:ing)?\\s+(?:up|awake)\\s+late\\b",
+    "\\bgo\\s+to\\s+(?:bed|sleep)\\s+(?:very\\s+)?late\\b",
+    "\\bsleep\\s+late\\b",
+    "\\blate\\s+at\\s+night\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bnight\\s+(?:birds?|crows?|bats?)\\b"
+     ],
+     "tr": "“Gece kuşu” ama kuşun türü belli: night owl.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bnight (?:bird|crow|bat)\\b",
+       "night owl"
+      ],
+      [
+       "\\bnight (?:birds|crows|bats)\\b",
+       "night owls"
+      ]
+     ],
+     "id": "x16a"
+    },
+    {
+     "patterns": [
+      "\\b(?:i'm|i\\s+am|he's|she's|he\\s+is|she\\s+is|is)\\s+night\\s+owl\\b"
+     ],
+     "tr": "“A” eksik: a night owl.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bnight owl\\b",
+       "a night owl"
+      ]
+     ],
+     "id": "x16b"
+    }
+   ],
+   "situations": {
+    "x16p1": {
+     "samples": [
+      "I'm a night owl. I draw better at night.",
+      "I'm a night owl, so this is normal for me.",
+      "I can't sleep early because I'm a night owl."
+     ]
+    },
+    "x16p2": {
+     "samples": [
+      "Just so you know, I'm a night owl.",
+      "I'm a bit of a night owl, but I'll be quiet.",
+      "Sorry, I'm a night owl. Do you mind the light?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Let's start at seven in the morning!"
+     },
+     {
+      "speaker": "B",
+      "text": "Oh no. I'm a night owl!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Who sent me a message at 2 a.m.?"
+     },
+     {
+      "speaker": "B",
+      "text": "That was Joe. He's a night owl."
+     }
+    ]
+   ],
+   "needs_be": "night owl"
+  },
+  "x17": {
+   "frame": "The early bird catches the worm.",
+   "frame_tr": "Atasözü: olduğu gibi söylenir. “Gets the worm” da olur.",
+   "forms": [
+    "the early* bird* catches*|gets the worm*"
+   ],
+   "synonyms": [
+    "\\b(?:get|wake|got|woke)\\s+up\\s+early\\b",
+    "\\bcome\\s+early\\b",
+    "\\bearly\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bearly\\s+bird\\s+(?:catch|get)\\s+(?:the|a)\\s+worm\\b"
+     ],
+     "tr": "“Bird” tekil, fiil -s alır: catches.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bbird catch\\b",
+       "bird catches"
+      ],
+      [
+       "\\bbird get\\b",
+       "bird gets"
+      ]
+     ],
+     "id": "x17a"
+    },
+    {
+     "patterns": [
+      "\\bearly\\s+birds?\\s+(?:catch|catches|get|gets|take|takes|eat|eats|find|finds)\\s+(?:worms?|the\\s+worms|the\\s+way|the\\s+road)\\b"
+     ],
+     "tr": "Atasözü değişmez: The early bird catches the worm.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:the )?early birds? (?:catch|catches|get|gets|take|takes|eat|eats|find|finds) (?:worms?|the worms|the way|the road)\\b",
+       "the early bird catches the worm"
+      ]
+     ],
+     "id": "x17b"
+    }
+   ],
+   "situations": {
+    "x17p1": {
+     "samples": [
+      "The early bird catches the worm!",
+      "We want the best fruit. The early bird catches the worm.",
+      "Because the early bird catches the worm, sleepyhead!"
+     ]
+    },
+    "x17p2": {
+     "samples": [
+      "The early bird catches the worm!",
+      "I was up at six. The early bird catches the worm.",
+      "Well, the early bird catches the worm!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "You finished your project already?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes! The early bird catches the worm."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "The good seats are all gone."
+     },
+     {
+      "speaker": "B",
+      "text": "The early bird catches the worm. Come earlier next time!"
+     }
+    ]
+   ],
+   "literal_note_tr": "Burada gerçek bir kuştan söz ediyor gibisin. Atasözü olduğu gibi söylenir: The early bird catches the worm."
+  },
+  "x18": {
+   "frame": "I slept like a log.",
+   "frame_tr": "Geçmiş için “slept”. “Like a log” hiç değişmez.",
+   "forms": [
+    "slept*|sleep|sleeps|sleeping like a log*"
+   ],
+   "synonyms": [
+    "\\bslept\\s+(?:very\\s+|really\\s+|so\\s+)?(?:well|deeply|good)\\b",
+    "\\bdeep\\s+sleep\\b",
+    "\\bdidn'?t\\s+wake\\s+up\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:sleeped|sleept|slepped)\\b"
+     ],
+     "tr": "“Sleep” düzensizdir: slept.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:sleeped|sleept|slepped)\\b",
+       "slept"
+      ]
+     ],
+     "id": "x18a"
+    },
+    {
+     "patterns": [
+      "\\b(?:sleep|sleeps|slept|sleeping)\\s+like\\s+(?:a\\s+)?(?:dead|death|stone|tree|wood)\\b"
+     ],
+     "tr": "İngilizcede kütük gibi uyunur: like a log.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\blike (?:a )?(?:dead|death|stone|tree|wood)\\b",
+       "like a log"
+      ]
+     ],
+     "id": "x18b"
+    },
+    {
+     "patterns": [
+      "\\b(?:sleep|sleeps|slept|sleeping)\\s+(?:as|like)\\s+(?:log|an\\s+log|the\\s+log)\\b"
+     ],
+     "tr": "“Like a log” değişmez.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:as|like) (?:log|an log|the log)\\b",
+       "like a log"
+      ]
+     ],
+     "id": "x18c"
+    }
+   ],
+   "situations": {
+    "x18p1": {
+     "samples": [
+      "I slept like a log!",
+      "Great, I slept like a log.",
+      "The bed was so soft. I slept like a log."
+     ]
+    },
+    "x18p2": {
+     "samples": [
+      "I didn't hear anything. I slept like a log.",
+      "Really? I slept like a log!",
+      "I slept like a log, so I didn't hear the dog."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "You look fresh this morning!"
+     },
+     {
+      "speaker": "B",
+      "text": "I slept like a log last night."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Is the baby awake?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, she's sleeping like a log."
+     }
+    ]
+   ],
+   "literal_note_tr": "Burada gerçek bir kütükten söz ediyor gibisin. Deyim uyku fiiliyle kurulur: I slept like a log."
+  },
+  "x19": {
+   "frame": "We made it in the nick of time!",
+   "frame_tr": "Cümlenin sonuna gelir. “In the” ile başlar.",
+   "forms": [
+    "in the nick* of time*"
+   ],
+   "synonyms": [
+    "\\bjust\\s+in\\s+time\\b",
+    "\\b(?:at\\s+the\\s+)?last\\s+(?:minute|moment|second)\\b",
+    "\\balmost\\s+(?:late|missed)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:at|on|by|with)\\s+the\\s+nick\\s+of\\s+time\\b"
+     ],
+     "tr": "“In” ile söylenir: in the nick of time.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:at|on|by|with) the nick of time\\b",
+       "in the nick of time"
+      ]
+     ],
+     "id": "x19a"
+    },
+    {
+     "patterns": [
+      "\\bin\\s+(?:nick\\s+of\\s+time|the\\s+nick\\s+of\\s+the\\s+time|a\\s+nick\\s+of\\s+time|the\\s+nick\\s+time)\\b"
+     ],
+     "tr": "Kalıp değişmez: in the nick of time.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bin (?:nick of time|the nick of the time|a nick of time|the nick time)\\b",
+       "in the nick of time"
+      ]
+     ],
+     "id": "x19b"
+    }
+   ],
+   "situations": {
+    "x19p1": {
+     "samples": [
+      "We made it in the nick of time!",
+      "Phew! We got here in the nick of time.",
+      "We caught the train in the nick of time."
+     ]
+    },
+    "x19p2": {
+     "samples": [
+      "I took the clothes inside in the nick of time.",
+      "Mum, I saved the clothes in the nick of time!",
+      "It's raining now. I got them in the nick of time!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "The cake was starting to burn!"
+     },
+     {
+      "speaker": "B",
+      "text": "I know. I turned the oven off in the nick of time."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Did you save your homework?"
+     },
+     {
+      "speaker": "B",
+      "text": "In the nick of time! Then the computer died."
+     }
+    ]
+   ],
+   "needs_sentence": true
+  },
+  "x20": {
+   "frame": "Better late than never.",
+   "frame_tr": "Tek başına söylenir, hiç değişmez.",
+   "forms": [
+    "better* late* than never*"
+   ],
+   "synonyms": [
+    "\\bit'?s\\s+(?:ok|okay|fine|never\\s+too\\s+late)\\b",
+    "\\bnot\\s+too\\s+late\\b",
+    "\\bat\\s+least\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bbetter\\s+(?:late\\s+then|later\\s+tha?en|later\\s+than|to\\s+late\\s+than)\\s+never\\b"
+     ],
+     "tr": "Kalıp değişmez: Better late than never.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bbetter (?:late then|later then|later than|to late than) never\\b",
+       "better late than never"
+      ]
+     ],
+     "id": "x20a"
+    },
+    {
+     "patterns": [
+      "\\b(?:more\\s+better|good|best)\\s+late\\s+tha?en\\s+never\\b"
+     ],
+     "tr": "Tek kelime yeter: better.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:more better|good|best) late (?:than|then) never\\b",
+       "better late than never"
+      ]
+     ],
+     "id": "x20b"
+    }
+   ],
+   "situations": {
+    "x20p1": {
+     "samples": [
+      "Sorry! Better late than never.",
+      "Here it is. Better late than never, right?",
+      "I finally finished it. Better late than never!"
+     ]
+    },
+    "x20p2": {
+     "samples": [
+      "Well done, Grandma! Better late than never.",
+      "Better late than never! I'm proud of you.",
+      "You did it! Better late than never."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I finally cleaned my room."
+     },
+     {
+      "speaker": "B",
+      "text": "Better late than never!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "I'm sending the photos now. Sorry!"
+     },
+     {
+      "speaker": "B",
+      "text": "No problem. Better late than never."
+     }
+    ]
+   ]
+  },
+  "x21": {
+   "frame": "Don't beat around the bush.  /  Stop beating around the bush.",
+   "frame_tr": "“Stop” sonrasında -ing gelir: beating.",
+   "forms": [
+    "beat*|beating|beats around*|about the bush*"
+   ],
+   "synonyms": [
+    "\\b(?:say|tell\\s+me)\\s+(?:it\\s+)?(?:directly|clearly|the\\s+truth)\\b",
+    "\\bget\\s+to\\s+the\\s+point\\b",
+    "\\bjust\\s+(?:say|tell)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bstop\\s+(?:beat|to\\s+beat)\\s+(?:around|about)\\b"
+     ],
+     "tr": "“Stop” sonrasında -ing gelir: stop beating.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bstop (?:to )?beat\\b",
+       "stop beating"
+      ]
+     ],
+     "id": "x21a"
+    },
+    {
+     "patterns": [
+      "\\b(?:beat|beating|beats)\\s+(?:around|about)\\s+(?:bush|a\\s+bush|the\\s+bushes|bushes|the\\s+tree)\\b"
+     ],
+     "tr": "Kalıp değişmez: the bush.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(around|about) (?:bush|a bush|the bushes|bushes|the tree)\\b",
+       "$1 the bush"
+      ]
+     ],
+     "id": "x21b"
+    },
+    {
+     "patterns": [
+      "\\b(?:hit|turn|walk|go|run)(?:ting|ing|ning)?\\s+(?:around|about)\\s+the\\s+bush\\b"
+     ],
+     "tr": "Fiil “beat”: beat around the bush.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:hit|turn|walk|go|run) (around|about) the bush\\b",
+       "beat $1 the bush"
+      ],
+      [
+       "\\b(?:hitting|turning|walking|going|running) (around|about) the bush\\b",
+       "beating $1 the bush"
+      ]
+     ],
+     "id": "x21c"
+    }
+   ],
+   "situations": {
+    "x21p1": {
+     "samples": [
+      "Don't beat around the bush. What do you want?",
+      "Stop beating around the bush and tell me!",
+      "Please don't beat around the bush."
+     ]
+    },
+    "x21p2": {
+     "samples": [
+      "Don't beat around the bush. Is it bad?",
+      "You can be honest. Don't beat around the bush!",
+      "Stop beating around the bush. You don't like it, right?"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "The weather is nice, isn't it? And your jacket is nice too..."
+     },
+     {
+      "speaker": "B",
+      "text": "Don't beat around the bush. Do you want to borrow it?"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "What did the coach say?"
+     },
+     {
+      "speaker": "B",
+      "text": "He didn't beat around the bush. We have to work harder."
+     }
+    ]
+   ]
+  },
+  "x22": {
+   "frame": "I put my foot in my mouth.",
+   "frame_tr": "“Put” geçmişte de “put”. Kişiye göre değişir: her foot in her mouth.",
+   "forms": [
+    "put*|puts|putting {poss} foot* in {poss} mouth*"
+   ],
+   "synonyms": [
+    "\\bi\\s+said\\s+(?:something\\s+|a\\s+)?(?:wrong|bad|stupid|embarrassing|terrible)\\b",
+    "\\b(?:shouldn'?t\\s+have\\s+said|didn'?t\\s+mean)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:putted)\\b"
+     ],
+     "tr": "“Put” geçmişte de aynı kalır.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bputted\\b",
+       "put"
+      ]
+     ],
+     "id": "x22a"
+    },
+    {
+     "patterns": [
+      "\\bput\\s+(?:my|your|his|her)\\s+feet\\s+in\\s+(?:my|your|his|her)\\s+mouth\\b"
+     ],
+     "tr": "Tek ayak yeter: my foot.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(my|your|his|her) feet\\b",
+       "$1 foot"
+      ]
+     ],
+     "id": "x22b"
+    },
+    {
+     "patterns": [
+      "\\bput\\s+(?:my|your|his|her)\\s+foot\\s+(?:on|to|into|at)\\s+(?:my|your|his|her)\\s+mouth\\b"
+     ],
+     "tr": "“In” ile söylenir: in my mouth.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bfoot (?:on|to|into|at)\\b",
+       "foot in"
+      ]
+     ],
+     "id": "x22c"
+    }
+   ],
+   "situations": {
+    "x22p1": {
+     "samples": [
+      "I really put my foot in my mouth at lunch.",
+      "I put my foot in my mouth. My aunt made that food!",
+      "I felt terrible. I put my foot in my mouth again."
+     ]
+    },
+    "x22p2": {
+     "samples": [
+      "Oh no, I put my foot in my mouth. Sorry!",
+      "I'm so sorry. I put my foot in my mouth.",
+      "I always put my foot in my mouth! I'm sorry."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Why is your face so red?"
+     },
+     {
+      "speaker": "B",
+      "text": "I put my foot in my mouth in front of everyone."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Did you tell him his shoes were ugly?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes... I put my foot in my mouth again."
+     }
+    ]
+   ]
+  },
+  "x23": {
+   "frame": "Don't make a mountain out of a molehill.",
+   "frame_tr": "Önce dağ, sonra köstebek yuvası. “Out of” ikisi birlikte.",
+   "forms": [
+    "make*|making|makes|made a mountain* out of a molehill*"
+   ],
+   "synonyms": [
+    "\\bdon'?t\\s+(?:exaggerate|worry\\s+so\\s+much|be\\s+so\\s+dramatic)\\b",
+    "\\bnot\\s+(?:a\\s+)?(?:big|that\\s+big)\\s+(?:deal|problem)\\b",
+    "\\bno\\s+big\\s+deal\\b",
+    "\\bsmall\\s+problem\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:make|making|makes|made)\\s+(?:a\\s+)?mole\\s?hill\\s+(?:out\\s+)?of\\s+(?:a\\s+)?mountain\\b"
+     ],
+     "tr": "Sıra ters: küçük şeyden (molehill) büyük şey (mountain) yapılır.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:a )?mole ?hill (?:out )?of (?:a )?mountain\\b",
+       "a mountain out of a molehill"
+      ]
+     ],
+     "id": "x23a"
+    },
+    {
+     "patterns": [
+      "\\bmountain\\s+(?:from|with|of)\\s+(?:a\\s+)?mole\\s?hill\\b"
+     ],
+     "tr": "“-den yapmak” burada “out of”: out of a molehill.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bmountain (?:from|with|of) (?:a )?mole ?hill\\b",
+       "mountain out of a molehill"
+      ]
+     ],
+     "id": "x23b"
+    },
+    {
+     "patterns": [
+      "\\bmountain\\s+out\\s+of\\s+(?:a\\s+)?(?:mole|hill|mouse\\s?hole)\\b(?!\\s*hill)"
+     ],
+     "tr": "Kelime “molehill”: köstebeğin yaptığı küçük toprak yığını.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bout of (?:a )?(?:mole|hill|mouse ?hole)\\b",
+       "out of a molehill"
+      ]
+     ],
+     "id": "x23c"
+    }
+   ],
+   "situations": {
+    "x23p1": {
+     "samples": [
+      "Don't make a mountain out of a molehill. It's only ten minutes!",
+      "You're making a mountain out of a molehill.",
+      "Relax! Don't make a mountain out of a molehill."
+     ]
+    },
+    "x23p2": {
+     "samples": [
+      "It's only a pencil. Don't make a mountain out of a molehill.",
+      "Don't make a mountain out of a molehill! Here's another one.",
+      "You're making a mountain out of a molehill again."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I was two minutes late. The teacher hates me now!"
+     },
+     {
+      "speaker": "B",
+      "text": "Two minutes? Don't make a mountain out of a molehill."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Is Dad angry about the cup?"
+     },
+     {
+      "speaker": "B",
+      "text": "No, he never makes a mountain out of a molehill."
+     }
+    ]
+   ]
+  },
+  "x24": {
+   "frame": "You're pulling my leg!  /  I'm just pulling your leg.",
+   "frame_tr": "Şaka yapılan kişinin bacağı çekilir: my leg, your leg.",
+   "forms": [
+    "pulling*|pull|pulled|pulls {poss} leg*"
+   ],
+   "synonyms": [
+    "\\b(?:joking|kidding)\\b",
+    "\\b(?:it's|it\\s+is|it\\s+was|was)\\s+(?:just\\s+|only\\s+)?a\\s+joke\\b",
+    "\\bi\\s+(?:don'?t|can'?t)\\s+believe\\b",
+    "\\bno\\s+way\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bpull(?:ing|ed|s)?\\s+(?:my|your|his|her)\\s+legs\\b"
+     ],
+     "tr": "Tek bacak çekilir: my leg.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(my|your|his|her) legs\\b",
+       "$1 leg"
+      ]
+     ],
+     "id": "x24a"
+    },
+    {
+     "patterns": [
+      "\\bpull(?:ing|ed|s)?\\s+(?:my|your|his|her)\\s+(?:foot|feet|arm|hand)\\b"
+     ],
+     "tr": "Bu deyimde çekilen “leg”.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(my|your|his|her) (?:foot|feet|arm|hand)\\b",
+       "$1 leg"
+      ]
+     ],
+     "id": "x24b"
+    },
+    {
+     "patterns": [
+      "\\byou\\s+(?:are\\s+|re\\s+|'re\\s+)?pull\\s+my\\s+leg\\b"
+     ],
+     "tr": "Şu anda oluyor: You're pulling my leg.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\byou (?:are |re )?pull my\\b",
+       "you're pulling my"
+      ]
+     ],
+     "id": "x24c"
+    }
+   ],
+   "situations": {
+    "x24p1": {
+     "samples": [
+      "You're pulling my leg!",
+      "A circus? Are you pulling my leg?",
+      "No way! You're pulling my leg."
+     ]
+    },
+    "x24p2": {
+     "samples": [
+      "Sorry, I was just pulling your leg!",
+      "I'm only pulling your leg. There is school tomorrow.",
+      "I was pulling your leg. Get your bag ready!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "My uncle has seven cats, and they all have the same name."
+     },
+     {
+      "speaker": "B",
+      "text": "Are you pulling my leg?"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Is it true? Are we moving to the moon?"
+     },
+     {
+      "speaker": "B",
+      "text": "Ha! Dad was pulling your leg."
+     }
+    ]
+   ]
+  },
+  "x25": {
+   "frame": "When pigs fly!  /  He'll … when pigs fly.",
+   "frame_tr": "Tek başına ya da cümle sonunda. “When” sonrasında “will” gelmez.",
+   "forms": [
+    "when* pigs* fly*"
+   ],
+   "synonyms": [
+    "\\bnever\\b",
+    "\\bimpossible\\b",
+    "\\bno\\s+(?:way|chance)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bwhen\\s+(?:the\\s+)?pigs?\\s+will\\s+fly\\b"
+     ],
+     "tr": "“When” sonrasında “will” gelmez: when pigs fly.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bwhen (?:the )?pigs? will fly\\b",
+       "when pigs fly"
+      ]
+     ],
+     "id": "x25a"
+    },
+    {
+     "patterns": [
+      "\\bwhen\\s+(?:(?:a|the)\\s+pigs?\\s+(?:fly|flies)|pig\\s+(?:fly|flies)|pigs\\s+(?:flies|flying|flew))\\b"
+     ],
+     "tr": "Çoğul ve yalın: when pigs fly.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bwhen (?:(?:a|the) )?pigs? (?:fly|flies|flying|flew)\\b",
+       "when pigs fly"
+      ]
+     ],
+     "id": "x25b"
+    }
+   ],
+   "situations": {
+    "x25p1": {
+     "samples": [
+      "Yes, when pigs fly!",
+      "She'll give it to me when pigs fly.",
+      "When pigs fly! She loves that phone."
+     ]
+    },
+    "x25p2": {
+     "samples": [
+      "When pigs fly, Mum!",
+      "He'll eat broccoli when pigs fly.",
+      "Maybe when pigs fly!"
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Do you think our team will win the cup?"
+     },
+     {
+      "speaker": "B",
+      "text": "Sure, when pigs fly!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Uncle Joe says he'll start running every day."
+     },
+     {
+      "speaker": "B",
+      "text": "Uncle Joe? When pigs fly!"
+     }
+    ]
+   ]
+  },
+  "x26": {
+   "frame": "Time flies!  /  Time flew.",
+   "frame_tr": "“Time” tekil: flies. Geçmişi “flew”.",
+   "forms": [
+    "time* flies*|flew"
+   ],
+   "synonyms": [
+    "\\btime\\s+(?:passes|passed|goes|went|is\\s+passing)\\s+(?:so\\s+|very\\s+|really\\s+)?(?:fast|quickly)\\b",
+    "\\bso\\s+(?:fast|quickly)\\b",
+    "\\balready\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\btime\\s+(?:fly|flys|flyes)\\b"
+     ],
+     "tr": "“Time” tekil, fiil -s alır: flies.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\btime (?:fly|flys|flyes)\\b",
+       "time flies"
+      ]
+     ],
+     "id": "x26a"
+    },
+    {
+     "patterns": [
+      "\\btimes?\\s+(?:flied|flyed)\\b"
+     ],
+     "tr": "Geçmişi düzensiz: flew.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\btimes? (?:flied|flyed)\\b",
+       "time flew"
+      ]
+     ],
+     "id": "x26b"
+    },
+    {
+     "patterns": [
+      "\\btimes\\s+(?:fly|flies)\\b"
+     ],
+     "tr": "“Time” burada sayılmaz: time flies.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\btimes (?:fly|flies)\\b",
+       "time flies"
+      ]
+     ],
+     "id": "x26c"
+    }
+   ],
+   "situations": {
+    "x26p1": {
+     "samples": [
+      "Wow, time flies!",
+      "Four hours? Time flies when you're having fun!",
+      "It's already six. Time flies!"
+     ]
+    },
+    "x26p2": {
+     "samples": [
+      "She's so big now. Time flies!",
+      "Time flies! She was a baby yesterday.",
+      "I can't believe it. Time flies."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "We've been friends for ten years!"
+     },
+     {
+      "speaker": "B",
+      "text": "Ten? Time flies!"
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "The summer is almost over."
+     },
+     {
+      "speaker": "B",
+      "text": "I know. Time flies."
+     }
+    ]
+   ]
+  },
+  "x27": {
+   "frame": "We're / They're like two peas in a pod.",
+   "frame_tr": "Özne çoğul olur. “Like” unutulmaz.",
+   "forms": [
+    "two* peas* in a pod*"
+   ],
+   "synonyms": [
+    "\\b(?:very|so|really)\\s+(?:similar|alike)\\b",
+    "\\bsimilar\\b",
+    "\\b(?:look|looks|are)\\s+(?:exactly\\s+)?(?:the\\s+same|alike)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\btwo\\s+(?:pea|beans?|apples?)\\s+in\\s+(?:a|the|one)\\s+(?:pod|basket|tree)\\b"
+     ],
+     "tr": "Kalıp değişmez: two peas in a pod.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\btwo (?:pea|beans?|apples?) in (?:a|the|one) (?:pod|basket|tree)\\b",
+       "two peas in a pod"
+      ]
+     ],
+     "id": "x27a"
+    },
+    {
+     "patterns": [
+      "\\btwo\\s+peas\\s+(?:on|at|of|from)\\s+a\\s+pod\\b"
+     ],
+     "tr": "Bezelyeler kabuğun içinde: in a pod.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bpeas (?:on|at|of|from) a pod\\b",
+       "peas in a pod"
+      ]
+     ],
+     "id": "x27b"
+    }
+   ],
+   "situations": {
+    "x27p1": {
+     "samples": [
+      "We're like two peas in a pod!",
+      "My best friend and I are like two peas in a pod.",
+      "We like the same music. We're like two peas in a pod."
+     ]
+    },
+    "x27p2": {
+     "samples": [
+      "The twins are like two peas in a pod.",
+      "They're like two peas in a pod!",
+      "I can't tell who is who. They're like two peas in a pod."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Emma and Jo are wearing the same shoes again!"
+     },
+     {
+      "speaker": "B",
+      "text": "They're like two peas in a pod."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "You laugh just like your dad."
+     },
+     {
+      "speaker": "B",
+      "text": "Everyone says we're like two peas in a pod."
+     }
+    ]
+   ],
+   "literal_note_tr": "Burada gerçek bezelyeden söz ediyor gibisin. Deyim iki kişiyi anlatır: We're like two peas in a pod."
+  },
+  "x28": {
+   "frame": "I've got your back.",
+   "frame_tr": "“Have got” ile kurulur: I've got / she's got.",
+   "forms": [
+    "got*|have|has|had {poss} back*"
+   ],
+   "synonyms": [
+    "\\bi(?:'ll|\\s+will|'m|\\s+am)\\s+(?:always\\s+)?(?:help|support|with|here\\s+for|be\\s+there\\s+for)\\b",
+    "\\bsupport\\s+you\\b",
+    "\\byou\\s+can\\s+(?:trust|count\\s+on)\\s+me\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\bi(?:'m|\\s+am)\\s+(?:at|on|in|behind)\\s+your\\s+back\\b"
+     ],
+     "tr": "“Arkandayım” ama kalıp farklı: I've got your back.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bi(?:'m| am) (?:at|on|in|behind) your back\\b",
+       "I've got your back"
+      ]
+     ],
+     "id": "x28a"
+    },
+    {
+     "patterns": [
+      "\\b(?:got|have)\\s+(?:you|yours|the)\\s+back\\b"
+     ],
+     "tr": "Karşındakinin sırtı: your back.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(got|have) (?:you|yours|the) back\\b",
+       "$1 your back"
+      ]
+     ],
+     "id": "x28b"
+    }
+   ],
+   "situations": {
+    "x28p1": {
+     "samples": [
+      "Don't worry, I've got your back.",
+      "I'll come with you. I've got your back.",
+      "I know the truth and I've got your back."
+     ]
+    },
+    "x28p2": {
+     "samples": [
+      "Go for it! I've got your back.",
+      "You'll be a great captain. I've got your back.",
+      "I've got your back, whatever happens."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "What if everyone laughs at my idea?"
+     },
+     {
+      "speaker": "B",
+      "text": "Then I'll speak too. I've got your back."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Thanks for helping me yesterday."
+     },
+     {
+      "speaker": "B",
+      "text": "Of course. I've always got your back."
+     }
+    ]
+   ]
+  },
+  "x29": {
+   "frame": "It was a blessing in disguise.",
+   "frame_tr": "“Be” ile kurulur, “a” unutulmaz.",
+   "forms": [
+    "a blessing* in disguise*"
+   ],
+   "synonyms": [
+    "\\b(?:good|better|best)\\s+(?:thing\\s+)?in\\s+the\\s+end\\b",
+    "\\b(?:lucky|luckily|good\\s+luck)\\b",
+    "\\bgood\\s+(?:thing|result)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:a\\s+)?(?:bless|blessed|bliss)\\s+in\\s+disguise\\b"
+     ],
+     "tr": "Kelime “blessing”: a blessing in disguise.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(?:a )?(?:bless|blessed|bliss) in disguise\\b",
+       "a blessing in disguise"
+      ]
+     ],
+     "id": "x29a"
+    },
+    {
+     "patterns": [
+      "\\bblessing\\s+(?:with|on|at|of|in\\s+(?:a|the))\\s+disguise\\b"
+     ],
+     "tr": "Araya başka kelime girmez: in disguise.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bblessing (?:with|on|at|of|in a|in the) disguise\\b",
+       "blessing in disguise"
+      ]
+     ],
+     "id": "x29b"
+    },
+    {
+     "patterns": [
+      "\\b(?:was|is|'s)\\s+blessing\\s+in\\s+disguise\\b"
+     ],
+     "tr": "“A” eksik: a blessing in disguise.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bblessing in disguise\\b",
+       "a blessing in disguise"
+      ]
+     ],
+     "id": "x29c"
+    }
+   ],
+   "situations": {
+    "x29p1": {
+     "samples": [
+      "It was a blessing in disguise. I can play the guitar now!",
+      "The cancelled holiday was a blessing in disguise.",
+      "I was sad, but it was a blessing in disguise."
+     ]
+    },
+    "x29p2": {
+     "samples": [
+      "My broken phone was a blessing in disguise.",
+      "It was a blessing in disguise. I read three books!",
+      "No phone for a week? It was a blessing in disguise."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "I'm glad we got lost."
+     },
+     {
+      "speaker": "B",
+      "text": "Me too! We found this beautiful beach. It was a blessing in disguise."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Are you still sad about the old team?"
+     },
+     {
+      "speaker": "B",
+      "text": "No. It was a blessing in disguise. I love my new team."
+     }
+    ]
+   ],
+   "needs_be": "a blessing in disguise"
+  },
+  "x30": {
+   "frame": "Keep in touch!  /  Let's keep in touch.",
+   "frame_tr": "Kişi eklersen “with” gelir: keep in touch with me.",
+   "forms": [
+    "keep*|kept|keeping|stay in touch*"
+   ],
+   "synonyms": [
+    "\\b(?:write|text|message|call|email)\\s+(?:to\\s+)?me\\b",
+    "\\bdon'?t\\s+forget\\s+me\\b",
+    "\\blet'?s\\s+(?:talk|write|text|call)\\b"
+   ],
+   "checks": [
+    {
+     "patterns": [
+      "\\b(?:keep|stay)\\s+(?:on|at|with|to)\\s+touch\\b"
+     ],
+     "tr": "“In” ile söylenir: keep in touch.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(keep|stay) (?:on|at|with|to) touch\\b",
+       "$1 in touch"
+      ]
+     ],
+     "id": "x30a"
+    },
+    {
+     "patterns": [
+      "\\b(?:keep|stay)\\s+(?:in\\s+(?:the|a)\\s+touch|in\\s+touching|touch)\\b"
+     ],
+     "tr": "Kalıp değişmez: keep in touch.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\b(keep|stay) (?:in the touch|in a touch|in touching|touch)\\b",
+       "$1 in touch"
+      ]
+     ],
+     "id": "x30b"
+    },
+    {
+     "patterns": [
+      "\\bin\\s+touch\\s+(?:to|for)\\s+(?:me|us|him|her|them)\\b"
+     ],
+     "tr": "Kişi “with” ile eklenir: in touch with me.",
+     "sev": "error",
+     "fix": [
+      [
+       "\\bin touch (?:to|for)\\b",
+       "in touch with"
+      ]
+     ],
+     "id": "x30c"
+    }
+   ],
+   "situations": {
+    "x30p1": {
+     "samples": [
+      "Thank you for everything. Let's keep in touch!",
+      "I'll miss your lessons. Please keep in touch!",
+      "Here's my email. I hope we can keep in touch."
+     ]
+    },
+    "x30p2": {
+     "samples": [
+      "Good luck in your new home! Keep in touch!",
+      "I'll miss you. Keep in touch!",
+      "Don't forget to keep in touch with me."
+     ]
+    }
+   },
+   "dialogues": [
+    [
+     {
+      "speaker": "A",
+      "text": "Do you still talk to your friends from Ankara?"
+     },
+     {
+      "speaker": "B",
+      "text": "Yes, we keep in touch online."
+     }
+    ],
+    [
+     {
+      "speaker": "A",
+      "text": "Bye! I had a great week with you."
+     },
+     {
+      "speaker": "B",
+      "text": "Me too. Keep in touch!"
+     }
+    ]
+   ]
+  }
+ },
+ "rules": [
+  {
+   "id": "t101",
+   "expression_id": "x01",
+   "severity": "error",
+   "wrong": "I'm hungry like a wolf.",
+   "tr_source": "Kurt gibi açım.",
+   "correct": "I could eat a horse!",
+   "explanation_tr": "Biz kurda benzeriz, İngilizler atı yer: I could eat a horse!",
+   "patterns": [
+    "\\bhungry\\s+(?:like|as)\\s+(?:a\\s+)?wol(?:f|ves)\\b"
+   ],
+   "positive": [
+    "I'm hungry like a wolf.",
+    "He is hungry like wolf."
+   ],
+   "negative": [
+    "The wolf is hungry.",
+    "I could eat a horse!"
+   ],
+   "fix": [
+    [
+     "\\bi(?:'m| am) (?:so |very )?hungry (?:like|as) (?:a )?wolf\\b",
+     "I could eat a horse"
+    ]
+   ]
+  },
+  {
+   "id": "t102",
+   "expression_id": "x04",
+   "severity": "error",
+   "wrong": "It's fire price.",
+   "tr_source": "Ateş pahası.",
+   "correct": "It costs an arm and a leg.",
+   "explanation_tr": "“Ateş pahası” kelime kelime çevrilmez: It costs an arm and a leg.",
+   "patterns": [
+    "\\bfire\\s+(?:price|prices|expensive|cost)\\b",
+    "\\bprice\\s+is\\s+(?:a\\s+|like\\s+)?fire\\b"
+   ],
+   "positive": [
+    "It's fire price.",
+    "The price is fire."
+   ],
+   "negative": [
+    "The fire was very big.",
+    "The price is high."
+   ],
+   "fix": [
+    [
+     "\\b(?:it's|it is) (?:a )?fire (?:price|expensive)\\b",
+     "it costs an arm and a leg"
+    ]
+   ]
+  },
+  {
+   "id": "t103",
+   "expression_id": "x07",
+   "severity": "error",
+   "wrong": "Don't take the bean out of your mouth.",
+   "tr_source": "Baklayı ağzından çıkarma.",
+   "correct": "Don't spill the beans.",
+   "explanation_tr": "İngilizcede bakla ağızdan çıkmaz, fasulye dökülür: spill the beans.",
+   "patterns": [
+    "\\bbeans?\\b[^.!?]{0,20}\\b(?:out\\s+of|from|in)\\s+(?:my|your|his|her|the|their)\\s+mouth\\b"
+   ],
+   "positive": [
+    "Don't take the bean out of your mouth.",
+    "She took the bean from her mouth."
+   ],
+   "negative": [
+    "Don't spill the beans.",
+    "He ate beans and rice."
+   ]
+  },
+  {
+   "id": "t104",
+   "expression_id": "x08",
+   "severity": "error",
+   "wrong": "My ear is on you.",
+   "tr_source": "Kulağım sende.",
+   "correct": "I'm all ears.",
+   "explanation_tr": "“Kulağım sende” kelime kelime çevrilmez: I'm all ears.",
+   "patterns": [
+    "\\bmy\\s+ears?\\s+(?:is|are)\\s+(?:on|in|at|with)\\s+you\\b"
+   ],
+   "positive": [
+    "My ear is on you.",
+    "My ears are at you."
+   ],
+   "negative": [
+    "My ears are cold.",
+    "I'm all ears."
+   ],
+   "fix": [
+    [
+     "\\bmy ears? (?:is|are) (?:on|in|at|with) you\\b",
+     "I'm all ears"
+    ]
+   ]
+  },
+  {
+   "id": "t105",
+   "expression_id": "x09",
+   "severity": "error",
+   "wrong": "Did you swallow your tongue?",
+   "tr_source": "Dilini mi yuttun?",
+   "correct": "Cat got your tongue?",
+   "explanation_tr": "İngilizcede dil yutulmaz, kedi alır: Cat got your tongue?",
+   "patterns": [
+    "\\b(?:swallow|swallowed|eat|ate|lost|lose)\\s+(?:your|his|her)\\s+tongue\\b"
+   ],
+   "positive": [
+    "Did you swallow your tongue?",
+    "He swallowed his tongue."
+   ],
+   "negative": [
+    "Don't bite your tongue.",
+    "Cat got your tongue?"
+   ],
+   "fix": [
+    [
+     "\\b(?:did you |have you )?(?:swallow|swallowed|eat|ate|lost|lose) your tongue\\b",
+     "cat got your tongue"
+    ]
+   ]
+  },
+  {
+   "id": "t106",
+   "expression_id": "x13",
+   "severity": "error",
+   "wrong": "My feet went back.",
+   "tr_source": "Ayaklarım geri geri gitti.",
+   "correct": "I got cold feet.",
+   "explanation_tr": "“Ayaklarım geri geri gitti” kelime kelime çevrilmez: I got cold feet.",
+   "patterns": [
+    "\\b(?:my|his|her|your)\\s+feet\\s+(?:went|go|goes|are\\s+going|were\\s+going)\\s+back(?:wards?)?\\b"
+   ],
+   "positive": [
+    "My feet went back.",
+    "His feet are going back."
+   ],
+   "negative": [
+    "I went back home.",
+    "I got cold feet."
+   ]
+  },
+  {
+   "id": "t107",
+   "expression_id": "x16",
+   "severity": "error",
+   "wrong": "I'm a night bird.",
+   "tr_source": "Ben gece kuşuyum.",
+   "correct": "I'm a night owl.",
+   "explanation_tr": "“Kuş” yerine kuşun türü söylenir: I'm a night owl.",
+   "patterns": [
+    "\\bnight\\s+birds?\\b",
+    "\\bbird\\s+of\\s+(?:the\\s+)?night\\b"
+   ],
+   "positive": [
+    "I'm a night bird.",
+    "She is a bird of the night."
+   ],
+   "negative": [
+    "The bird flew away.",
+    "I'm a night owl."
+   ],
+   "fix": [
+    [
+     "\\bnight bird\\b",
+     "night owl"
+    ],
+    [
+     "\\bnight birds\\b",
+     "night owls"
+    ]
+   ]
+  },
+  {
+   "id": "t108",
+   "expression_id": "x17",
+   "severity": "error",
+   "wrong": "Who gets up early takes the road.",
+   "tr_source": "Erken kalkan yol alır.",
+   "correct": "The early bird catches the worm.",
+   "explanation_tr": "“Erken kalkan yol alır” kelime kelime çevrilmez: The early bird catches the worm.",
+   "patterns": [
+    "\\bearly\\b[^.!?]{0,20}\\b(?:takes?|gets?|makes?|goes)\\s+(?:the\\s+|a\\s+)?(?:road|way|roads)\\b"
+   ],
+   "positive": [
+    "Who gets up early takes the road.",
+    "Early person takes way."
+   ],
+   "negative": [
+    "We left early and took the bus.",
+    "The early bird catches the worm."
+   ]
+  },
+  {
+   "id": "t109",
+   "expression_id": "x18",
+   "severity": "error",
+   "wrong": "I slept without holes.",
+   "tr_source": "Deliksiz uyudum.",
+   "correct": "I slept like a log.",
+   "explanation_tr": "“Deliksiz” kelime kelime çevrilmez: I slept like a log.",
+   "patterns": [
+    "\\b(?:sleep|slept|sleeping)\\s+(?:without\\s+(?:a\\s+)?holes?|holeless)\\b"
+   ],
+   "positive": [
+    "I slept without holes.",
+    "She slept without a hole."
+   ],
+   "negative": [
+    "There is a hole in my sock.",
+    "I slept like a log."
+   ],
+   "fix": [
+    [
+     "\\b(sleep|slept|sleeping) (?:without (?:a )?holes?|holeless)\\b",
+     "$1 like a log"
+    ]
+   ]
+  },
+  {
+   "id": "t110",
+   "expression_id": "x20",
+   "severity": "error",
+   "wrong": "Let it be late, not difficult.",
+   "tr_source": "Geç olsun, güç olmasın.",
+   "correct": "Better late than never.",
+   "explanation_tr": "“Geç olsun, güç olmasın” kelime kelime çevrilmez: Better late than never.",
+   "patterns": [
+    "\\blate\\b[^.!?]{0,15}\\b(?:not|no|don'?t)\\s+(?:be\\s+)?(?:difficult|hard)\\b"
+   ],
+   "positive": [
+    "Let it be late, not difficult.",
+    "Be late but not hard."
+   ],
+   "negative": [
+    "Don't be late.",
+    "Better late than never."
+   ]
+  },
+  {
+   "id": "t111",
+   "expression_id": "x21",
+   "severity": "error",
+   "wrong": "Don't turn the word around.",
+   "tr_source": "Lafı dolandırma.",
+   "correct": "Don't beat around the bush.",
+   "explanation_tr": "“Lafı dolandırma” kelime kelime çevrilmez: Don't beat around the bush.",
+   "patterns": [
+    "\\b(?:turn|walk|wrap|roll|circle)\\s+(?:the\\s+|your\\s+)?(?:words?|talk|speech)\\s*(?:around|round)?\\b"
+   ],
+   "positive": [
+    "Don't turn the word around.",
+    "Don't wrap your words."
+   ],
+   "negative": [
+    "Turn the page, please.",
+    "Don't beat around the bush."
+   ],
+   "fix": [
+    [
+     "\\b(?:turn|walk|wrap|roll|circle) (?:the |your )?(?:words?|talk|speech) ?(?:around|round)?",
+     "beat around the bush"
+    ]
+   ]
+  },
+  {
+   "id": "t112",
+   "expression_id": "x22",
+   "severity": "error",
+   "wrong": "I broke a pot.",
+   "tr_source": "Pot kırdım.",
+   "correct": "I put my foot in my mouth.",
+   "explanation_tr": "“Pot kırmak” kelime kelime çevrilirse gerçekten tencere kırmış olursun: I put my foot in my mouth.",
+   "patterns": [
+    "\\b(?:broke|break|broken|breaking)\\s+(?:a|the|another|some)\\s+pots?\\b"
+   ],
+   "positive": [
+    "I broke a pot.",
+    "She broke another pot."
+   ],
+   "negative": [
+    "He broke a plate.",
+    "The pot is hot."
+   ],
+   "fix": [
+    [
+     "\\bi (?:broke|break) (?:a|the|another) pot\\b",
+     "I put my foot in my mouth"
+    ]
+   ]
+  },
+  {
+   "id": "t113",
+   "expression_id": "x23",
+   "severity": "error",
+   "wrong": "Don't make a camel from a flea.",
+   "tr_source": "Pireyi deve yapma.",
+   "correct": "Don't make a mountain out of a molehill.",
+   "explanation_tr": "İngilizcede pire deve olmaz, köstebek yuvası dağ olur: make a mountain out of a molehill.",
+   "patterns": [
+    "\\b(?:flea|camel)s?\\b[^.!?]{0,20}\\b(?:flea|camel)s?\\b"
+   ],
+   "positive": [
+    "Don't make a camel from a flea.",
+    "You make the flea a camel."
+   ],
+   "negative": [
+    "The dog has a flea.",
+    "We rode a camel."
+   ]
+  },
+  {
+   "id": "t114",
+   "expression_id": "x24",
+   "severity": "error",
+   "wrong": "You are passing wave with me.",
+   "tr_source": "Benimle dalga geçiyorsun.",
+   "correct": "You're pulling my leg.",
+   "explanation_tr": "“Dalga geçmek” kelime kelime çevrilmez: You're pulling my leg.",
+   "patterns": [
+    "\\b(?:pass|passing|passes|passed|make|making)\\s+(?:a\\s+|the\\s+)?waves?\\s+(?:with|of|on)\\s+(?:me|him|her|us)\\b"
+   ],
+   "positive": [
+    "You are passing wave with me.",
+    "Don't make waves with me."
+   ],
+   "negative": [
+    "The waves are very big.",
+    "You're pulling my leg."
+   ]
+  },
+  {
+   "id": "t115",
+   "expression_id": "x25",
+   "severity": "error",
+   "wrong": "When the fish climbs the tree.",
+   "tr_source": "Balık kavağa çıkınca.",
+   "correct": "When pigs fly!",
+   "explanation_tr": "İngilizcede balık kavağa çıkmaz, domuz uçar: When pigs fly!",
+   "patterns": [
+    "\\bfish(?:es)?\\b[^.!?]{0,20}\\b(?:tree|poplar)s?\\b"
+   ],
+   "positive": [
+    "When the fish climbs the tree.",
+    "When fish climb the poplar."
+   ],
+   "negative": [
+    "We ate fish under the sea wall.",
+    "The cat climbed the tree."
+   ]
+  },
+  {
+   "id": "t116",
+   "expression_id": "x27",
+   "severity": "error",
+   "wrong": "We are two halves of an apple.",
+   "tr_source": "Bir elmanın iki yarısı gibiyiz.",
+   "correct": "We're like two peas in a pod.",
+   "explanation_tr": "İngilizcede elma bölünmez, iki bezelye aynı kabukta durur: like two peas in a pod.",
+   "patterns": [
+    "\\b(?:two\\s+)?(?:halves|half|pieces|parts|sides)\\s+of\\s+(?:an|one|the\\s+same|a)\\s+apple\\b"
+   ],
+   "positive": [
+    "We are two halves of an apple.",
+    "They are like two half of an apple."
+   ],
+   "negative": [
+    "I ate an apple.",
+    "We're like two peas in a pod."
+   ]
+  },
+  {
+   "id": "t117",
+   "expression_id": "x28",
+   "severity": "error",
+   "wrong": "I'm behind you, don't worry.",
+   "tr_source": "Arkandayım, merak etme.",
+   "correct": "I've got your back.",
+   "explanation_tr": "“Arkandayım” diye çevirirsen gerçekten arkasında duruyor gibi olursun: I've got your back.",
+   "patterns": [
+    "\\b(?:i'm|i\\s+am|we're|we\\s+are)\\s+(?:always\\s+)?(?:behind\\s+you|in\\s+your\\s+back|at\\s+your\\s+back)\\b"
+   ],
+   "positive": [
+    "I'm behind you, don't worry.",
+    "We are always behind you."
+   ],
+   "negative": [
+    "The cat is behind the door.",
+    "I've got your back."
+   ],
+   "fix": [
+    [
+     "\\bi(?:'m| am) (?:always )?(?:behind you|in your back|at your back)\\b",
+     "I've got your back"
+    ]
+   ]
+  },
+  {
+   "id": "t118",
+   "expression_id": "x29",
+   "severity": "error",
+   "wrong": "There is a good in every work.",
+   "tr_source": "Her işte bir hayır vardır.",
+   "correct": "It was a blessing in disguise.",
+   "explanation_tr": "“Her işte bir hayır vardır” kelime kelime çevrilmez: It was a blessing in disguise.",
+   "patterns": [
+    "\\b(?:good|goodness|charity|no|yes)\\s+in\\s+(?:every|each|all)\\s+(?:work|works|job|jobs|thing|things)\\b"
+   ],
+   "positive": [
+    "There is a good in every work.",
+    "There is goodness in every job."
+   ],
+   "negative": [
+    "She is good in every way.",
+    "It was a blessing in disguise."
+   ]
+  },
+  {
+   "id": "t119",
+   "expression_id": "x30",
+   "severity": "error",
+   "wrong": "Don't make the between cold.",
+   "tr_source": "Arayı soğutma.",
+   "correct": "Keep in touch!",
+   "explanation_tr": "“Arayı soğutmayalım” kelime kelime çevrilmez: Keep in touch!",
+   "patterns": [
+    "\\b(?:make|get|let)\\b[^.!?]{0,15}\\b(?:between|gap|distance)\\b[^.!?]{0,10}\\bcold\\b"
+   ],
+   "positive": [
+    "Don't make the between cold.",
+    "Let's not make the distance cold."
+   ],
+   "negative": [
+    "The water is cold.",
+    "Keep in touch!"
+   ]
+  }
+ ]
+}

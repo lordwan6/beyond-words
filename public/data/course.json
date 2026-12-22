@@ -1,0 +1,5240 @@
+{
+ "version": 1,
+ "cast": {
+  "mia": {
+   "name": "Mia",
+   "tr": "Bristol'dan gelen değişim öğrencisi. Çayı sütlü içer.",
+   "voice": {
+    "gender": "f",
+    "accent": "en-GB",
+    "pitch": 1.05
+   }
+  },
+  "defne": {
+   "name": "Defne",
+   "tr": "Mia'yı bir yıl evinde ağırlıyor. Her şeyi planlar.",
+   "voice": {
+    "gender": "f",
+    "accent": "en-US",
+    "pitch": 1
+   }
+  },
+  "ege": {
+   "name": "Ege",
+   "tr": "Defne'nin sınıf arkadaşı. Şakası ve iştahı bitmez.",
+   "voice": {
+    "gender": "m",
+    "accent": "en-US",
+    "pitch": 1
+   }
+  },
+  "lily": {
+   "name": "Lily",
+   "tr": "Mia'nın Bristol'daki en iyi arkadaşı.",
+   "voice": {
+    "gender": "f",
+    "accent": "en-GB",
+    "pitch": 1.2
+   }
+  },
+  "nine": {
+   "name": "Babaanne",
+   "tr": "Defne'nin babaannesi. Türkçe konuşur, böreğiyle herkesle anlaşır."
+  },
+  "kaya": {
+   "name": "Ms Kaya",
+   "tr": "İngilizce öğretmeni. Tiyatro kulübünü yönetir.",
+   "voice": {
+    "gender": "f",
+    "accent": "en-US",
+    "pitch": 0.9
+   }
+  }
+ },
+ "units": [
+  {
+   "id": "u01",
+   "tr": "Merhaba İzmir",
+   "en": "Hello, İzmir",
+   "art": "e09",
+   "color": "sun",
+   "intro": "Mia, İngiltere'den İzmir'e geliyor. İlk gün biraz sessiz başlıyor.",
+   "expressions": [
+    "e02",
+    "e09",
+    "e22",
+    "e07",
+    "e04"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Mia bir yıl İzmir'de, Defne'nin evinde kalacak. Defne ile arkadaşı Ege onu havalimanında bekliyor."
+    },
+    {
+     "who": "defne",
+     "text": "Mia? Hi! I'm Defne. Welcome to İzmir!",
+     "tr": "Mia? Selam! Ben Defne. İzmir'e hoş geldin!"
+    },
+    {
+     "who": "mia",
+     "text": "Hi, Defne! I'm so sorry. My plane was two hours late.",
+     "tr": "Selam Defne! Çok özür dilerim. Uçağım iki saat gecikti."
+    },
+    {
+     "who": "defne",
+     "text": "No worries. We had ice cream.",
+     "tr": "Sorun değil. Biz dondurma yedik.",
+     "x": "e02"
+    },
+    {
+     "who": "n",
+     "text": "Arabaya biniyorlar. Kimse konuşmuyor. Ege bu sessizliğe dayanamıyor."
+    },
+    {
+     "who": "ege",
+     "text": "OK, I have a joke to break the ice. Why did the tomato turn red?",
+     "tr": "Tamam, buzları eritecek bir şakam var. Domates neden kızardı?",
+     "x": "e09"
+    },
+    {
+     "who": "mia",
+     "text": "I don't know. Why?",
+     "tr": "Bilmem. Neden?"
+    },
+    {
+     "who": "ege",
+     "text": "Because it saw the salad dressing!",
+     "tr": "Çünkü salatayı giyinirken gördü!"
+    },
+    {
+     "who": "n",
+     "text": "Herkes gülüyor. (“Dressing” hem “salata sosu” hem “giyinmek” demek.)"
+    },
+    {
+     "who": "mia",
+     "text": "Ha! My neighbour in Bristol tells the same joke. His name is Ozan.",
+     "tr": "Ha! Bristol'daki komşum da aynı şakayı yapar. Adı Ozan."
+    },
+    {
+     "who": "defne",
+     "text": "Ozan Demir? With a big white dog? He's my uncle!",
+     "tr": "Ozan Demir mi? Kocaman beyaz köpeği olan? O benim amcam!"
+    },
+    {
+     "who": "mia",
+     "text": "No way! It's a small world!",
+     "tr": "Yok artık! Dünya ne küçük!",
+     "x": "e22"
+    },
+    {
+     "who": "n",
+     "text": "Eve geldiler. Ege, Mia'nın bavulunu taşırken elinden düşürüyor."
+    },
+    {
+     "who": "ege",
+     "text": "Oops, my bad! Is there anything breakable in it?",
+     "tr": "Ay, benim hatam! İçinde kırılacak bir şey var mı?",
+     "x": "e07"
+    },
+    {
+     "who": "mia",
+     "text": "Only forty tea bags. They're fine.",
+     "tr": "Yalnızca kırk poşet çay. Onlara bir şey olmaz."
+    },
+    {
+     "who": "defne",
+     "text": "Your room is on the right. Dinner is at eight, so take your time.",
+     "tr": "Odan sağda. Yemek sekizde, acele etme.",
+     "x": "e04"
+    },
+    {
+     "who": "mia",
+     "text": "Thank you. I think I'm going to like it here.",
+     "tr": "Teşekkürler. Sanırım burayı seveceğim."
+    }
+   ],
+   "diary": [
+    {
+     "x": "e02",
+     "gap": "No worries",
+     "text": "My plane was late, but Defne smiled and said, “___.”"
+    },
+    {
+     "x": "e09",
+     "gap": "break the ice",
+     "text": "The car was very quiet, so Ege told a joke to ___."
+    },
+    {
+     "x": "e22",
+     "gap": "It's a small world",
+     "text": "Then I learned that my neighbour in Bristol is Defne's uncle. ___!"
+    },
+    {
+     "x": "e07",
+     "gap": "My bad",
+     "text": "Ege dropped my suitcase and said, “___!”"
+    },
+    {
+     "x": "e04",
+     "gap": "take my time",
+     "text": "I'm unpacking slowly now, because Defne told me to ___."
+    }
+   ],
+   "culture": {
+    "title": "İngilizcede “siz” yok",
+    "text": "“You” hem “sen” hem “siz” demektir. Saygıyı kelime seçimi gösterir: arkadaşına “My bad!” dersin, öğretmenine “I'm sorry, it was my mistake.”"
+   }
+  },
+  {
+   "id": "u02",
+   "tr": "Elli kelime",
+   "en": "Fifty words",
+   "art": "e15",
+   "color": "sky",
+   "intro": "Defne'nin babaannesi İngilizce bilmiyor. Mia cumaya kadar elli Türkçe kelime öğrenmek istiyor.",
+   "expressions": [
+    "e15",
+    "e25",
+    "e05",
+    "e12",
+    "e30"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Kasım geldi. Cuma günü Defne'nin babaannesi gelecek. Mia onunla Türkçe konuşmak istiyor."
+    },
+    {
+     "who": "mia",
+     "text": "Look outside! It's raining cats and dogs.",
+     "tr": "Dışarı bak! Bardaktan boşanırcasına yağıyor.",
+     "x": "e15"
+    },
+    {
+     "who": "ege",
+     "text": "Cats and dogs? In Turkish, the rain falls from a glass!",
+     "tr": "Kedi köpek mi? Türkçede yağmur bardaktan boşanır!"
+    },
+    {
+     "who": "mia",
+     "text": "A very big glass! Are you OK, Ege? Your nose is red.",
+     "tr": "Çok büyük bir bardak! İyi misin Ege? Burnun kızarmış."
+    },
+    {
+     "who": "ege",
+     "text": "I'm a bit under the weather today. I need some hot tea.",
+     "tr": "Bugün biraz keyifsizim. Sıcak bir çay lazım bana.",
+     "x": "e25"
+    },
+    {
+     "who": "n",
+     "text": "Ege çay koyarken Defne kelime kartlarını çıkarıyor."
+    },
+    {
+     "who": "defne",
+     "text": "What does “kelebek” mean?",
+     "tr": "“Kelebek” ne demek?"
+    },
+    {
+     "who": "mia",
+     "text": "Wait, I know this one. It's on the tip of my tongue... Butterfly!",
+     "tr": "Dur, bunu biliyorum. Dilimin ucunda... Kelebek!",
+     "x": "e05"
+    },
+    {
+     "who": "defne",
+     "text": "Yes! And “buzdolabı”?",
+     "tr": "Evet! Peki “buzdolabı”?"
+    },
+    {
+     "who": "mia",
+     "text": "Fridge! “Ice cupboard”. That one was a piece of cake.",
+     "tr": "Buzdolabı! Yani “buz dolabı”. O çocuk oyuncağıydı.",
+     "x": "e12"
+    },
+    {
+     "who": "n",
+     "text": "Ama destede daha kırk kart var. Mia başını masaya koyuyor."
+    },
+    {
+     "who": "mia",
+     "text": "Forty more words? My head is full!",
+     "tr": "Kırk kelime daha mı? Kafam doldu!"
+    },
+    {
+     "who": "defne",
+     "text": "Hang in there! Ten words a day, and you're ready on Friday.",
+     "tr": "Dayan! Günde on kelime, cumaya hazırsın.",
+     "x": "e30"
+    },
+    {
+     "who": "n",
+     "text": "Cuma günü Mia kapıyı açıyor ve gülümsüyor: “Hoş geldiniz, babaanne!”"
+    }
+   ],
+   "diary": [
+    {
+     "x": "e15",
+     "gap": "it's raining cats and dogs",
+     "text": "It's November and ___."
+    },
+    {
+     "x": "e25",
+     "gap": "under the weather",
+     "text": "Ege's nose was red. He was a bit ___."
+    },
+    {
+     "x": "e05",
+     "gap": "on the tip of my tongue",
+     "text": "I knew the word “kelebek”, but it was ___."
+    },
+    {
+     "x": "e12",
+     "gap": "a piece of cake",
+     "text": "“Buzdolabı” was ___. It means “ice cupboard”!"
+    },
+    {
+     "x": "e30",
+     "gap": "Hang in there",
+     "text": "When I got tired, Defne said, “___!” Now I know fifty words."
+    }
+   ],
+   "culture": {
+    "title": "Sohbetin anahtarı: hava",
+    "text": "İngiltere'de tanımadığın biriyle konuşmanın en kolay yolu havadır. Durakta “Lovely day, isn't it?” ya da “Terrible weather!” demek, bizdeki “Nasılsınız?” kadar doğaldır."
+   }
+  },
+  {
+   "id": "u03",
+   "tr": "Babaannenin mutfağı",
+   "en": "Grandma's kitchen",
+   "art": "e29",
+   "color": "apple",
+   "intro": "Bütün ev börek kokuyor. Mia'nın elli kelimesi işe yarayacak mı?",
+   "expressions": [
+    "e29",
+    "e06",
+    "e11",
+    "e16",
+    "e21"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Cumartesi sabahı. Babaanne mutfakta börek açıyor. Bütün ev peynir ve tereyağı kokuyor."
+    },
+    {
+     "who": "mia",
+     "text": "What is that smell? My mouth is watering!",
+     "tr": "Bu koku ne? Ağzım sulandı!",
+     "x": "e29"
+    },
+    {
+     "who": "nine",
+     "text": "Acıktın mı kızım? Gel, yardım et bakalım."
+    },
+    {
+     "who": "defne",
+     "text": "She wants our help. Mia, can you give me a hand with the cheese?",
+     "tr": "Yardım istiyor. Mia, peynir için bana bir el atar mısın?",
+     "x": "e06"
+    },
+    {
+     "who": "mia",
+     "text": "Of course. Does she cook with you every weekend?",
+     "tr": "Tabii. Her hafta sonu seninle yemek yapar mı?"
+    },
+    {
+     "who": "defne",
+     "text": "No, once in a blue moon. She lives in a village near Van.",
+     "tr": "Yok, kırk yılda bir. Van'a yakın bir köyde yaşıyor.",
+     "x": "e11"
+    },
+    {
+     "who": "nine",
+     "text": "Kırk yılda bir geliyorum, tadını çıkarın!"
+    },
+    {
+     "who": "mia",
+     "text": "“Kırk yılda bir”... That rings a bell. Was it on my cards?",
+     "tr": "“Kırk yılda bir”... Tanıdık geldi. Kartlarımda var mıydı?",
+     "x": "e16"
+    },
+    {
+     "who": "defne",
+     "text": "Yes, on Tuesday! You're really good at this.",
+     "tr": "Evet, salı günü! Bu işte gerçekten iyisin."
+    },
+    {
+     "who": "n",
+     "text": "Börek fırına giriyor. Sofraya üç tabak koyuyorlar."
+    },
+    {
+     "who": "mia",
+     "text": "Where is Ege today? He never misses free food.",
+     "tr": "Ege bugün nerede? Bedava yemeği hiç kaçırmaz."
+    },
+    {
+     "who": "n",
+     "text": "Tam o anda zil çalıyor. Kapıda elinde boş bir tabakla Ege duruyor."
+    },
+    {
+     "who": "defne",
+     "text": "Speak of the devil! Come in, Ege.",
+     "tr": "İti an, çomağı hazırla! Gel Ege.",
+     "x": "e21"
+    },
+    {
+     "who": "ege",
+     "text": "I was just passing by... with a plate.",
+     "tr": "Ben de öylesine geçiyordum... elimde tabakla."
+    }
+   ],
+   "diary": [
+    {
+     "x": "e29",
+     "gap": "My mouth was watering",
+     "text": "This morning the house smelled of cheese and butter. ___!"
+    },
+    {
+     "x": "e06",
+     "gap": "Can you give me a hand",
+     "text": "“___?” Defne asked, so I made the filling with her."
+    },
+    {
+     "x": "e11",
+     "gap": "once in a blue moon",
+     "text": "Grandma comes ___, because her village is far away."
+    },
+    {
+     "x": "e16",
+     "gap": "rang a bell",
+     "text": "She said “kırk yılda bir” and it ___. It was on my word cards!"
+    },
+    {
+     "x": "e21",
+     "gap": "Speak of the devil",
+     "text": "We were talking about Ege when he rang the door. ___!"
+    }
+   ],
+   "culture": {
+    "title": "“Eline sağlık” nasıl denir?",
+    "text": "İngilizcede “eline sağlık”, “kolay gelsin” ve “afiyet olsun” için hazır bir söz yoktur. Yemeği yapana “This is delicious, thank you!” dersin; çalışan birine genelde bir şey söylenmez."
+   }
+  },
+  {
+   "id": "u04",
+   "tr": "Müzik gecesi",
+   "en": "Music night",
+   "art": "e24",
+   "color": "candy",
+   "intro": "Mia ile Ege üç haftadır aynı şarkıyı çalıyor. Müzik gecesinde bir sürpriz var.",
+   "expressions": [
+    "e26",
+    "e20",
+    "e24",
+    "e23",
+    "e17"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Okulun müzik gecesi yaklaşıyor. Mia ile Ege üç haftadır aynı şarkıyı çalışıyor."
+    },
+    {
+     "who": "ege",
+     "text": "This song again? I'm fed up with it!",
+     "tr": "Yine mi bu şarkı? Bıktım artık!",
+     "x": "e26"
+    },
+    {
+     "who": "mia",
+     "text": "I couldn't agree more. Let's play something new.",
+     "tr": "Sonuna kadar katılıyorum. Yeni bir şey çalalım.",
+     "x": "e20"
+    },
+    {
+     "who": "ege",
+     "text": "I have an idea. My grandfather's favourite song, but really fast!",
+     "tr": "Bir fikrim var. Dedemin en sevdiği şarkı, ama çok hızlı!"
+    },
+    {
+     "who": "n",
+     "text": "Müzik gecesi. Dede en ön sırada ayağa kalkıp oynuyor. Sonra bütün salon ona katılıyor."
+    },
+    {
+     "who": "defne",
+     "text": "You were amazing! Everybody was dancing!",
+     "tr": "Harikaydınız! Herkes oynuyordu!"
+    },
+    {
+     "who": "mia",
+     "text": "Did you see that? I'm over the moon!",
+     "tr": "Gördün mü? Sevinçten uçuyorum!",
+     "x": "e24"
+    },
+    {
+     "who": "n",
+     "text": "Salonun arkasından biri el sallıyor. Mia gözlerine inanamıyor."
+    },
+    {
+     "who": "lily",
+     "text": "Hey, superstar! Long time no see!",
+     "tr": "Selam süperstar! Görüşmeyeli çok oldu!",
+     "x": "e23"
+    },
+    {
+     "who": "mia",
+     "text": "Lily?! What are you doing in İzmir?",
+     "tr": "Lily?! İzmir'de ne işin var?"
+    },
+    {
+     "who": "lily",
+     "text": "Defne invited me. She planned everything!",
+     "tr": "Defne davet etti. Her şeyi o planladı!"
+    },
+    {
+     "who": "mia",
+     "text": "Oh, Defne... You made my day!",
+     "tr": "Ah Defne... Beni çok mutlu ettin!",
+     "x": "e17"
+    },
+    {
+     "who": "defne",
+     "text": "Only your day? I wanted to make your whole week.",
+     "tr": "Yalnızca gününü mü? Ben bütün haftanı güzelleştirmek istemiştim."
+    }
+   ],
+   "diary": [
+    {
+     "x": "e26",
+     "gap": "fed up with it",
+     "text": "Ege and I played the same song for three weeks. We were ___."
+    },
+    {
+     "x": "e20",
+     "gap": "couldn't agree more",
+     "text": "“Let's change the song,” he said. I ___."
+    },
+    {
+     "x": "e24",
+     "gap": "over the moon",
+     "text": "Everybody danced at the concert. I was ___!"
+    },
+    {
+     "x": "e23",
+     "gap": "Long time no see",
+     "text": "Then I heard a voice behind me: “___!” It was Lily from Bristol."
+    },
+    {
+     "x": "e17",
+     "gap": "You made my day",
+     "text": "Defne planned all of it. I hugged her and said, “___!”"
+    }
+   ],
+   "culture": {
+    "title": "“Not bad” aslında iyi demek",
+    "text": "İngilizler övgüyü az sözle yapmayı sever. Konserden sonra biri sana “Not bad!” derse üzülme: çoğu zaman “gayet iyiydi” demek istiyordur."
+   }
+  },
+  {
+   "id": "u05",
+   "tr": "Çarşıda bir gün",
+   "en": "A day at the market",
+   "art": "x01",
+   "color": "sun",
+   "intro": "Üç saat yürüyüş, altı lokma ve bir bakır cezve. Pazarlık başlasın.",
+   "expressions": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Lily birkaç gün daha İzmir'de. Dört arkadaş üç saattir Kemeraltı Çarşısı'nda geziyor."
+    },
+    {
+     "who": "ege",
+     "text": "Can we stop, please? I could eat a horse!",
+     "tr": "Dursak mı artık? Kurt gibi açım!",
+     "x": "x01"
+    },
+    {
+     "who": "mia",
+     "text": "A horse? I thought Turkish people were as hungry as wolves!",
+     "tr": "At mı? Ben Türklerin kurt gibi acıktığını sanıyordum!"
+    },
+    {
+     "who": "ege",
+     "text": "My English is getting better. Look, fresh lokma!",
+     "tr": "İngilizcem gelişiyor işte. Bak, sıcacık lokma!"
+    },
+    {
+     "who": "lily",
+     "text": "Ooh, six for me, please. I have a sweet tooth.",
+     "tr": "Ooo, bana altı tane lütfen. Tatlıya bayılırım.",
+     "x": "x02"
+    },
+    {
+     "who": "defne",
+     "text": "Would you like some Turkish coffee with it, Mia?",
+     "tr": "Yanına Türk kahvesi ister misin Mia?"
+    },
+    {
+     "who": "mia",
+     "text": "No, thanks. Coffee is not my cup of tea.",
+     "tr": "Yok, sağ ol. Kahve bana göre değil.",
+     "x": "x03"
+    },
+    {
+     "who": "ege",
+     "text": "Coffee is not your cup of tea! That's my favourite sentence today.",
+     "tr": "Kahve senin bir fincan çayın değil! Bugünün en güzel cümlesi bu."
+    },
+    {
+     "who": "n",
+     "text": "Mia bir dükkânda el yapımı bakır bir cezve görüyor."
+    },
+    {
+     "who": "mia",
+     "text": "It's perfect for my mum. But look, it costs an arm and a leg!",
+     "tr": "Annem için harika. Ama baksana, ateş pahası!",
+     "x": "x04"
+    },
+    {
+     "who": "defne",
+     "text": "Wait here. I'll talk to the seller.",
+     "tr": "Sen burada bekle. Satıcıyla ben konuşurum."
+    },
+    {
+     "who": "n",
+     "text": "On dakika ve iki bardak çay sonra fiyat yarıya iniyor."
+    },
+    {
+     "who": "mia",
+     "text": "Defne, you're a hero! Lunch is on me.",
+     "tr": "Defne, sen bir kahramansın! Öğle yemeği benden.",
+     "x": "x05"
+    }
+   ],
+   "diary": [
+    {
+     "x": "x01",
+     "gap": "could eat a horse",
+     "text": "We walked for three hours. Ege was so hungry that he ___."
+    },
+    {
+     "x": "x02",
+     "gap": "has a sweet tooth",
+     "text": "Lily ate six lokma. She really ___."
+    },
+    {
+     "x": "x03",
+     "gap": "not my cup of tea",
+     "text": "I didn't drink any coffee. It's ___."
+    },
+    {
+     "x": "x04",
+     "gap": "cost an arm and a leg",
+     "text": "I found a copper coffee pot, but it ___."
+    },
+    {
+     "x": "x05",
+     "gap": "on me",
+     "text": "Defne got a better price, so I said, “Lunch is ___!”"
+    }
+   ],
+   "culture": {
+    "title": "İki çay ülkesi",
+    "text": "Türkiye, kişi başına en çok çay içilen ülkelerin başında gelir; İngiltere de listenin üst sıralarındadır. Fark bardakta: İngilizler siyah çaya süt ekler, biz ince belli bardakta demli içeriz."
+   }
+  },
+  {
+   "id": "u06",
+   "tr": "Büyük sır",
+   "en": "The big secret",
+   "art": "x07",
+   "color": "sky",
+   "intro": "Ege'nin doğum günü için gizli bir plan var. Tek sorun: sır saklamak zor.",
+   "expressions": [
+    "x08",
+    "x07",
+    "x06",
+    "x09",
+    "x10"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Cumartesi Ege'nin doğum günü. Defne, Mia'yı kenara çekip fısıldıyor."
+    },
+    {
+     "who": "defne",
+     "text": "I have a plan for Saturday. Do you want to hear it?",
+     "tr": "Cumartesi için bir planım var. Duymak ister misin?"
+    },
+    {
+     "who": "mia",
+     "text": "Of course! I'm all ears.",
+     "tr": "Tabii ki! Can kulağıyla dinliyorum.",
+     "x": "x08"
+    },
+    {
+     "who": "defne",
+     "text": "A surprise party on the beach! So please don't spill the beans.",
+     "tr": "Sahilde sürpriz parti! O yüzden lütfen ağzından kaçırma.",
+     "x": "x07"
+    },
+    {
+     "who": "mia",
+     "text": "Don't worry. My lips are sealed.",
+     "tr": "Merak etme. Ağzımı açmam.",
+     "x": "x06"
+    },
+    {
+     "who": "n",
+     "text": "O sırada Ege yanlarına geliyor. İkisi birden susuyor."
+    },
+    {
+     "who": "ege",
+     "text": "Hi! What are you two talking about?",
+     "tr": "Selam! Siz ikiniz ne konuşuyorsunuz?"
+    },
+    {
+     "who": "n",
+     "text": "Defne tavana bakıyor. Mia ayakkabılarına bakıyor."
+    },
+    {
+     "who": "ege",
+     "text": "Hello? Cat got your tongue?",
+     "tr": "Alo? Dilinizi mi yuttunuz?",
+     "x": "x09"
+    },
+    {
+     "who": "mia",
+     "text": "Er... homework! We were talking about homework.",
+     "tr": "Şey... ödev! Ödevden konuşuyorduk."
+    },
+    {
+     "who": "ege",
+     "text": "OK... I'm going to get some tea. Can you keep an eye on my bag?",
+     "tr": "Peki... Ben çay almaya gidiyorum. Çantama göz kulak olur musunuz?",
+     "x": "x10"
+    },
+    {
+     "who": "n",
+     "text": "Çantanın üstünde annesinin yazdığı bir not duruyor: “Cumartesi şaşırmış gibi yap!”"
+    },
+    {
+     "who": "mia",
+     "text": "Defne... I think he knows.",
+     "tr": "Defne... Galiba biliyor."
+    }
+   ],
+   "diary": [
+    {
+     "x": "x08",
+     "gap": "all ears",
+     "text": "Defne had a secret plan, and I was ___."
+    },
+    {
+     "x": "x07",
+     "gap": "spill the beans",
+     "text": "“It's a surprise party. Don't ___!” she said."
+    },
+    {
+     "x": "x06",
+     "gap": "My lips are sealed",
+     "text": "“___,” I answered."
+    },
+    {
+     "x": "x09",
+     "gap": "Cat got your tongue",
+     "text": "Then Ege came and we went silent. “___?” he asked."
+    },
+    {
+     "x": "x10",
+     "gap": "keep an eye on",
+     "text": "He asked us to ___ his bag. There was a note on it. He knew everything!"
+    }
+   ],
+   "culture": {
+    "title": "Ağza fermuar çekmek",
+    "text": "Bu işaret iki dilde de aynı: parmağını dudaklarının üstünden fermuar gibi çekersin. İngilizcede buna bir de görünmez anahtarı omzundan geriye atmak eklenir."
+   }
+  },
+  {
+   "id": "u07",
+   "tr": "Perde açılıyor",
+   "en": "Curtain up",
+   "art": "x14",
+   "color": "apple",
+   "intro": "Tiyatro kulübü Keloğlan'ı İngilizce oynuyor. Dev ise ortada yok.",
+   "expressions": [
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Tiyatro kulübü Keloğlan'ı İngilizce oynayacak. Başrol Mia'nın! Perdeye beş dakika var."
+    },
+    {
+     "who": "mia",
+     "text": "I have butterflies in my stomach.",
+     "tr": "Karnımda kelebekler uçuşuyor.",
+     "x": "x11"
+    },
+    {
+     "who": "kaya",
+     "text": "That's normal, Mia. Do you remember your lines?",
+     "tr": "Bu çok normal Mia. Repliklerini hatırlıyor musun?"
+    },
+    {
+     "who": "mia",
+     "text": "Yes, I know them by heart. But where is our giant?",
+     "tr": "Evet, hepsini ezbere biliyorum. Ama devimiz nerede?",
+     "x": "x12"
+    },
+    {
+     "who": "n",
+     "text": "Dev rolündeki Ege, kostümüyle kapının arkasına saklanmış."
+    },
+    {
+     "who": "ege",
+     "text": "I can't do it. There are two hundred people out there!",
+     "tr": "Yapamam. Dışarıda iki yüz kişi var!"
+    },
+    {
+     "who": "defne",
+     "text": "Don't get cold feet now! We need our giant.",
+     "tr": "Şimdi korkup vazgeçme! Devimize ihtiyacımız var.",
+     "x": "x13"
+    },
+    {
+     "who": "n",
+     "text": "Perdenin arasından bakıyorlar. Babaanne ön sırada bir tabak börek sallıyor."
+    },
+    {
+     "who": "ege",
+     "text": "Is that börek? OK. I'm ready.",
+     "tr": "Şu börek mi? Tamam. Hazırım."
+    },
+    {
+     "who": "kaya",
+     "text": "Great! Break a leg, everyone!",
+     "tr": "Harika! Hepinize bol şans!",
+     "x": "x14"
+    },
+    {
+     "who": "ege",
+     "text": "What?! Why does she want that?",
+     "tr": "Ne?! Niye bacağımızı kırmamızı istiyor?"
+    },
+    {
+     "who": "mia",
+     "text": "It means “good luck”. Now go!",
+     "tr": "“Bol şans” demek. Hadi çık!"
+    },
+    {
+     "who": "n",
+     "text": "Oyunun sonunda en büyük alkışı dev alıyor."
+    },
+    {
+     "who": "defne",
+     "text": "Ege, you stole the show!",
+     "tr": "Ege, gecenin yıldızı sen oldun!",
+     "x": "x15"
+    }
+   ],
+   "diary": [
+    {
+     "x": "x11",
+     "gap": "butterflies in my stomach",
+     "text": "Five minutes before the play, I had ___."
+    },
+    {
+     "x": "x12",
+     "gap": "by heart",
+     "text": "I knew all my lines ___, but Ege wasn't there."
+    },
+    {
+     "x": "x13",
+     "gap": "got cold feet",
+     "text": "He ___ and hid behind a door."
+    },
+    {
+     "x": "x14",
+     "gap": "Break a leg",
+     "text": "Ms Kaya said, “___!” and Ege looked at his legs."
+    },
+    {
+     "x": "x15",
+     "gap": "stole the show",
+     "text": "In the end he was so funny that he ___."
+    }
+   ],
+   "culture": {
+    "title": "Adı söylenmeyen oyun",
+    "text": "Tiyatrocular sahne arkasında yalnızca “good luck” demekten değil, “Macbeth” adını söylemekten de kaçınır. Onun yerine “the Scottish play” (İskoç oyunu) derler."
+   }
+  },
+  {
+   "id": "u08",
+   "tr": "Saat dört buçuk",
+   "en": "Half past four",
+   "art": "x16",
+   "color": "candy",
+   "intro": "Sınıf Kapadokya'da. Balonları görmek için güneşten önce uyanmak gerek.",
+   "expressions": [
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Sınıf Kapadokya gezisinde. Balonlar güneş doğarken kalkıyor, otobüs beşte."
+    },
+    {
+     "who": "defne",
+     "text": "Go to bed, Mia! We have to get up at half past four.",
+     "tr": "Yat artık Mia! Dört buçukta kalkmamız gerek."
+    },
+    {
+     "who": "mia",
+     "text": "I can't sleep now. I'm a night owl.",
+     "tr": "Şimdi uyuyamam. Ben gece kuşuyum.",
+     "x": "x16"
+    },
+    {
+     "who": "defne",
+     "text": "Well, the early bird catches the worm!",
+     "tr": "Ama erken kalkan yol alır!",
+     "x": "x17"
+    },
+    {
+     "who": "mia",
+     "text": "A worm? No, thank you. I want breakfast.",
+     "tr": "Solucan mı? Yok, sağ ol. Ben kahvaltı isterim."
+    },
+    {
+     "who": "n",
+     "text": "Saat 04.55. Herkes otobüste. Defne kapıya vuruyor."
+    },
+    {
+     "who": "defne",
+     "text": "Mia! Didn't you hear the alarm?",
+     "tr": "Mia! Alarmı duymadın mı?"
+    },
+    {
+     "who": "mia",
+     "text": "Sorry! I slept like a log.",
+     "tr": "Özür dilerim! Deliksiz uyumuşum.",
+     "x": "x18"
+    },
+    {
+     "who": "n",
+     "text": "Koşuyorlar. Kapı kapanırken otobüse atlıyorlar."
+    },
+    {
+     "who": "ege",
+     "text": "You got here in the nick of time!",
+     "tr": "Ucu ucuna yetiştiniz!",
+     "x": "x19"
+    },
+    {
+     "who": "n",
+     "text": "Güneş doğuyor, gökyüzü balonla doluyor. O sırada bir taksi duruyor. İçinden, bir ayağında terlikle Ms Kaya iniyor."
+    },
+    {
+     "who": "kaya",
+     "text": "Good morning, everyone. My alarm didn't ring.",
+     "tr": "Günaydın çocuklar. Alarmım çalmadı."
+    },
+    {
+     "who": "ege",
+     "text": "Better late than never, Ms Kaya!",
+     "tr": "Geç olsun, güç olmasın öğretmenim!",
+     "x": "x20"
+    }
+   ],
+   "diary": [
+    {
+     "x": "x16",
+     "gap": "a night owl",
+     "text": "I'm ___, so I went to bed at one o'clock."
+    },
+    {
+     "x": "x17",
+     "gap": "The early bird catches the worm",
+     "text": "“___,” Defne told me. I don't like worms."
+    },
+    {
+     "x": "x18",
+     "gap": "slept like a log",
+     "text": "I ___ and didn't hear the alarm."
+    },
+    {
+     "x": "x19",
+     "gap": "in the nick of time",
+     "text": "We ran and caught the bus ___."
+    },
+    {
+     "x": "x20",
+     "gap": "Better late than never",
+     "text": "Ms Kaya came in a taxi, half an hour later. ___!"
+    }
+   ],
+   "culture": {
+    "title": "04.30 nasıl okunur?",
+    "text": "Konuşurken “half past four in the morning” ya da “four thirty a.m.” denir. “A.m.” gece yarısından öğlene, “p.m.” öğlenden gece yarısına kadardır; ikisi aynı cümlede “in the morning” ile kullanılmaz."
+   }
+  },
+  {
+   "id": "u09",
+   "tr": "Mantar meselesi",
+   "en": "The mushroom problem",
+   "art": "x23",
+   "color": "sun",
+   "intro": "Defne saçını kestirdi. Mia yanlış bir şey söyledi. Ege her zamanki gibi.",
+   "expressions": [
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Defne bugün çok sessiz. Mia bir şey olduğunu anlıyor."
+    },
+    {
+     "who": "mia",
+     "text": "What's wrong? Please don't beat around the bush.",
+     "tr": "Ne oldu? Lütfen lafı dolandırma.",
+     "x": "x21"
+    },
+    {
+     "who": "defne",
+     "text": "You said my new haircut looks like a mushroom.",
+     "tr": "Yeni saçımın mantara benzediğini söyledin."
+    },
+    {
+     "who": "mia",
+     "text": "Oh no. I love mushrooms! I really put my foot in my mouth.",
+     "tr": "Eyvah. Ben mantara bayılırım! Büyük pot kırdım.",
+     "x": "x22"
+    },
+    {
+     "who": "ege",
+     "text": "It's just hair. Don't make a mountain out of a molehill.",
+     "tr": "Alt tarafı saç. Pireyi deve yapma.",
+     "x": "x23"
+    },
+    {
+     "who": "defne",
+     "text": "You cut your own hair with kitchen scissors, Ege!",
+     "tr": "Sen kendi saçını mutfak makasıyla kestin Ege!"
+    },
+    {
+     "who": "ege",
+     "text": "And a magazine wants me on its cover!",
+     "tr": "Ve bir dergi beni kapağına istiyor!"
+    },
+    {
+     "who": "mia",
+     "text": "What? You're pulling my leg!",
+     "tr": "Ne? Benimle dalga geçiyorsun!",
+     "x": "x24"
+    },
+    {
+     "who": "ege",
+     "text": "No, really! The magazine is called “Barber World”.",
+     "tr": "Yok, ciddiyim! Derginin adı “Berber Dünyası”."
+    },
+    {
+     "who": "n",
+     "text": "Defne dayanamayıp gülüyor."
+    },
+    {
+     "who": "defne",
+     "text": "Will you ever be serious?",
+     "tr": "Sen hiç ciddi olacak mısın?"
+    },
+    {
+     "who": "ege",
+     "text": "When pigs fly!",
+     "tr": "Balık kavağa çıkınca!",
+     "x": "x25"
+    },
+    {
+     "who": "n",
+     "text": "Defne aynada saçına bakıyor. Mantar aslında fena durmuyor."
+    }
+   ],
+   "diary": [
+    {
+     "x": "x21",
+     "gap": "beat around the bush",
+     "text": "Defne was very quiet, so I asked her not to ___."
+    },
+    {
+     "x": "x22",
+     "gap": "put my foot in my mouth",
+     "text": "I said her hair looked like a mushroom. I ___!"
+    },
+    {
+     "x": "x23",
+     "gap": "make a mountain out of a molehill",
+     "text": "“It's just hair,” said Ege. “Don't ___.”"
+    },
+    {
+     "x": "x24",
+     "gap": "pulling my leg",
+     "text": "Then he said a magazine wanted his photo. Of course, he was ___."
+    },
+    {
+     "x": "x25",
+     "gap": "When pigs fly",
+     "text": "Will Ege ever be serious? ___!"
+    }
+   ],
+   "culture": {
+    "title": "Her dilin imkânsızı",
+    "text": "Biz balığı kavağa çıkarırız, İngilizler domuzu uçurur. Fransızlar “tavukların dişi çıkınca”, Ruslar “kerevit dağda ıslık çalınca” der. Hayvanlar değişir, fikir aynı kalır."
+   }
+  },
+  {
+   "id": "u10",
+   "tr": "Kordon'da son akşam",
+   "en": "The last evening",
+   "art": "x27",
+   "color": "sky",
+   "intro": "Haziran geldi. Mia'nın uçağı yarın sabah.",
+   "expressions": [
+    "x26",
+    "x27",
+    "x29",
+    "x28",
+    "x30"
+   ],
+   "story": [
+    {
+     "who": "n",
+     "text": "Haziran geldi. Üç arkadaş Kordon'da oturmuş gün batımını izliyor. Mia'nın uçağı yarın sabah."
+    },
+    {
+     "who": "mia",
+     "text": "Ten months already? Time flies!",
+     "tr": "On ay oldu mu? Zaman uçup gidiyor!",
+     "x": "x26"
+    },
+    {
+     "who": "ege",
+     "text": "You two even laugh the same way now. You're like two peas in a pod.",
+     "tr": "Artık aynı şekilde gülüyorsunuz bile. Bir elmanın iki yarısı gibisiniz.",
+     "x": "x27"
+    },
+    {
+     "who": "defne",
+     "text": "We say “two halves of an apple”, remember?",
+     "tr": "Biz “bir elmanın iki yarısı” deriz, hatırladın mı?"
+    },
+    {
+     "who": "mia",
+     "text": "That was my first Turkish idiom! You know, I wanted to go to Spain first.",
+     "tr": "O benim ilk Türkçe deyimimdi! Biliyor musunuz, ben önce İspanya'ya gitmek istemiştim."
+    },
+    {
+     "who": "ege",
+     "text": "Really? What happened?",
+     "tr": "Sahi mi? Ne oldu?"
+    },
+    {
+     "who": "mia",
+     "text": "The school there was full. I cried! But it was a blessing in disguise.",
+     "tr": "Oradaki okul doluydu. Ağladım! Ama her işte bir hayır varmış.",
+     "x": "x29"
+    },
+    {
+     "who": "n",
+     "text": "Bir süre kimse konuşmuyor. Bir vapur düdük çalıyor."
+    },
+    {
+     "who": "mia",
+     "text": "A new school again in September. What will I do without you?",
+     "tr": "Eylülde yine yeni bir okul. Siz olmadan ne yapacağım?"
+    },
+    {
+     "who": "defne",
+     "text": "Call me any time. I've got your back.",
+     "tr": "Ne zaman istersen ara. Arkandayım.",
+     "x": "x28"
+    },
+    {
+     "who": "ege",
+     "text": "And keep in touch! With biscuits, if possible.",
+     "tr": "Bir de haberleşelim! Mümkünse bisküviyle birlikte.",
+     "x": "x30"
+    },
+    {
+     "who": "n",
+     "text": "Sabah uçak havalanıyor. Mia'nın çantasında babaannenin böreği, defterinde elli ifade var."
+    }
+   ],
+   "diary": [
+    {
+     "x": "x26",
+     "gap": "Time flies",
+     "text": "My last evening in İzmir. ___!"
+    },
+    {
+     "x": "x27",
+     "gap": "two peas in a pod",
+     "text": "Ege says Defne and I are like ___."
+    },
+    {
+     "x": "x29",
+     "gap": "a blessing in disguise",
+     "text": "The school in Spain was full last year. Now I think it was ___."
+    },
+    {
+     "x": "x28",
+     "gap": "got your back",
+     "text": "“Call me any time,” Defne said. “I've ___.”"
+    },
+    {
+     "x": "x30",
+     "gap": "keep in touch",
+     "text": "We promised to ___. This is not goodbye."
+    }
+   ],
+   "culture": {
+    "title": "Mesaj nasıl biter?",
+    "text": "Arkadaşa yazılan mesaj “Take care!”, “See you soon!” ya da yalnızca “x” (öpücük) ile biter. Resmî e-postada ise “Best wishes” ya da “Kind regards” yazılır."
+   }
+  }
+ ],
+ "cards": {
+  "e02": {
+   "guess": [
+    "Sorun değil, dert etme.",
+    "Hiç derdim yok, çok mutluyum.",
+    "Bir daha geç kalma."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Avustralya'dan dünyaya yayıldı; ilk yazılı örnekleri 1960'lardan. İngiltere'de 1980'lerden sonra, Avustralya dizileriyle birlikte iyice yerleşti."
+   },
+   "register": 1,
+   "use": [
+    "Biri özür dileyince",
+    "Biri teşekkür edince"
+   ],
+   "avoid": "Karşındaki gerçekten üzgünse ya da önemli bir şey kaybetmişse umursamaz durabilir.",
+   "related": [
+    {
+     "en": "Don't worry about it.",
+     "tr": "Aynı anlam, biraz daha ilgili."
+    },
+    {
+     "en": "You're welcome.",
+     "tr": "Yalnızca teşekküre cevap; her yerde olur."
+    }
+   ],
+   "examples": [
+    {
+     "en": "No worries, I have another pen.",
+     "tr": "Sorun değil, başka kalemim var."
+    },
+    {
+     "en": "“Thanks for your help!” “No worries!”",
+     "tr": "“Yardımın için sağ ol!” “Ne demek!”"
+    },
+    {
+     "en": "No worries, we can meet tomorrow.",
+     "tr": "Dert etme, yarın buluşuruz."
+    }
+   ],
+   "gap": {
+    "text": "“Sorry, I ate the last biscuit.” “No ___! I'm not hungry.”",
+    "options": [
+     "worries",
+     "worry",
+     "worried"
+    ]
+   },
+   "reply": {
+    "line": "Sorry, I forgot to call you last night.",
+    "options": [
+     "No worries. I was asleep anyway.",
+     "No worries. I'm very angry with you.",
+     "My worries are very big."
+    ],
+    "why": "“No worries” gönül alır; ardından kızgınlık gelmez."
+   },
+   "fits": [
+    {
+     "tr": "Arkadaşın sana çarpıp “Sorry!” dedi.",
+     "yes": true,
+     "why": "Küçük bir özre rahat bir cevap."
+    },
+    {
+     "tr": "Birine “İyi misin?” diye soruyorsun.",
+     "yes": false,
+     "why": "Bu bir soru değil, cevaptır."
+    },
+    {
+     "tr": "Kapıyı tuttuğun kişi teşekkür etti.",
+     "yes": true,
+     "why": "Teşekküre de böyle cevap verilir."
+    }
+   ],
+   "fix": {
+    "text": "No worry! We have a lot of time.",
+    "wrong": "worry",
+    "right": "worries",
+    "why": "Kalıp hep çoğuldur: No worries."
+   }
+  },
+  "e09": {
+   "guess": [
+    "Gerginliği bozup sohbeti başlatmak",
+    "Soğutucuyu tamir etmek",
+    "Birini kızdırmak"
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Donmuş nehirde önden gidip buzu kıran, arkadan geleni rahatlatır. Erasmus bu Latince sözü 1500'lerde açıkladı; İngilizcede ilk kez 1579'da yazıldı."
+   },
+   "register": 3,
+   "use": [
+    "Yeni tanışan insanlar arasında",
+    "İlk ders, kamp, parti gibi yerlerde"
+   ],
+   "avoid": "Zaten yakın olduğun biriyle küsünce kullanma; o “make up” (barışmak) olur.",
+   "related": [
+    {
+     "en": "an icebreaker",
+     "tr": "Buzları eriten oyun ya da soru."
+    },
+    {
+     "en": "Let's get to know each other.",
+     "tr": "Birbirimizi tanıyalım."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She asked a funny question to break the ice.",
+     "tr": "Buzları eritmek için komik bir soru sordu."
+    },
+    {
+     "en": "A small game can break the ice.",
+     "tr": "Küçük bir oyun buzları eritebilir."
+    },
+    {
+     "en": "His dog broke the ice at the party.",
+     "tr": "Partide buzları onun köpeği eritti."
+    }
+   ],
+   "gap": {
+    "text": "Nobody was speaking, so I told a story to ___ the ice.",
+    "options": [
+     "break",
+     "melt",
+     "open"
+    ]
+   },
+   "reply": {
+    "line": "Everyone is so quiet at our table.",
+    "options": [
+     "Let's ask some fun questions to break the ice.",
+     "Let's break the ice and go home silently.",
+     "The ice in my drink is broken."
+    ],
+    "why": "Buzları kırmak sohbeti başlatmaktır."
+   },
+   "fits": [
+    {
+     "tr": "Yeni yüzme takımı ilk kez buluştu, herkes telefonuna bakıyor.",
+     "yes": true,
+     "why": "İlk tanışma sessizliği."
+    },
+    {
+     "tr": "On yıllık arkadaşınla film izliyorsunuz.",
+     "yes": false,
+     "why": "Kırılacak buz yok."
+    },
+    {
+     "tr": "Misafir çocuk utangaç, sen ona oyuncağını gösteriyorsun.",
+     "yes": true,
+     "why": "Küçük bir hareket de buzları eritir."
+    }
+   ],
+   "fix": {
+    "text": "Let's play a game to break the ices.",
+    "wrong": "ices",
+    "right": "ice",
+    "why": "Türkçede “buzlar” deriz, İngilizcede “ice” tekil kalır."
+   }
+  },
+  "e22": {
+   "guess": [
+    "Dünya küçük, ne tesadüf!",
+    "Burası ne küçük bir köy!",
+    "Coğrafya dersini severim."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Bu his bilime de konu oldu: Stanley Milgram 1960'larda iki yabancı arasında kaç tanıdık olduğunu araştırdı. “Altı adımda herkese ulaşırsın” fikri buradan ünlü oldu."
+   },
+   "register": 2,
+   "use": [
+    "Beklenmedik yerde tanıdık görünce",
+    "Ortak tanıdık çıkınca"
+   ],
+   "avoid": "Planlı buluşmada olmaz; şaşırtan bir rastlantı gerekir.",
+   "related": [
+    {
+     "en": "What a coincidence!",
+     "tr": "Ne tesadüf! Her türlü rastlantı için."
+    },
+    {
+     "en": "Fancy meeting you here!",
+     "tr": "İngiltere: seni burada görmek ne hoş!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "You know Mr Green too? It's a small world!",
+     "tr": "Sen de mi Bay Green'i tanıyorsun? Dünya küçük!"
+    },
+    {
+     "en": "We have the same dentist. What a small world!",
+     "tr": "Dişçimiz aynıymış. Dünya küçük!"
+    },
+    {
+     "en": "It really is a small world!",
+     "tr": "Dünya gerçekten küçük!"
+    }
+   ],
+   "gap": {
+    "text": "Your cousin is my pen friend? It's a ___ world!",
+    "options": [
+     "small",
+     "little",
+     "short"
+    ]
+   },
+   "reply": {
+    "line": "My grandmother is from Kars.",
+    "options": [
+     "Mine too! It's a small world!",
+     "It's a small world. Kars is a big city.",
+     "I have a small map."
+    ],
+    "why": "Ortak bir şey çıkınca şaşırırsın."
+   },
+   "fits": [
+    {
+     "tr": "Yurt dışında yan masada mahalle bakkalınız oturuyor.",
+     "yes": true,
+     "why": "Beklenmedik yer, tanıdık yüz."
+    },
+    {
+     "tr": "Kardeşini evde gördün.",
+     "yes": false,
+     "why": "Bunda şaşılacak bir şey yok."
+    },
+    {
+     "tr": "Yeni arkadaşın senin eski evinde oturuyormuş.",
+     "yes": true,
+     "why": "Beklenmedik bağlantı."
+    }
+   ],
+   "fix": {
+    "text": "What small world! You know my coach?",
+    "wrong": "What small",
+    "right": "What a small",
+    "why": "“World” sayılır, önüne “a” gelir."
+   }
+  },
+  "e07": {
+   "guess": [
+    "Kusura bakma, hata bende.",
+    "Senin suçun!",
+    "Bavulum kötü durumda."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "1980'lerde ABD'de sokak basketbolunda, kötü pas atan oyuncunun sözü olarak yayıldı. 1995'teki “Clueless” filmi onu herkesin diline soktu. İlk söyleyen bilinmiyor."
+   },
+   "register": 1,
+   "use": [
+    "Arkadaşlar arasında, küçük hatalarda"
+   ],
+   "avoid": "Öğretmene ya da ciddi bir hatada söyleme: “I'm sorry, it was my mistake.” de.",
+   "related": [
+    {
+     "en": "Sorry, my mistake.",
+     "tr": "Daha kibar, her yerde olur."
+    },
+    {
+     "en": "It's my fault.",
+     "tr": "Daha ciddi: suç bende."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My bad, I took your umbrella.",
+     "tr": "Pardon, senin şemsiyeni almışım."
+    },
+    {
+     "en": "Oh, my bad! I thought it was Friday.",
+     "tr": "Ay, benim hatam! Bugün cuma sanmıştım."
+    },
+    {
+     "en": "That was my bad, not yours.",
+     "tr": "O benim hatamdı, senin değil."
+    }
+   ],
+   "gap": {
+    "text": "Oops, I pressed the wrong button. My ___!",
+    "options": [
+     "bad",
+     "badly",
+     "worse"
+    ]
+   },
+   "reply": {
+    "line": "Hey, you're standing on my foot!",
+    "options": [
+     "Oh, my bad! Are you OK?",
+     "My bad foot hurts.",
+     "You are bad."
+    ],
+    "why": "Hatanı kabul edip karşındakini soruyorsun."
+   },
+   "fits": [
+    {
+     "tr": "Asansörde yanlış kata bastın, arkadaşın güldü.",
+     "yes": true,
+     "why": "Küçük hata, samimi ortam."
+    },
+    {
+     "tr": "Müdürün önemli belgesini kaybettin.",
+     "yes": false,
+     "why": "Ciddi hata, resmî kişi: “I'm very sorry.”"
+    },
+    {
+     "tr": "Oyunda yanlışlıkla arkadaşının kalesine gol attın.",
+     "yes": true,
+     "why": "Tam yeri: sözün çıkışı da spordur."
+    }
+   ],
+   "fix": {
+    "text": "Sorry, my bads! I wasn't looking.",
+    "wrong": "bads",
+    "right": "bad",
+    "why": "Kalıp hiç değişmez: My bad."
+   }
+  },
+  "e04": {
+   "guess": [
+    "Acele etme, rahat ol.",
+    "Saatini yanına al.",
+    "Zamanın bitti."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Gizli bir hikâyesi yok. “Your time” sana ayrılan süre, “take” ise burada “kullan” demek: süreni kullan, kimse seni kovalamıyor."
+   },
+   "register": 3,
+   "use": [
+    "Biri bir şey ararken ya da seçerken",
+    "Biri öğrenirken, yavaş yaparken"
+   ],
+   "avoid": "Gerçekten geç kaldıysanız söyleme; karşındaki yavaşlar!",
+   "related": [
+    {
+     "en": "There's no rush.",
+     "tr": "Aynı anlam: acelesi yok."
+    },
+    {
+     "en": "Hurry up!",
+     "tr": "Tam tersi: acele et!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Take your time and read the question again.",
+     "tr": "Acele etme, soruyu bir daha oku."
+    },
+    {
+     "en": "Take your time, I'm not in a hurry.",
+     "tr": "Rahat ol, acelem yok."
+    },
+    {
+     "en": "She took her time and chose a blue bag.",
+     "tr": "Acele etmedi ve mavi bir çanta seçti."
+    }
+   ],
+   "gap": {
+    "text": "The bus leaves in an hour, so take your ___.",
+    "options": [
+     "time",
+     "times",
+     "clock"
+    ]
+   },
+   "reply": {
+    "line": "Sorry, I can't find my ticket.",
+    "options": [
+     "Take your time. The train is late.",
+     "Take your time! The train is leaving now!",
+     "Take my time, please."
+    ],
+    "why": "Tren geç kaldıysa acele yok. Kalkıyorsa “Hurry up!” denir."
+   },
+   "fits": [
+    {
+     "tr": "Kuzenin ayakkabısını bağlamayı öğreniyor, sen de bekliyorsun.",
+     "yes": true,
+     "why": "Onu rahatlatırsın."
+    },
+    {
+     "tr": "Ev yanıyor, herkes dışarı çıkmalı.",
+     "yes": false,
+     "why": "Burada acele etmek gerekir!"
+    },
+    {
+     "tr": "Müşteri, hangi dondurmayı seçeceğine karar veremiyor.",
+     "yes": true,
+     "why": "Satıcılar bunu çok söyler."
+    }
+   ],
+   "fix": {
+    "text": "Take your times, we aren't late.",
+    "wrong": "times",
+    "right": "time",
+    "why": "“Time” burada sayılmaz, çoğul olmaz."
+   }
+  },
+  "e15": {
+   "guess": [
+    "Çok şiddetli yağmur yağıyor.",
+    "Sokak hayvanlarla dolu.",
+    "Hava açık ama soğuk."
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "Kimse kesin bilmiyor. 1651'de bir şair, sağanağı köpek ve kedi yağmuruna benzetti. “Hayvanlar sazdan çatılardan kayardı” hikâyesi ise uydurma."
+   },
+   "register": 2,
+   "use": [
+    "Sağanak yağmurda, eğlenceli bir tonla"
+   ],
+   "avoid": "Kar, dolu ya da çiseleyen yağmur için olmaz.",
+   "related": [
+    {
+     "en": "It's pouring.",
+     "tr": "Günlük konuşmada daha sık duyulur."
+    },
+    {
+     "en": "It's drizzling.",
+     "tr": "Tersi: çiseliyor."
+    }
+   ],
+   "examples": [
+    {
+     "en": "It's raining cats and dogs, so take a taxi.",
+     "tr": "Sağanak var, taksiye bin."
+    },
+    {
+     "en": "It was raining cats and dogs all night.",
+     "tr": "Bütün gece bardaktan boşanırcasına yağdı."
+    },
+    {
+     "en": "We can't have a picnic. It's raining cats and dogs!",
+     "tr": "Piknik yapamayız. Çok fena yağıyor!"
+    }
+   ],
+   "gap": {
+    "text": "Close the windows! It's raining cats and ___.",
+    "options": [
+     "dogs",
+     "birds",
+     "mice"
+    ]
+   },
+   "reply": {
+    "line": "Shall we walk to the market?",
+    "options": [
+     "No, it's raining cats and dogs!",
+     "Yes, it's raining cats and dogs. It's so sunny!",
+     "I like cats and dogs."
+    ],
+    "why": "Sağanakta yürünmez; “güneşli” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Şemsiyen ters döndü, ayakkabıların su aldı.",
+     "yes": true,
+     "why": "Tam bir sağanak."
+    },
+    {
+     "tr": "Lapa lapa kar yağıyor.",
+     "yes": false,
+     "why": "Yalnızca yağmur için."
+    },
+    {
+     "tr": "Barınaktan iki hayvan sahiplendiniz.",
+     "yes": false,
+     "why": "Gerçek kedi köpek!"
+    }
+   ],
+   "fix": {
+    "text": "It rains cats and dogs now.",
+    "wrong": "rains",
+    "right": "is raining",
+    "why": "Şu anda oluyorsa -ing gerekir: It's raining."
+   }
+  },
+  "e25": {
+   "guess": [
+    "Biraz keyifsizim, hasta gibiyim.",
+    "Yağmurda ıslandım.",
+    "Hava durumunu merak ediyorum."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "Denizcilerden geldiği düşünülür: fırtınada kötüleşen denizci, havadan korunmak için güvertenin altına inermiş. Kesin kanıtı yok."
+   },
+   "register": 3,
+   "use": [
+    "Nezle, halsizlik gibi hafif durumlarda"
+   ],
+   "avoid": "Ciddi bir hastalıkta kullanma; durumu hafife alır.",
+   "related": [
+    {
+     "en": "I don't feel very well.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I'm as fit as a fiddle.",
+     "tr": "Tersi: turp gibiyim."
+    }
+   ],
+   "examples": [
+    {
+     "en": "He's a bit under the weather, so he's at home.",
+     "tr": "Biraz keyifsiz, o yüzden evde."
+    },
+    {
+     "en": "I felt under the weather after the trip.",
+     "tr": "Yolculuktan sonra kendimi kötü hissettim."
+    },
+    {
+     "en": "Are you feeling under the weather?",
+     "tr": "Kendini kötü mü hissediyorsun?"
+    }
+   ],
+   "gap": {
+    "text": "I've got a cold. I'm a bit ___ the weather.",
+    "options": [
+     "under",
+     "below",
+     "over"
+    ]
+   },
+   "reply": {
+    "line": "Why are you drinking lemon tea?",
+    "options": [
+     "I'm a bit under the weather today.",
+     "I'm under the weather, so I feel great.",
+     "Because the weather is under the tea."
+    ],
+    "why": "Hafif hasta olunca bitki çayı içilir."
+   },
+   "fits": [
+    {
+     "tr": "Başın ağrıyor, biraz ateşin var gibi.",
+     "yes": true,
+     "why": "Hafif rahatsızlık."
+    },
+    {
+     "tr": "Dışarıda fırtına var, sen iyisin.",
+     "yes": false,
+     "why": "Hava değil, sağlık ifadesi."
+    },
+    {
+     "tr": "Kardeşin nezle, bütün gün uyudu.",
+     "yes": true,
+     "why": "Başkası için de söylenir."
+    }
+   ],
+   "fix": {
+    "text": "I'm a bit under weather today.",
+    "wrong": "under weather",
+    "right": "under the weather",
+    "why": "“The” unutulmaz: under the weather."
+   }
+  },
+  "e05": {
+   "guess": [
+    "Biliyorum ama şu an hatırlayamıyorum.",
+    "Dilimi ısırdım.",
+    "Bunu söylemem yasak."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Psikolog Bennett Schwartz 51 dile baktı: 45'inde bu his dil, ağız ya da boğazla anlatılıyor. Bilimde adı bile var: “tip-of-the-tongue” durumu."
+   },
+   "register": 3,
+   "use": [
+    "Bir kelime ya da isim aklına gelmeyince"
+   ],
+   "avoid": "Hiç bilmediğin bir şey için kullanma; onun için “I have no idea” de.",
+   "related": [
+    {
+     "en": "I can't remember it right now.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I have no idea.",
+     "tr": "Farklı: hiç bilmiyorum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The name of the song is on the tip of my tongue.",
+     "tr": "Şarkının adı dilimin ucunda."
+    },
+    {
+     "en": "Wait, it's on the tip of my tongue!",
+     "tr": "Dur, dilimin ucunda!"
+    },
+    {
+     "en": "The word was on the tip of her tongue.",
+     "tr": "Kelime onun dilinin ucundaydı."
+    }
+   ],
+   "gap": {
+    "text": "What's this fruit called? It's on the ___ of my tongue.",
+    "options": [
+     "tip",
+     "end",
+     "top"
+    ]
+   },
+   "reply": {
+    "line": "What was the name of that island we visited?",
+    "options": [
+     "Hmm, it's on the tip of my tongue. It starts with B.",
+     "It's on the tip of my tongue. I've never heard it.",
+     "My tongue is on the island."
+    ],
+    "why": "Dilinin ucundaysa bir parçasını hatırlarsın; hiç duymadıysan olmaz."
+   },
+   "fits": [
+    {
+     "tr": "Dizideki oyuncunun yüzü gözünün önünde, adı gelmiyor.",
+     "yes": true,
+     "why": "Tam bu his."
+    },
+    {
+     "tr": "Kelimeyi hayatında ilk kez duydun.",
+     "yes": false,
+     "why": "Bilmediğin şey dilinin ucunda olmaz."
+    },
+    {
+     "tr": "Çorba dilini yaktı.",
+     "yes": false,
+     "why": "Bu gerçek dil; deyim değil."
+    }
+   ],
+   "fix": {
+    "text": "It's on the end of my tongue!",
+    "wrong": "end",
+    "right": "tip",
+    "why": "“Uç” için “tip” kullanılır."
+   }
+  },
+  "e12": {
+   "guess": [
+    "Çok kolay",
+    "Çok tatlı",
+    "Küçük bir parça"
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "En eski yazılı örneklerinden biri, şair Ogden Nash'in 1930'lardaki bir dizesi. İkinci Dünya Savaşı'nda pilotlar kolay görevler için kullandı."
+   },
+   "register": 2,
+   "use": [
+    "Bitirdiğin ya da yapacağın kolay iş için"
+   ],
+   "avoid": "Zorlanan birine söylersen onu küçümsemiş gibi olursun.",
+   "related": [
+    {
+     "en": "It's easy.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "It's a breeze.",
+     "tr": "Aynı anlam: esinti gibi kolay."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Making pancakes is a piece of cake.",
+     "tr": "Krep yapmak çocuk oyuncağı."
+    },
+    {
+     "en": "The puzzle was a piece of cake for her.",
+     "tr": "Yapboz onun için çok kolaydı."
+    },
+    {
+     "en": "Don't worry, it'll be a piece of cake.",
+     "tr": "Merak etme, çok kolay olacak."
+    }
+   ],
+   "gap": {
+    "text": "I finished the homework in five minutes. It was a ___ of cake.",
+    "options": [
+     "piece",
+     "slice",
+     "part"
+    ]
+   },
+   "reply": {
+    "line": "Can you open this jar?",
+    "options": [
+     "Give it to me. It's a piece of cake!",
+     "It's a piece of cake. I can't do it.",
+     "Yes, I'd like some cake."
+    ],
+    "why": "Kolaysa yaparsın; “yapamam” ile olmaz."
+   },
+   "fits": [
+    {
+     "tr": "Yumurta haşlamak sana çok kolay geliyor.",
+     "yes": true,
+     "why": "Kolay bir iş."
+    },
+    {
+     "tr": "Dağa tırmanırken nefesin kesildi.",
+     "yes": false,
+     "why": "Bu zor bir iş."
+    },
+    {
+     "tr": "Pastanede vitrine bakıyorsun.",
+     "yes": false,
+     "why": "Gerçek pasta; deyim değil."
+    }
+   ],
+   "fix": {
+    "text": "The game was very a piece of cake.",
+    "wrong": "very a",
+    "right": "a",
+    "why": "Önüne “very” gelmez; zaten “çok kolay” demek."
+   }
+  },
+  "e30": {
+   "guess": [
+    "Dayan, pes etme!",
+    "Orada bekle!",
+    "Yukarı tırman!"
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "İfadeyi ünlü yapan bir kedi: fotoğrafçı Victor Baldwin 1971'de, çubuğa tutunan bir yavrunun posterini bastı. Üstünde “Hang in There, Baby” yazıyordu ve yüz binlerce sattı."
+   },
+   "register": 1,
+   "use": [
+    "Zor bir dönemden geçen birine moral verirken"
+   ],
+   "avoid": "Çok acı bir haberde hafif kalır; “I'm so sorry” daha doğrudur.",
+   "related": [
+    {
+     "en": "Don't give up!",
+     "tr": "Aynı amaç, daha doğrudan."
+    },
+    {
+     "en": "Hang on!",
+     "tr": "Farklı: bir saniye bekle!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Hang in there, help is coming!",
+     "tr": "Dayan, yardım geliyor!"
+    },
+    {
+     "en": "I know it's hard, but hang in there.",
+     "tr": "Zor biliyorum ama dayan."
+    },
+    {
+     "en": "Hang in there! You'll feel better soon.",
+     "tr": "Dişini sık! Yakında iyi hissedeceksin."
+    }
+   ],
+   "gap": {
+    "text": "The last kilometre is the hardest. ___ in there!",
+    "options": [
+     "Hang",
+     "Hold",
+     "Stay"
+    ]
+   },
+   "reply": {
+    "line": "This new job is so difficult.",
+    "options": [
+     "Hang in there! The first month is always hard.",
+     "Hang in there! You should stop now.",
+     "Hang your coat there."
+    ],
+    "why": "“Bırak” ile değil, cesaretle devam eder."
+   },
+   "fits": [
+    {
+     "tr": "Arkadaşın uzun bir yürüyüşte yoruldu, az kaldı.",
+     "yes": true,
+     "why": "Moral veriyorsun."
+    },
+    {
+     "tr": "Kuzenin yarışı kazandı.",
+     "yes": false,
+     "why": "Zorluk bitti: “Congratulations!”"
+    },
+    {
+     "tr": "Ablan taşınma yüzünden çok bunaldı.",
+     "yes": true,
+     "why": "Zor dönem, destek."
+    }
+   ],
+   "fix": {
+    "text": "Hang on there! It will get better.",
+    "wrong": "on",
+    "right": "in",
+    "why": "“Hang on” “bekle” demek; moral için “hang in there”."
+   }
+  },
+  "e29": {
+   "guess": [
+    "Ağzım sulandı.",
+    "Dilim kurudu.",
+    "Ağzımda su var."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Bu bir mecaz değil, vücudunun gerçek tepkisi: güzel bir koku alınca tükürük artar. İki dilin de aynı şeyi söylemesinin sebebi bu."
+   },
+   "register": 2,
+   "use": [
+    "Güzel yemek görünce ya da kokusunu alınca"
+   ],
+   "avoid": "Yemeği yerken değil, yemeden önce söylenir.",
+   "related": [
+    {
+     "en": "It smells delicious!",
+     "tr": "Mecazsız: nefis kokuyor."
+    },
+    {
+     "en": "mouth-watering",
+     "tr": "Sıfatı: ağız sulandıran."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My mouth is watering. What are you cooking?",
+     "tr": "Ağzım sulandı. Ne pişiriyorsun?"
+    },
+    {
+     "en": "The smell of fried fish made my mouth water.",
+     "tr": "Kızarmış balık kokusu ağzımı sulandırdı."
+    },
+    {
+     "en": "Look at that menu! My mouth is watering.",
+     "tr": "Şu menüye bak! Ağzım sulandı."
+    }
+   ],
+   "gap": {
+    "text": "The lahmacun is almost ready. My ___ is watering!",
+    "options": [
+     "mouth",
+     "tooth",
+     "nose"
+    ]
+   },
+   "reply": {
+    "line": "I'm making stuffed vine leaves tonight.",
+    "options": [
+     "Stop! My mouth is watering.",
+     "My mouth is watering. I hate them.",
+     "I'll water the plants."
+    ],
+    "why": "Canın çekince ağzın sulanır."
+   },
+   "fits": [
+    {
+     "tr": "Fırından taze poğaça kokusu geliyor.",
+     "yes": true,
+     "why": "Kokuyu aldın, canın çekti."
+    },
+    {
+     "tr": "Dişçide ağzını çalkalıyorsun.",
+     "yes": false,
+     "why": "O gerçek su."
+    },
+    {
+     "tr": "Çok susadın.",
+     "yes": false,
+     "why": "O “I'm thirsty.”"
+    }
+   ],
+   "fix": {
+    "text": "My mouth is water! That pizza looks great.",
+    "wrong": "water",
+    "right": "watering",
+    "why": "“is” sonrasında -ing gelir: watering."
+   }
+  },
+  "e06": {
+   "guess": [
+    "Bana yardım eder misin?",
+    "Bana elini gösterir misin?",
+    "Benimle tokalaşır mısın?"
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "“Hand” yüzyıllardır “yardım eden kişi” anlamına da gelir: “farmhand” çiftlik işçisidir. Yani el isteyen, aslında bir yardımcı ister."
+   },
+   "register": 2,
+   "use": [
+    "Taşıma, toplama gibi küçük işlerde",
+    "“Let me give you a hand” ile yardım teklif ederken"
+   ],
+   "avoid": "Acil durumda “Help!” diye bağır; “give me a hand” fazla sakin kalır.",
+   "related": [
+    {
+     "en": "Can you help me?",
+     "tr": "Her yerde, her iş için."
+    },
+    {
+     "en": "Give her a big hand!",
+     "tr": "Dikkat: “onu alkışlayın” demek!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Can you give me a hand with the dishes?",
+     "tr": "Bulaşıklara yardım eder misin?"
+    },
+    {
+     "en": "Let me give you a hand with that bag.",
+     "tr": "Şu çanta için sana yardım edeyim."
+    },
+    {
+     "en": "My brother gave me a hand with the tent.",
+     "tr": "Çadır için kardeşim bana yardım etti."
+    }
+   ],
+   "gap": {
+    "text": "This table is heavy. Can you ___ me a hand?",
+    "options": [
+     "give",
+     "throw",
+     "make"
+    ]
+   },
+   "reply": {
+    "line": "Can you give me a hand with this tent?",
+    "options": [
+     "Sure, what should I do?",
+     "Sure, here is my hand cream.",
+     "No, my hands are clean."
+    ],
+    "why": "Yardım istiyor; ne yapacağını sormak doğal cevaptır."
+   },
+   "fits": [
+    {
+     "tr": "Bahçedeki yaprakları tek başına topluyorsun.",
+     "yes": true,
+     "why": "Küçük, elle yapılan bir iş."
+    },
+    {
+     "tr": "Arkadaşınla yeni tanıştın, elini uzatıyorsun.",
+     "yes": false,
+     "why": "O tokalaşmak: shake hands."
+    },
+    {
+     "tr": "Komşun merdivene masa çıkarıyor, sen teklif ediyorsun.",
+     "yes": true,
+     "why": "“Let me give you a hand.”"
+    }
+   ],
+   "fix": {
+    "text": "Can you give a hand me with the boxes?",
+    "wrong": "a hand me",
+    "right": "me a hand",
+    "why": "Kişi araya girer: give me a hand."
+   }
+  },
+  "e11": {
+   "guess": [
+    "Çok nadiren",
+    "Dolunay çıkınca",
+    "Yalnızca geceleri"
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "Yüzyıllar önce “ay mavidir” demek “olmayacak şey” demekti. Bugün aynı ayda görülen ikinci dolunaya “blue moon” denir; iki üç yılda bir olur."
+   },
+   "register": 2,
+   "use": [
+    "“Ne sıklıkla?” sorusuna cevap verirken"
+   ],
+   "avoid": "Cümleyi olumsuz yapma: “I don't go once in a blue moon” olmaz.",
+   "related": [
+    {
+     "en": "hardly ever",
+     "tr": "Neredeyse hiç; daha sıradan."
+    },
+    {
+     "en": "every now and then",
+     "tr": "Farklı: arada sırada, daha sık."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I drink cola once in a blue moon.",
+     "tr": "Kırk yılda bir kola içerim."
+    },
+    {
+     "en": "It snows here once in a blue moon.",
+     "tr": "Buraya kırk yılda bir kar yağar."
+    },
+    {
+     "en": "Once in a blue moon, he sends me a letter.",
+     "tr": "Kırk yılda bir bana mektup yollar."
+    }
+   ],
+   "gap": {
+    "text": "We live far away, so we meet once in a ___ moon.",
+    "options": [
+     "blue",
+     "full",
+     "new"
+    ]
+   },
+   "reply": {
+    "line": "Do you often wear a tie?",
+    "options": [
+     "Once in a blue moon. Only at weddings.",
+     "Once in a blue moon. I wear one every day.",
+     "The moon isn't blue tonight."
+    ],
+    "why": "“Yalnızca düğünlerde” nadir demektir; “her gün” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Dişlerini her gün fırçalıyorsun.",
+     "yes": false,
+     "why": "Bu çok sık!"
+    },
+    {
+     "tr": "Beş yılda bir uçağa biniyorsun.",
+     "yes": true,
+     "why": "Çok nadir."
+    },
+    {
+     "tr": "Gökyüzünde güzel bir ay var.",
+     "yes": false,
+     "why": "Deyim aya değil, sıklığa bakar."
+    }
+   ],
+   "fix": {
+    "text": "I don't eat chips once in a blue moon.",
+    "wrong": "don't eat",
+    "right": "eat",
+    "why": "İfade zaten “çok nadir” demek; cümle olumlu kurulur."
+   }
+  },
+  "e16": {
+   "guess": [
+    "Tanıdık geliyor.",
+    "Kapı çalıyor.",
+    "Kulağım çınlıyor."
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "Kökeni kesin değil. Akla yakın açıklama şu: zil bir şeyi haber verir. Kafanda küçük bir zil çalar: “Bunu bir yerden biliyorum!”"
+   },
+   "register": 3,
+   "use": [
+    "Bir isim, yer, şarkı tanıdık gelince"
+   ],
+   "avoid": "Çok iyi bildiğin şey için kullanma; bu “tam çıkaramadım” demektir.",
+   "related": [
+    {
+     "en": "It sounds familiar.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "It doesn't ring a bell.",
+     "tr": "Olumsuzu: hiç tanıdık gelmedi."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Does the name “Oakwood” ring a bell?",
+     "tr": "“Oakwood” adı sana tanıdık geliyor mu?"
+    },
+    {
+     "en": "That song rings a bell.",
+     "tr": "O şarkı tanıdık geliyor."
+    },
+    {
+     "en": "Her face rang a bell, but I wasn't sure.",
+     "tr": "Yüzü tanıdık geldi ama emin olamadım."
+    }
+   ],
+   "gap": {
+    "text": "“Do you know this street?” “Hmm, the name ___ a bell.”",
+    "options": [
+     "rings",
+     "sings",
+     "hits"
+    ]
+   },
+   "reply": {
+    "line": "Have you heard of a game called “Moonfall”?",
+    "options": [
+     "It rings a bell. Is it a puzzle game?",
+     "It rings a bell. It's my favourite, I play it daily.",
+     "No, my phone is silent."
+    ],
+    "why": "Tanıdık ama emin değilsin; bu yüzden soruyorsun."
+   },
+   "fits": [
+    {
+     "tr": "Eski bir çizgi filmin müziği bir yerden tanıdık.",
+     "yes": true,
+     "why": "Tam çıkaramıyorsun."
+    },
+    {
+     "tr": "En yakın arkadaşının adını duydun.",
+     "yes": false,
+     "why": "Onu çok iyi biliyorsun."
+    },
+    {
+     "tr": "Teneffüs zili çaldı.",
+     "yes": false,
+     "why": "Gerçek zil: “The bell is ringing.”"
+    }
+   ],
+   "fix": {
+    "text": "This name ring a bell, but I'm not sure.",
+    "wrong": "ring",
+    "right": "rings",
+    "why": "“Name” tekildir, fiil -s alır: rings."
+   }
+  },
+  "e21": {
+   "guess": [
+    "Tam ondan söz ediyorduk, geldi!",
+    "Ege çok kötü biri.",
+    "Hadi korku hikâyesi anlatalım."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Eskiden şeytanın adını anmanın onu çağıracağına inanılırdı. 1666'da basılan bir kitapta “şeytandan söz et, yanı başında biter” anlamında bir söz var. Korkusu gitti, şakası kaldı."
+   },
+   "register": 1,
+   "use": [
+    "Adı geçen kişi o anda gelince ya da arayınca"
+   ],
+   "avoid": "Yeni tanıştığın ya da çok ciddi birine söyleme; şakayı anlamayabilir.",
+   "related": [
+    {
+     "en": "Talk of the devil!",
+     "tr": "İngiltere'de sık duyulan hâli."
+    },
+    {
+     "en": "We were just talking about you!",
+     "tr": "Mecazsız ve her zaman güvenli."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Speak of the devil! Come and sit with us.",
+     "tr": "İyi insan lafının üstüne gelirmiş! Gel, otur."
+    },
+    {
+     "en": "Speak of the devil, that's his car!",
+     "tr": "Tam da ondan bahsediyorduk, bu onun arabası!"
+    },
+    {
+     "en": "Well, speak of the devil! It's Aunt Sue.",
+     "tr": "Bak sen, laf açılmışken: Sue Teyze!"
+    }
+   ],
+   "gap": {
+    "text": "“Where's Tom?” “___ of the devil! He's at the door.”",
+    "options": [
+     "Speak",
+     "Tell",
+     "Say"
+    ]
+   },
+   "reply": {
+    "line": "Is Emma coming to the picnic?",
+    "options": [
+     "Speak of the devil! Here she is.",
+     "Speak of the devil! She's in Canada.",
+     "The devil is speaking."
+    ],
+    "why": "O kişi o anda ortaya çıkınca söylenir."
+   },
+   "fits": [
+    {
+     "tr": "Dayından söz ederken dayın mesaj attı.",
+     "yes": true,
+     "why": "Aramak ya da yazmak da sayılır."
+    },
+    {
+     "tr": "Arkadaşın yarın gelecek.",
+     "yes": false,
+     "why": "O anda gelmesi gerekir."
+    },
+    {
+     "tr": "Biri korku filmi öneriyor.",
+     "yes": false,
+     "why": "Deyimin şeytanla ilgisi yok."
+    }
+   ],
+   "fix": {
+    "text": "Say of the devil! Here he comes.",
+    "wrong": "Say",
+    "right": "Speak",
+    "why": "Kalıp değişmez: Speak of the devil."
+   }
+  },
+  "e26": {
+   "guess": [
+    "Bundan bıktım.",
+    "Karnım tok.",
+    "Bunu çok sevdim."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "“Fed” beslenmiş demek. Tıka basa doymuş birini düşün: bir lokma daha istemez. 1900'lerin başından beri “bıktım” anlamında kullanılıyor."
+   },
+   "register": 2,
+   "use": [
+    "Uzun süredir süren, sinir eden şeyler için"
+   ],
+   "avoid": "İlk kez olan bir şeyde olmaz; tekrar tekrar yaşanması gerekir.",
+   "related": [
+    {
+     "en": "I'm tired of it.",
+     "tr": "Biraz daha yumuşak."
+    },
+    {
+     "en": "I've had enough!",
+     "tr": "Daha sert: yeter artık!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm fed up with this old computer.",
+     "tr": "Bu eski bilgisayardan bıktım."
+    },
+    {
+     "en": "She's fed up with waiting for the bus.",
+     "tr": "Otobüs beklemekten bıktı."
+    },
+    {
+     "en": "We're fed up with the noise next door.",
+     "tr": "Yan taraftaki gürültüden bıktık."
+    }
+   ],
+   "gap": {
+    "text": "My shoes are always wet. I'm fed up ___ it!",
+    "options": [
+     "with",
+     "from",
+     "for"
+    ]
+   },
+   "reply": {
+    "line": "Your alarm rings at six every Sunday!",
+    "options": [
+     "I know. I'm fed up with it too!",
+     "I'm fed up with it. I love it.",
+     "I'm full, thank you."
+    ],
+    "why": "Sürekli tekrarlanan sinir bozucu bir şey."
+   },
+   "fits": [
+    {
+     "tr": "Komşu aylardır her sabah matkap çalıştırıyor.",
+     "yes": true,
+     "why": "Uzun süredir sürüyor."
+    },
+    {
+     "tr": "İlk kez sushi denedin, sevmedin.",
+     "yes": false,
+     "why": "Tek seferlik; “I don't like it.”"
+    },
+    {
+     "tr": "Akşam yemeğinde çok yedin.",
+     "yes": false,
+     "why": "O “I'm full.”"
+    }
+   ],
+   "fix": {
+    "text": "I'm fed up from this traffic.",
+    "wrong": "from",
+    "right": "with",
+    "why": "“-den bıktım” ama “with”: fed up with."
+   }
+  },
+  "e20": {
+   "guess": [
+    "Tamamen katılıyorum.",
+    "Hiç katılmıyorum.",
+    "Biraz katılıyorum."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Bir mantık oyunu: katılma derecem zaten en üstte, “daha fazla katılmam mümkün değil”. Aynı oyun: “I couldn't be happier” (bundan mutlu olamam)."
+   },
+   "register": 3,
+   "use": [
+    "Birinin fikrini güçlü biçimde onaylarken"
+   ],
+   "avoid": "“Could” ile söyleme: “I could agree more” tersine, “pek katılmıyorum” gibi anlaşılır.",
+   "related": [
+    {
+     "en": "Absolutely!",
+     "tr": "Kısa ve güçlü onay."
+    },
+    {
+     "en": "I'm afraid I disagree.",
+     "tr": "Tersi, kibarca: katılmıyorum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I couldn't agree more. This park needs more trees.",
+     "tr": "Kesinlikle katılıyorum. Bu parka daha çok ağaç lazım."
+    },
+    {
+     "en": "My mum couldn't agree more with you.",
+     "tr": "Annem sana sonuna kadar katılıyor."
+    },
+    {
+     "en": "“We need a break.” “I couldn't agree more!”",
+     "tr": "“Mola lazım.” “Kesinlikle!”"
+    }
+   ],
+   "gap": {
+    "text": "“This film is too long.” “I couldn't agree ___.”",
+    "options": [
+     "more",
+     "less",
+     "much"
+    ]
+   },
+   "reply": {
+    "line": "Dogs make people happier.",
+    "options": [
+     "I couldn't agree more! Mine always cheers me up.",
+     "I couldn't agree more. I think you're wrong.",
+     "I can't agree. You're completely right."
+    ],
+    "why": "Olumsuz görünür ama yüzde yüz “evet” demektir."
+   },
+   "fits": [
+    {
+     "tr": "Kardeşin “Bu çorba çok güzel” dedi, sen de bayıldın.",
+     "yes": true,
+     "why": "Tam onay."
+    },
+    {
+     "tr": "Arkadaşının fikrini saçma buldun.",
+     "yes": false,
+     "why": "Bu ifade onay içindir."
+    },
+    {
+     "tr": "Toplantıda birinin önerisini destekliyorsun.",
+     "yes": true,
+     "why": "Resmî ortamda da olur."
+    }
+   ],
+   "fix": {
+    "text": "I could agree more. You're right!",
+    "wrong": "could",
+    "right": "couldn't",
+    "why": "Olumlu yazınca anlam ters döner: couldn't."
+   }
+  },
+  "e24": {
+   "guess": [
+    "Çok mutluyum.",
+    "Çok yorgunum.",
+    "Uzay bilimini seviyorum."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "1700'lerden bir çocuk tekerlemesinde bir inek ayın üstünden atlar: “The cow jumped over the moon.” Söz bu resimle bağlantılı görünüyor, ama tekerlemeden daha eski de olabilir."
+   },
+   "register": 2,
+   "use": [
+    "Çok güzel bir haber alınca"
+   ],
+   "avoid": "Küçük şeyler için fazla büyük: çay geldi diye “over the moon” olunmaz.",
+   "related": [
+    {
+     "en": "I'm so happy!",
+     "tr": "Sade hâli."
+    },
+    {
+     "en": "I'm thrilled.",
+     "tr": "Çok heyecanlı ve mutluyum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "She's over the moon about her new puppy.",
+     "tr": "Yeni yavru köpeği için sevinçten uçuyor."
+    },
+    {
+     "en": "We were over the moon with the news.",
+     "tr": "Habere çok sevindik."
+    },
+    {
+     "en": "My parents are over the moon!",
+     "tr": "Annemle babam sevinçten uçuyor!"
+    }
+   ],
+   "gap": {
+    "text": "I won a trip to London! I'm over the ___!",
+    "options": [
+     "moon",
+     "sun",
+     "stars"
+    ]
+   },
+   "reply": {
+    "line": "Your story is going to be in the school magazine!",
+    "options": [
+     "Really? I'm over the moon!",
+     "I'm over the moon. That's terrible.",
+     "I can see the moon."
+    ],
+    "why": "Harika habere harika tepki."
+   },
+   "fits": [
+    {
+     "tr": "Ablan bebeğinin olacağını söyledi.",
+     "yes": true,
+     "why": "Büyük, güzel haber."
+    },
+    {
+     "tr": "Dişin ağrıyor.",
+     "yes": false,
+     "why": "Bu mutluluk ifadesi."
+    },
+    {
+     "tr": "Kaybolan kedin üç gün sonra geri geldi.",
+     "yes": true,
+     "why": "Sevinçten uçarsın!"
+    }
+   ],
+   "fix": {
+    "text": "I over the moon about the trip!",
+    "wrong": "I",
+    "right": "I'm",
+    "why": "“Be” fiili gerekir: I'm over the moon."
+   }
+  },
+  "e23": {
+   "guess": [
+    "Görüşmeyeli çok oldu!",
+    "Saati göremiyorum.",
+    "Uzun süre görüşmeyelim."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "Bilerek “eksik” bırakılmış bir cümle. 1900'lerin başında yaygınlaştı. Çincede aynı anlama gelen sözden (好久不见) gelmiş olabilir, ama kesin değil."
+   },
+   "register": 1,
+   "use": [
+    "Uzun süredir görmediğin arkadaşa, ilk söz olarak"
+   ],
+   "avoid": "Dün gördüğün birine söylersen yalnızca şaka olur.",
+   "related": [
+    {
+     "en": "It's been ages!",
+     "tr": "Aynı anlam: asırlar oldu!"
+    },
+    {
+     "en": "It's good to see you again.",
+     "tr": "Daha kibar, büyüklere de olur."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Long time no see! I love your new glasses.",
+     "tr": "Görüşmeyeli çok oldu! Yeni gözlüğüne bayıldım."
+    },
+    {
+     "en": "Long time no see, Sam!",
+     "tr": "Görüşmeyeli uzun zaman oldu Sam!"
+    },
+    {
+     "en": "Long time no see! Are you still playing the guitar?",
+     "tr": "Çok oldu görüşmeyeli! Hâlâ gitar çalıyor musun?"
+    }
+   ],
+   "gap": {
+    "text": "Hi, Kate! Long time ___ see! How was Canada?",
+    "options": [
+     "no",
+     "not",
+     "never"
+    ]
+   },
+   "reply": {
+    "line": "Hey! Is that really you?",
+    "options": [
+     "Long time no see! You haven't changed.",
+     "Long time no see! See you tomorrow, as always.",
+     "I can't see the clock."
+    ],
+    "why": "Uzun ayrılıktan sonra söylenir."
+   },
+   "fits": [
+    {
+     "tr": "Üç yıldır görmediğin kamp arkadaşın otobüse bindi.",
+     "yes": true,
+     "why": "Uzun ayrılık, samimi biri."
+    },
+    {
+     "tr": "Her sabah gördüğün servis şoförü geldi.",
+     "yes": false,
+     "why": "Onu dün de gördün."
+    },
+    {
+     "tr": "Bir iş görüşmesine giriyorsun.",
+     "yes": false,
+     "why": "Resmî ortam için fazla samimi."
+    }
+   ],
+   "fix": {
+    "text": "Long time no see you! How are you?",
+    "wrong": "see you",
+    "right": "see",
+    "why": "Kalıp “see” ile biter; “you” eklenmez."
+   }
+  },
+  "e17": {
+   "guess": [
+    "Beni çok mutlu ettin!",
+    "Günümü planladın!",
+    "Günümü mahvettin!"
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "“Make” burada “yapmak” değil, “güzel yapan şey olmak” demek. Şaşırtıcı kullanımı da var: 1983'te bir filmde Clint Eastwood'un “Go ahead, make my day” sözü bir tehdittir."
+   },
+   "register": 2,
+   "use": [
+    "Küçük bir iyilik ya da güzel söz için"
+   ],
+   "avoid": "Çok büyük bir iyilikte tek başına az kalabilir; “thank you so much” da ekle.",
+   "related": [
+    {
+     "en": "That's so kind of you!",
+     "tr": "Çok naziksin; daha sakin."
+    },
+    {
+     "en": "You ruined my day.",
+     "tr": "Tersi: günümü mahvettin."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Your message made my day.",
+     "tr": "Mesajın günümü güzelleştirdi."
+    },
+    {
+     "en": "A little boy waved at me. It made my day!",
+     "tr": "Küçük bir çocuk bana el salladı. Çok mutlu oldum!"
+    },
+    {
+     "en": "Thanks for the flowers! You made my day!",
+     "tr": "Çiçekler için sağ ol! Beni çok mutlu ettin!"
+    }
+   ],
+   "gap": {
+    "text": "Thank you for the kind words. You ___ my day!",
+    "options": [
+     "made",
+     "did",
+     "gave"
+    ]
+   },
+   "reply": {
+    "line": "I kept the last piece of baklava for you.",
+    "options": [
+     "Really? You made my day!",
+     "You made my day. Now I'm sad.",
+     "I made my bed today."
+    ],
+    "why": "Sevindiysen söylersin; “üzgünüm” ile olmaz."
+   },
+   "fits": [
+    {
+     "tr": "Otobüste biri sana yer verip gülümsedi, içini ısıttı.",
+     "yes": true,
+     "why": "Küçük ama mutlu eden bir şey."
+    },
+    {
+     "tr": "Yağmurda üstüne su sıçrattılar.",
+     "yes": false,
+     "why": "Mutlu etmedi!"
+    },
+    {
+     "tr": "Kuzenin sana bir şarkı yazdı.",
+     "yes": true,
+     "why": "Seni sevindiren bir hareket."
+    }
+   ],
+   "fix": {
+    "text": "Thank you! You did my day!",
+    "wrong": "did",
+    "right": "made",
+    "why": "“Günümü yaptın” ama fiil “make”: made."
+   }
+  },
+  "x01": {
+   "guess": [
+    "Çok açım!",
+    "Et yemem!",
+    "Atları çok severim!"
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Bu bir abartı: at o kadar büyük ki, onu bile bitirecek kadar açsın. Türkçede kurda benzeriz, İngilizcede atı yeriz."
+   },
+   "register": 1,
+   "use": [
+    "Çok acıkınca, arkadaş ya da aile arasında"
+   ],
+   "avoid": "Seni yemeğe davet eden birine ilk kez gittiğinde söyleme, acele ettiriyor gibi olursun.",
+   "related": [
+    {
+     "en": "I'm starving!",
+     "tr": "Aynı anlam, daha kısa."
+    },
+    {
+     "en": "I'm full.",
+     "tr": "Tersi: tokum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I'm so hungry I could eat a horse.",
+     "tr": "Öyle açım ki bir at yiyebilirim."
+    },
+    {
+     "en": "He skipped lunch and now he could eat a horse.",
+     "tr": "Öğle yemeğini atladı, şimdi kurt gibi aç."
+    },
+    {
+     "en": "Is there any soup? I could eat a horse!",
+     "tr": "Çorba var mı? Kurt gibi açım!"
+    }
+   ],
+   "gap": {
+    "text": "We walked ten kilometres. I could eat a ___!",
+    "options": [
+     "horse",
+     "wolf",
+     "house"
+    ]
+   },
+   "reply": {
+    "line": "Do you want one sandwich or two?",
+    "options": [
+     "Three, please! I could eat a horse.",
+     "None, thanks. I could eat a horse.",
+     "I don't ride horses."
+    ],
+    "why": "Kurt gibi açsan “hiç” demezsin."
+   },
+   "fits": [
+    {
+     "tr": "Sabahtan beri bir şey yemedin.",
+     "yes": true,
+     "why": "Çok açsın."
+    },
+    {
+     "tr": "Az önce iki tabak makarna yedin.",
+     "yes": false,
+     "why": "Toksun: “I'm full.”"
+    },
+    {
+     "tr": "Çiftlikte at gördün.",
+     "yes": false,
+     "why": "Deyim atla değil, açlıkla ilgili."
+    }
+   ],
+   "fix": {
+    "text": "I'm so hungry I can eat a horse.",
+    "wrong": "can",
+    "right": "could",
+    "why": "Kalıp “could” ile söylenir."
+   }
+  },
+  "x02": {
+   "guess": [
+    "Tatlıya bayılırım.",
+    "Dişim çürük.",
+    "Çok tatlı bir insanım."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "1300'lerin sonundan beri kullanılıyor. O zamanlar “tooth” yalnızca diş değil, “damak zevki, düşkünlük” anlamına da geliyordu."
+   },
+   "register": 3,
+   "use": [
+    "Tatlı, çikolata, pasta sevdiğini anlatırken"
+   ],
+   "avoid": "Tuzlu ya da acı yiyecekler için kullanılmaz.",
+   "related": [
+    {
+     "en": "I love desserts.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I prefer salty snacks.",
+     "tr": "Tersi: tuzlu severim."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My brother has a sweet tooth.",
+     "tr": "Kardeşim tatlıya bayılır."
+    },
+    {
+     "en": "I have a sweet tooth, but my dentist isn't happy.",
+     "tr": "Tatlıya bayılırım ama dişçim memnun değil."
+    },
+    {
+     "en": "Does your cat have a sweet tooth too?",
+     "tr": "Kedin de tatlı sever mi?"
+    }
+   ],
+   "gap": {
+    "text": "She puts chocolate on everything. She has a sweet ___.",
+    "options": [
+     "tooth",
+     "teeth",
+     "mouth"
+    ]
+   },
+   "reply": {
+    "line": "Would you like chips or cookies?",
+    "options": [
+     "Cookies, please! I have a sweet tooth.",
+     "Chips, please! I have a sweet tooth.",
+     "I brush my teeth twice."
+    ],
+    "why": "Tatlı seven kurabiyeyi seçer."
+   },
+   "fits": [
+    {
+     "tr": "Baklavayı görünce dayanamıyorsun.",
+     "yes": true,
+     "why": "Tatlıya düşkünsün."
+    },
+    {
+     "tr": "Dişin sızlıyor.",
+     "yes": false,
+     "why": "O “I have a toothache.”"
+    },
+    {
+     "tr": "Deden her çaya dört şeker atıyor.",
+     "yes": true,
+     "why": "Şekeri seviyor."
+    }
+   ],
+   "fix": {
+    "text": "I have a sweet teeth.",
+    "wrong": "teeth",
+    "right": "tooth",
+    "why": "Deyimde tek bir diş var: a sweet tooth."
+   }
+  },
+  "x03": {
+   "guess": [
+    "Bana göre değil.",
+    "Çayım soğumuş.",
+    "Bu fincan benim değil."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Önce olumluydu: 1930'larda “my cup of tea” sevdiğin şey demekti; ilk yazılı örneği Nancy Mitford'un 1932 tarihli romanında. Olumsuz hâli sonradan yaygınlaştı."
+   },
+   "register": 3,
+   "use": [
+    "Bir daveti ya da öneriyi kırmadan geri çevirirken"
+   ],
+   "avoid": "Zararlı ya da ciddi şeyler için hafif kalır; yalnızca zevk meselesinde kullan.",
+   "related": [
+    {
+     "en": "I'm not really into it.",
+     "tr": "Aynı anlam, gençler arasında."
+    },
+    {
+     "en": "It's right up my street.",
+     "tr": "Tersi (İngiltere): tam bana göre!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "Early mornings are not my cup of tea.",
+     "tr": "Sabah erken kalkmak bana göre değil."
+    },
+    {
+     "en": "Thanks, but horror stories aren't my cup of tea.",
+     "tr": "Sağ ol ama korku hikâyeleri bana göre değil."
+    },
+    {
+     "en": "Chess wasn't his cup of tea.",
+     "tr": "Satranç ona göre değildi."
+    }
+   ],
+   "gap": {
+    "text": "I tried yoga, but it's not my cup of ___.",
+    "options": [
+     "tea",
+     "coffee",
+     "milk"
+    ]
+   },
+   "reply": {
+    "line": "Do you want to watch the car race with me?",
+    "options": [
+     "No, thanks. Racing is not my cup of tea.",
+     "It's not my cup of tea. I never miss a race!",
+     "Yes, with milk, please."
+    ],
+    "why": "“Hiç kaçırmam” seviyorsun demek; çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Arkadaşın seni dağcılığa çağırıyor, ilgini çekmiyor.",
+     "yes": true,
+     "why": "Kibar bir ret."
+    },
+    {
+     "tr": "Garson yanlış içecek getirdi.",
+     "yes": false,
+     "why": "Gerçek çay: “This isn't my tea.”"
+    },
+    {
+     "tr": "Bilim kurguya bayılıyorsun.",
+     "yes": false,
+     "why": "Seviyorsan “I love it.”"
+    }
+   ],
+   "fix": {
+    "text": "Football is not my glass of tea.",
+    "wrong": "glass",
+    "right": "cup",
+    "why": "Biz bardakta içeriz ama deyim fincanla: cup of tea."
+   }
+  },
+  "x04": {
+   "guess": [
+    "Çok pahalı.",
+    "Kolumu incitti.",
+    "Taşıması zor."
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "İlk yazılı örneği 1949'da ABD'de bir gazetede. “Ressamlar kol ve bacak çizince daha çok para alırdı” hikâyesini belki duyarsın; kanıtı yok."
+   },
+   "register": 2,
+   "use": [
+    "Fiyatı seni şaşırtan şeyler için"
+   ],
+   "avoid": "Satıcıya doğrudan söylemek kaba kaçabilir; “It's a bit expensive” de.",
+   "related": [
+    {
+     "en": "It's very expensive.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "It's a bargain!",
+     "tr": "Tersi: kelepir!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "New phones cost an arm and a leg.",
+     "tr": "Yeni telefonlar ateş pahası."
+    },
+    {
+     "en": "The hotel cost an arm and a leg, but it was lovely.",
+     "tr": "Otel ateş pahasıydı ama çok güzeldi."
+    },
+    {
+     "en": "I don't want to pay an arm and a leg for a T-shirt.",
+     "tr": "Bir tişörte servet ödemek istemiyorum."
+    }
+   ],
+   "gap": {
+    "text": "That restaurant is famous, but it costs an arm and a ___.",
+    "options": [
+     "leg",
+     "hand",
+     "foot"
+    ]
+   },
+   "reply": {
+    "line": "Why didn't you buy the leather jacket?",
+    "options": [
+     "It cost an arm and a leg!",
+     "It cost an arm and a leg, so it was cheap.",
+     "My arm is too long."
+    ],
+    "why": "Pahalı olduğu için almadın."
+   },
+   "fits": [
+    {
+     "tr": "Bir şişe suya normalin on katı istediler.",
+     "yes": true,
+     "why": "Çok pahalı."
+    },
+    {
+     "tr": "Kaykaydan düşüp kolunu incittin.",
+     "yes": false,
+     "why": "Gerçek kol!"
+    },
+    {
+     "tr": "Pazarda üç kazak bir kazak fiyatına.",
+     "yes": false,
+     "why": "Bu ucuz: “It's a bargain!”"
+    }
+   ],
+   "fix": {
+    "text": "The tickets costed an arm and a leg.",
+    "wrong": "costed",
+    "right": "cost",
+    "why": "“Cost” geçmişte de aynı kalır."
+   }
+  },
+  "x05": {
+   "guess": [
+    "Ben ısmarlıyorum.",
+    "Üstüme döküldü.",
+    "Hesabı sen öde."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "“On” burada “üstünde” değil: hesap onun üstüne yazılır. Lokanta para almazsa buna da “on the house” (evin üstüne) denir."
+   },
+   "register": 2,
+   "use": [
+    "Kafede, yemekte, sinema bileti alırken"
+   ],
+   "avoid": "Söyledikten sonra gerçekten ödemen gerekir!",
+   "related": [
+    {
+     "en": "My treat!",
+     "tr": "Aynı anlam, tek başına."
+    },
+    {
+     "en": "Let's split the bill.",
+     "tr": "Farklı: hesabı bölüşelim."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The popcorn is on me.",
+     "tr": "Patlamış mısır benden."
+    },
+    {
+     "en": "Breakfast is on me tomorrow.",
+     "tr": "Yarın kahvaltı benden."
+    },
+    {
+     "en": "Order anything you like, it's on me.",
+     "tr": "Ne istersen söyle, benden."
+    }
+   ],
+   "gap": {
+    "text": "Don't look at the prices. Everything is ___ me today!",
+    "options": [
+     "on",
+     "from",
+     "for"
+    ]
+   },
+   "reply": {
+    "line": "I'll pay for my tea.",
+    "options": [
+     "No, please. It's on me.",
+     "It's on me. Can you pay?",
+     "The tea is on my shirt."
+    ],
+    "why": "“Benden” dersen parayı karşındaki vermez."
+   },
+   "fits": [
+    {
+     "tr": "Kardeşine simit alıp parasını istemiyorsun.",
+     "yes": true,
+     "why": "Ismarlıyorsun."
+    },
+    {
+     "tr": "Herkes kendi payını ödüyor.",
+     "yes": false,
+     "why": "O “Let's split the bill.”"
+    },
+    {
+     "tr": "Dede torunlarına dondurma alıyor.",
+     "yes": true,
+     "why": "Cömert dede!"
+    }
+   ],
+   "fix": {
+    "text": "Put your wallet away. It's from me!",
+    "wrong": "from",
+    "right": "on",
+    "why": "“Benden” İngilizcede “on me”."
+   }
+  },
+  "x08": {
+   "guess": [
+    "Can kulağıyla dinliyorum.",
+    "Kulaklarım çok büyük.",
+    "Müziğin sesini aç."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Şair John Milton 1634'te yazdığı bir oyunda “I was all ear” der: bütün vücudu kulağa dönüşmüş gibi. Bizdeki “kulak kesilmek” de aynı resim."
+   },
+   "register": 2,
+   "use": [
+    "Biri sana bir şey anlatmak isteyince"
+   ],
+   "avoid": "Dinlemeyeceksen söyleme; telefona bakarak “I'm all ears” denmez.",
+   "related": [
+    {
+     "en": "I'm listening.",
+     "tr": "Sade hâli."
+    },
+    {
+     "en": "Go on, tell me!",
+     "tr": "Hadi, anlat!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "You have five minutes. I'm all ears.",
+     "tr": "Beş dakikan var. Dinliyorum."
+    },
+    {
+     "en": "Do you have a better idea? I'm all ears!",
+     "tr": "Daha iyi bir fikrin mi var? Can kulağıyla dinliyorum!"
+    },
+    {
+     "en": "The children were all ears during the story.",
+     "tr": "Çocuklar hikâye boyunca kulak kesildi."
+    }
+   ],
+   "gap": {
+    "text": "You met a famous singer? Tell me! I'm all ___.",
+    "options": [
+     "ears",
+     "eyes",
+     "hands"
+    ]
+   },
+   "reply": {
+    "line": "Guess what I heard about our new coach!",
+    "options": [
+     "What? I'm all ears!",
+     "I'm all ears. Please don't tell me.",
+     "My ears are cold."
+    ],
+    "why": "Merak ediyorsan “anlatma” demezsin."
+   },
+   "fits": [
+    {
+     "tr": "Dedenin çocukluk anılarını dinlemek istiyorsun.",
+     "yes": true,
+     "why": "İlgiyle dinleyeceksin."
+    },
+    {
+     "tr": "Uyumak istiyorsun, arkadaşın konuşuyor.",
+     "yes": false,
+     "why": "Dinlemek istemiyorsun."
+    },
+    {
+     "tr": "Öğretmen “Sorusu olan?” dedi, birini dinlemeye hazır.",
+     "yes": true,
+     "why": "“I'm all ears” diyebilir."
+    }
+   ],
+   "fix": {
+    "text": "Tell me your plan. I'm all ear!",
+    "wrong": "ear",
+    "right": "ears",
+    "why": "Çoğul: all ears."
+   }
+  },
+  "x07": {
+   "guess": [
+    "Sırrı ağzından kaçırma!",
+    "Yemeğini dökme!",
+    "Kahveyi taze çek!"
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "“Spill” 1500'lerden beri “açığa vurmak” anlamında kullanılıyor; “beans” 1900'lerin başında ABD'de eklendi. “Antik Yunan'da fasulyeyle oy verilirdi” hikâyesinin bu sözle bağı kanıtlanmadı."
+   },
+   "register": 1,
+   "use": [
+    "Sürprizlerde, sırlarda"
+   ],
+   "avoid": "Resmî ve ciddi sırlarda kullanma; “reveal” (açıklamak) denir.",
+   "related": [
+    {
+     "en": "let the cat out of the bag",
+     "tr": "Aynı anlam: kediyi çuvaldan kaçırmak."
+    },
+    {
+     "en": "Keep it a secret.",
+     "tr": "Tersi: sır olarak sakla."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Who spilled the beans about the gift?",
+     "tr": "Hediyeyi kim ağzından kaçırdı?"
+    },
+    {
+     "en": "I won't spill the beans, I promise.",
+     "tr": "Söz veriyorum, ağzımdan kaçırmam."
+    },
+    {
+     "en": "He was so excited that he spilled the beans.",
+     "tr": "O kadar heyecanlandı ki ağzından kaçırdı."
+    }
+   ],
+   "gap": {
+    "text": "The party is a surprise. Don't spill the ___!",
+    "options": [
+     "beans",
+     "peas",
+     "tea"
+    ]
+   },
+   "reply": {
+    "line": "How does she know about the surprise?",
+    "options": [
+     "Sorry, I spilled the beans.",
+     "I spilled the beans, so nobody knows.",
+     "There are beans in the soup."
+    ],
+    "why": "Biri söylediyse artık herkes biliyordur."
+   },
+   "fits": [
+    {
+     "tr": "Ablan nişanlanacak, henüz kimse bilmiyor. Kardeşin konuşmak üzere.",
+     "yes": true,
+     "why": "“Don't spill the beans!”"
+    },
+    {
+     "tr": "Mutfakta pirinç döktün.",
+     "yes": false,
+     "why": "Gerçek dökülme."
+    },
+    {
+     "tr": "Filmin sonunu herkese anlattı.",
+     "yes": true,
+     "why": "Gizli kalması gerekeni söyledi."
+    }
+   ],
+   "fix": {
+    "text": "Please don't spill the bean!",
+    "wrong": "bean",
+    "right": "beans",
+    "why": "Hep çoğul: the beans."
+   }
+  },
+  "x06": {
+   "guess": [
+    "Kimseye söylemem.",
+    "Dudaklarım kurudu.",
+    "Konuşmak istemiyorum."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "“Seal” mühürlemek demek. Eskiden mektuplar mumla mühürlenirdi, mühür kırılmadan açılamazdı. Ağzın da öyle kapalı: kimse içindekini öğrenemez."
+   },
+   "register": 2,
+   "use": [
+    "Biri sana sır verince"
+   ],
+   "avoid": "Tehlikeli bir sırda bu sözü verme; güvendiğin bir büyüğe anlatmak gerekir.",
+   "related": [
+    {
+     "en": "I won't tell anyone.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "Your secret is safe with me.",
+     "tr": "Sırrın bende güvende."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Tell me, my lips are sealed.",
+     "tr": "Anlat, kimseye söylemem."
+    },
+    {
+     "en": "I know who the winner is, but my lips are sealed.",
+     "tr": "Kazananı biliyorum ama ağzımdan laf alamazsın."
+    },
+    {
+     "en": "My lips are sealed until your birthday.",
+     "tr": "Doğum gününe kadar ağzımı açmam."
+    }
+   ],
+   "gap": {
+    "text": "You can trust me. My ___ are sealed.",
+    "options": [
+     "lips",
+     "ears",
+     "eyes"
+    ]
+   },
+   "reply": {
+    "line": "Please don't tell Dad that I broke his cup.",
+    "options": [
+     "OK, my lips are sealed.",
+     "My lips are sealed. I'll tell him now.",
+     "My lips are broken too."
+    ],
+    "why": "Söz verip hemen söylemek olmaz."
+   },
+   "fits": [
+    {
+     "tr": "Arkadaşın gizli tarifini sana fısıldadı.",
+     "yes": true,
+     "why": "Sır saklayacaksın."
+    },
+    {
+     "tr": "Dudakların soğuktan çatladı.",
+     "yes": false,
+     "why": "Gerçek dudak: “My lips are dry.”"
+    },
+    {
+     "tr": "Sürpriz geziyi yalnızca sen biliyorsun, kardeşin merak ediyor.",
+     "yes": true,
+     "why": "“Söylemem” demenin eğlenceli yolu."
+    }
+   ],
+   "fix": {
+    "text": "My lips is sealed, I promise.",
+    "wrong": "is",
+    "right": "are",
+    "why": "“Lips” çoğul: are."
+   }
+  },
+  "x09": {
+   "guess": [
+    "Dilini mi yuttun?",
+    "Kedin nerede?",
+    "Dilin mi yandı?"
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "En eski yazılı örneği 1859'da bir ABD gazetesinde. Kırbaçlı denizciler, Eski Mısır kedileri gibi hikâyeler anlatılır; hiçbirinin kanıtı yok. Belki de yalnızca çocuklara takılmak için uyduruldu."
+   },
+   "register": 1,
+   "use": [
+    "Konuşkan biri birden susunca, takılmak için"
+   ],
+   "avoid": "Utangaç ya da üzgün birine sorma; onu daha da sıkar.",
+   "related": [
+    {
+     "en": "Why are you so quiet?",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I'm speechless!",
+     "tr": "Kendin için: nutkum tutuldu."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Hello? Cat got your tongue?",
+     "tr": "Alo? Dilini mi yuttun?"
+    },
+    {
+     "en": "Has the cat got your tongue today?",
+     "tr": "Bugün dilini mi yuttun?"
+    },
+    {
+     "en": "You're very quiet. Cat got your tongue?",
+     "tr": "Çok sessizsin. Dilini mi yuttun?"
+    }
+   ],
+   "gap": {
+    "text": "You're very quiet today. ___ got your tongue?",
+    "options": [
+     "Cat",
+     "Dog",
+     "Bird"
+    ]
+   },
+   "reply": {
+    "line": "...",
+    "options": [
+     "What's the matter? Cat got your tongue?",
+     "Cat got your tongue? You talk too much!",
+     "Where is the cat food?"
+    ],
+    "why": "Karşındaki susuyor; çok konuşana söylenmez."
+   },
+   "fits": [
+    {
+     "tr": "Hep konuşan kuzenin soruna cevap vermiyor, sırıtıyor.",
+     "yes": true,
+     "why": "Takılıyorsun."
+    },
+    {
+     "tr": "Arkadaşının dedesi hastanede, susuyor.",
+     "yes": false,
+     "why": "Üzgün birine söylenmez."
+    },
+    {
+     "tr": "Kedin elini yaladı.",
+     "yes": false,
+     "why": "Gerçek kedi!"
+    }
+   ],
+   "fix": {
+    "text": "Dog got your tongue? Say something!",
+    "wrong": "Dog",
+    "right": "Cat",
+    "why": "Dili alan hayvan hep kedi."
+   }
+  },
+  "x10": {
+   "guess": [
+    "Göz kulak ol.",
+    "Gözünü kapat.",
+    "Gözlüğünü tak."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Bir gözün hep onun üstünde demek. Türkçede işe kulağı da katarız: “göz kulak ol”. İngilizceye tek göz yetiyor."
+   },
+   "register": 3,
+   "use": [
+    "Eşya, çocuk, ocaktaki yemek için"
+   ],
+   "avoid": "“Bir göz at” (kısaca bak) demek istiyorsan bu değil: “have a look” denir.",
+   "related": [
+    {
+     "en": "look after",
+     "tr": "Daha uzun süre bakmak, ilgilenmek."
+    },
+    {
+     "en": "have a look at",
+     "tr": "Farklı: şöyle bir göz atmak."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Keep an eye on your little sister.",
+     "tr": "Kız kardeşine göz kulak ol."
+    },
+    {
+     "en": "Could you keep an eye on my seat, please?",
+     "tr": "Yerime bakar mısınız lütfen?"
+    },
+    {
+     "en": "I kept an eye on the clock during the game.",
+     "tr": "Oyun boyunca gözüm saatteydi."
+    }
+   ],
+   "gap": {
+    "text": "Can you keep an ___ on the baby for a minute?",
+    "options": [
+     "eye",
+     "ear",
+     "arm"
+    ]
+   },
+   "reply": {
+    "line": "I have to make a quick call outside.",
+    "options": [
+     "OK, I'll keep an eye on your things.",
+     "OK, I'll keep an eye on you. Goodbye!",
+     "I have brown eyes."
+    ],
+    "why": "Eşyası içeride kalıyor; onlara bakarsın."
+   },
+   "fits": [
+    {
+     "tr": "Ocakta süt var, sen telefona bakacaksın.",
+     "yes": true,
+     "why": "Biri süte göz kulak olmalı."
+    },
+    {
+     "tr": "Yeni ayakkabını arkadaşına göstereceksin.",
+     "yes": false,
+     "why": "O “Have a look!”"
+    },
+    {
+     "tr": "Parkta yeğeninle ilgileniyorsun.",
+     "yes": true,
+     "why": "Güvende mi diye bakıyorsun."
+    }
+   ],
+   "fix": {
+    "text": "Can you keep an eye to my bike?",
+    "wrong": "to",
+    "right": "on",
+    "why": "Göz “üstünde” durur: on."
+   }
+  },
+  "x11": {
+   "guess": [
+    "Çok heyecanlıyım, gerginim.",
+    "Midem bozuldu.",
+    "Kelebek topluyorum."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "1908'de Florence Converse bir romanında karnındaki kelebekten söz etti. Vücutta da karşılığı var: heyecanlanınca kan mideden kaslara gider, o kıpırtı bu yüzden."
+   },
+   "register": 2,
+   "use": [
+    "Sahne, yarış, ilk gün gibi anlardan önce"
+   ],
+   "avoid": "Mide bulantısı için kullanma; o “I feel sick.”",
+   "related": [
+    {
+     "en": "I'm nervous.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I'm as cool as a cucumber.",
+     "tr": "Tersi: buz gibi sakinim."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I had butterflies in my stomach before the race.",
+     "tr": "Yarıştan önce karnımda kelebekler uçuşuyordu."
+    },
+    {
+     "en": "He gets butterflies in his stomach before every match.",
+     "tr": "Her maçtan önce heyecandan içi kıpır kıpır olur."
+    },
+    {
+     "en": "Do you have butterflies in your stomach too?",
+     "tr": "Senin de karnında kelebekler uçuşuyor mu?"
+    }
+   ],
+   "gap": {
+    "text": "My piano concert is tonight. I have ___ in my stomach!",
+    "options": [
+     "butterflies",
+     "birds",
+     "bees"
+    ]
+   },
+   "reply": {
+    "line": "You look nervous. Are you OK?",
+    "options": [
+     "Yes, I just have butterflies in my stomach.",
+     "I have butterflies in my stomach. I'm so relaxed.",
+     "I like insects."
+    ],
+    "why": "“Rahatım” ile çelişir; bu gerginlik ifadesi."
+   },
+   "fits": [
+    {
+     "tr": "Birazdan sunum yapacaksın, kalbin hızlı atıyor.",
+     "yes": true,
+     "why": "Heyecan."
+    },
+    {
+     "tr": "Çok dondurma yedin, miden ağrıyor.",
+     "yes": false,
+     "why": "O “My stomach hurts.”"
+    },
+    {
+     "tr": "Uçağın kalkmasını beklerken içini heyecan kapladı.",
+     "yes": true,
+     "why": "Hem korku hem mutluluk olabilir."
+    }
+   ],
+   "fix": {
+    "text": "I have butterfly in my stomach.",
+    "wrong": "butterfly",
+    "right": "butterflies",
+    "why": "Hep çoğul: butterflies."
+   }
+  },
+  "x12": {
+   "guess": [
+    "Ezbere biliyorum.",
+    "Çok seviyorum.",
+    "Kalbim hızlı atıyor."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Eskiden hafızanın kalpte olduğuna inanılırdı. Fransızcada da “par cœur” (kalple) denir. Bizdeki “ezber” ise Farsça “az bar” sözünden gelir."
+   },
+   "register": 3,
+   "use": [
+    "Şarkı, şiir, numara, replik için"
+   ],
+   "avoid": "Birini çok sevmek anlamına gelmez.",
+   "related": [
+    {
+     "en": "memorize",
+     "tr": "Fiil olarak: ezberlemek."
+    },
+    {
+     "en": "It's on the tip of my tongue.",
+     "tr": "Tersi gibi: şu an hatırlayamıyorum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I know my speech by heart.",
+     "tr": "Konuşmamı ezbere biliyorum."
+    },
+    {
+     "en": "He learned the whole poem by heart in one day.",
+     "tr": "Bütün şiiri bir günde ezberledi."
+    },
+    {
+     "en": "Do you know your ID number by heart?",
+     "tr": "Kimlik numaranı ezbere biliyor musun?"
+    }
+   ],
+   "gap": {
+    "text": "I don't need the recipe. I know it ___ heart.",
+    "options": [
+     "by",
+     "from",
+     "with"
+    ]
+   },
+   "reply": {
+    "line": "Do you want to see the map?",
+    "options": [
+     "No, thanks. I know the way by heart.",
+     "I know it by heart. Where are we?",
+     "My heart is on the left."
+    ],
+    "why": "Ezbere bilen haritaya bakmaz."
+   },
+   "fits": [
+    {
+     "tr": "Çarpım tablosunu düşünmeden söylüyorsun.",
+     "yes": true,
+     "why": "Ezberlemişsin."
+    },
+    {
+     "tr": "Birine âşık oldun.",
+     "yes": false,
+     "why": "“By heart” sevgiyle değil, hafızayla ilgili."
+    },
+    {
+     "tr": "Küçük kardeşin masalı kelimesi kelimesine anlatıyor.",
+     "yes": true,
+     "why": "Dinleye dinleye ezberlemiş."
+    }
+   ],
+   "fix": {
+    "text": "I know this song from heart.",
+    "wrong": "from",
+    "right": "by",
+    "why": "“Kalpten” değil: by heart."
+   }
+  },
+  "x13": {
+   "guess": [
+    "Son anda korkup vazgeçme!",
+    "Ayaklarını üşütme!",
+    "Çorabını giy!"
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "Yazar Stephen Crane'in 1896'da basılan bir kitabında geçiyor. Neden ayak, neden soğuk? Bunu kimse kesin bilmiyor."
+   },
+   "register": 2,
+   "use": [
+    "Verilen karardan son anda dönünce"
+   ],
+   "avoid": "Gerçekten üşüyen ayaklar için “My feet are cold” denir.",
+   "related": [
+    {
+     "en": "I changed my mind.",
+     "tr": "Fikrimi değiştirdim; korku yok."
+    },
+    {
+     "en": "Go for it!",
+     "tr": "Tersi: hadi, yap!"
+    }
+   ],
+   "examples": [
+    {
+     "en": "She got cold feet and didn't go on stage.",
+     "tr": "Son anda korkup sahneye çıkmadı."
+    },
+    {
+     "en": "Don't get cold feet now, we're so close!",
+     "tr": "Şimdi vazgeçme, çok yaklaştık!"
+    },
+    {
+     "en": "I got cold feet before my first flight.",
+     "tr": "İlk uçuşumdan önce korkup vazgeçecek gibi oldum."
+    }
+   ],
+   "gap": {
+    "text": "He wanted to climb the wall, but he got cold ___.",
+    "options": [
+     "feet",
+     "hands",
+     "ears"
+    ]
+   },
+   "reply": {
+    "line": "I don't want to go on the roller coaster any more.",
+    "options": [
+     "Come on! Don't get cold feet now.",
+     "Don't get cold feet. Wear your boots.",
+     "My feet are clean."
+    ],
+    "why": "Korkup vazgeçiyor; onu cesaretlendirirsin."
+   },
+   "fits": [
+    {
+     "tr": "Kuzenin saçını kazıtacaktı, berber koltuğunda vazgeçti.",
+     "yes": true,
+     "why": "Son anda korktu."
+    },
+    {
+     "tr": "Karda ayakların dondu.",
+     "yes": false,
+     "why": "Gerçek soğuk."
+    },
+    {
+     "tr": "Planın baştan beri yoktu.",
+     "yes": false,
+     "why": "Vazgeçmek için önce karar vermiş olmak gerekir."
+    }
+   ],
+   "fix": {
+    "text": "I got cold foot and went home.",
+    "wrong": "foot",
+    "right": "feet",
+    "why": "“Foot”un çoğulu: feet."
+   }
+  },
+  "x14": {
+   "guess": [
+    "Bol şans!",
+    "Dikkat et, düşersin!",
+    "Dans et!"
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "Tiyatroda “iyi şanslar” demenin uğursuzluk getirdiğine inanılır, bu yüzden tam tersi söylenir. Sözü ilk kimin söylediği bilinmiyor."
+   },
+   "register": 2,
+   "use": [
+    "Sahneye çıkacak birine"
+   ],
+   "avoid": "Kayağa ya da maça giden birine söyleme; kötü bir şaka gibi durur!",
+   "related": [
+    {
+     "en": "Good luck!",
+     "tr": "Her durumda olur."
+    },
+    {
+     "en": "I'll keep my fingers crossed.",
+     "tr": "Senin için şans diliyorum."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Break a leg tonight!",
+     "tr": "Bu akşam bol şans!"
+    },
+    {
+     "en": "“I'm on in five minutes.” “Break a leg!”",
+     "tr": "“Beş dakikaya sahnedeyim.” “Bol şans!”"
+    },
+    {
+     "en": "Break a leg! The whole family is here.",
+     "tr": "Bol şans! Bütün aile burada."
+    }
+   ],
+   "gap": {
+    "text": "You'll be great on stage tonight. Break a ___!",
+    "options": [
+     "leg",
+     "hand",
+     "chair"
+    ]
+   },
+   "reply": {
+    "line": "Our band plays first!",
+    "options": [
+     "Awesome! Break a leg!",
+     "Break a leg! I hope you fall.",
+     "I broke my chair."
+    ],
+    "why": "İyi dilektir; düşmesini istemezsin."
+   },
+   "fits": [
+    {
+     "tr": "Kardeşin okul müzikalinde sahneye çıkıyor.",
+     "yes": true,
+     "why": "Tam sahne arkası sözü."
+    },
+    {
+     "tr": "Dayın buzda yürümeye çalışıyor.",
+     "yes": false,
+     "why": "Yanlış anlaşılır; “Be careful!” de."
+    },
+    {
+     "tr": "Arkadaşın stand-up yapacak.",
+     "yes": true,
+     "why": "Sahne sahnedir."
+    }
+   ],
+   "fix": {
+    "text": "Break your leg! You'll be amazing.",
+    "wrong": "your",
+    "right": "a",
+    "why": "Kalıp “a leg” ile söylenir."
+   }
+  },
+  "x15": {
+   "guess": [
+    "En çok ilgiyi sen topladın!",
+    "Biletleri çaldın!",
+    "Gösteriyi bozdun!"
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Tiyatrodan gelir. Küçük roldeki oyuncu öyle iyi oynar ki seyircinin ilgisini başrolden “çalar”."
+   },
+   "register": 2,
+   "use": [
+    "Birini övmek için, gösteriden sonra"
+   ],
+   "avoid": "Birinin kendi günüyse (gelin, doğum günü çocuğu) dikkat: “rol çaldın” gibi de anlaşılabilir.",
+   "related": [
+    {
+     "en": "You were the star of the night.",
+     "tr": "Aynı övgü, daha açık."
+    },
+    {
+     "en": "be in the spotlight",
+     "tr": "İlgi odağında olmak."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Your song stole the show!",
+     "tr": "Şarkın gecenin yıldızı oldu!"
+    },
+    {
+     "en": "The cake stole the show at the wedding.",
+     "tr": "Düğünde bütün ilgiyi pasta topladı."
+    },
+    {
+     "en": "A cat walked on stage and stole the show.",
+     "tr": "Sahneye bir kedi çıktı ve bütün ilgiyi topladı."
+    }
+   ],
+   "gap": {
+    "text": "Everyone was looking at her costume. She ___ the show!",
+    "options": [
+     "stole",
+     "took",
+     "caught"
+    ]
+   },
+   "reply": {
+    "line": "Did people like my magic trick?",
+    "options": [
+     "Like it? You stole the show!",
+     "You stole the show. Nobody watched you.",
+     "Call the police!"
+    ],
+    "why": "“Kimse izlemedi” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Halk oyununda en çok alkışı küçük kuzenin aldı.",
+     "yes": true,
+     "why": "İlgiyi o topladı."
+    },
+    {
+     "tr": "Biri gişeden bilet çaldı.",
+     "yes": false,
+     "why": "Gerçek hırsızlık."
+    },
+    {
+     "tr": "Bilim fuarında herkes senin projenin başında toplandı.",
+     "yes": true,
+     "why": "Sahne şart değil."
+    }
+   ],
+   "fix": {
+    "text": "The clown stealed the show.",
+    "wrong": "stealed",
+    "right": "stole",
+    "why": "Düzensiz fiil: steal, stole, stolen."
+   }
+  },
+  "x16": {
+   "guess": [
+    "Geç yatmayı severim.",
+    "Kuş beslerim.",
+    "Karanlıktan korkarım."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Baykuş gündüz uyur, gece avlanır. Gece canlanan insanları da ona benzetiriz. Türkçede “gece kuşu” deyip türünü söylemeyiz."
+   },
+   "register": 3,
+   "use": [
+    "Uyku alışkanlığını anlatırken"
+   ],
+   "avoid": "Yalnızca bir gece geç yattıysan olmaz; onun için “I went to bed late” de.",
+   "related": [
+    {
+     "en": "I stay up late.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "an early bird",
+     "tr": "Tersi: erken kalkmayı seven kişi."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Night owls love quiet streets.",
+     "tr": "Gece kuşları sessiz sokakları sever."
+    },
+    {
+     "en": "My brother is a night owl, but I'm not.",
+     "tr": "Abim gece kuşu ama ben değilim."
+    },
+    {
+     "en": "Are you a night owl or an early bird?",
+     "tr": "Gece kuşu musun, erken kalkan mı?"
+    }
+   ],
+   "gap": {
+    "text": "She writes her stories after midnight. She's a night ___.",
+    "options": [
+     "owl",
+     "bird",
+     "bat"
+    ]
+   },
+   "reply": {
+    "line": "How can you study at 1 a.m.?",
+    "options": [
+     "Easy, I'm a night owl.",
+     "I'm a night owl. I'm always asleep by nine.",
+     "Owls eat mice."
+    ],
+    "why": "Gece kuşu dokuzda uyumaz."
+   },
+   "fits": [
+    {
+     "tr": "Ablan her gece ikiye kadar resim yapıyor.",
+     "yes": true,
+     "why": "Bu onun alışkanlığı."
+    },
+    {
+     "tr": "Deden sabah beşte bahçede.",
+     "yes": false,
+     "why": "O bir “early bird”."
+    },
+    {
+     "tr": "Dün gece dişin ağrıdı, uyuyamadın.",
+     "yes": false,
+     "why": "Tek gecelik; alışkanlık değil."
+    }
+   ],
+   "fix": {
+    "text": "I'm a night bird, I never sleep early.",
+    "wrong": "bird",
+    "right": "owl",
+    "why": "Gece kuşunun İngilizcesi baykuş: night owl."
+   }
+  },
+  "x17": {
+   "guess": [
+    "Erken davranan kazanır.",
+    "Kuşlar solucan sever.",
+    "Erken yatmak sağlıklıdır."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "1600'lerde derlenen atasözleri kitaplarında bile var. Bizde erken kalkan yol alır, İngilizcede solucanı kapar."
+   },
+   "register": 3,
+   "use": [
+    "Erken davranmanın işe yaradığı anlarda",
+    "Birini erken başlamaya ikna ederken"
+   ],
+   "avoid": "Uykusuz kalmış birine sabahın köründe söylersen pek sevinmez.",
+   "related": [
+    {
+     "en": "First come, first served.",
+     "tr": "Sıraya göre: ilk gelen alır."
+    },
+    {
+     "en": "Better late than never.",
+     "tr": "Farklı: geç olsun, güç olmasın."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Buy your ticket now. The early bird catches the worm!",
+     "tr": "Biletini şimdi al. Erken kalkan yol alır!"
+    },
+    {
+     "en": "The early bird catches the worm, so I start work at six.",
+     "tr": "Erken kalkan yol alır, bu yüzden altıda işe başlarım."
+    },
+    {
+     "en": "My aunt says the early bird catches the worm.",
+     "tr": "Teyzem erken kalkan yol alır der."
+    }
+   ],
+   "gap": {
+    "text": "Come at eight, not at ten. The early bird catches the ___!",
+    "options": [
+     "worm",
+     "fish",
+     "bread"
+    ]
+   },
+   "reply": {
+    "line": "How did you get the window seat?",
+    "options": [
+     "I came first. The early bird catches the worm!",
+     "The early bird catches the worm. I came last.",
+     "Birds can't open windows."
+    ],
+    "why": "Erken gelen kazanır; son gelen değil."
+   },
+   "fits": [
+    {
+     "tr": "Fırına ilk sen gittin, sıcak simidi kaptın.",
+     "yes": true,
+     "why": "Erken davranmak işe yaradı."
+    },
+    {
+     "tr": "Herkesten geç geldin ama yine de içeri girdin.",
+     "yes": false,
+     "why": "O “Better late than never.”"
+    },
+    {
+     "tr": "Kuzenin kursa ilk gün yazıldı, son yeri aldı.",
+     "yes": true,
+     "why": "Hızlı davrandı, kazandı."
+    }
+   ],
+   "fix": {
+    "text": "The early bird catch the worm.",
+    "wrong": "catch",
+    "right": "catches",
+    "why": "“Bird” tekildir: catches."
+   }
+  },
+  "x18": {
+   "guess": [
+    "Çok derin uyudum.",
+    "Yatak çok sertti.",
+    "Ormanda kamp yaptım."
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "Kütük kımıldamaz, ses çıkarmaz, ne yapsan uyanmaz. Türkçede de derin uyuyana “kütük gibi” dendiği olur."
+   },
+   "register": 3,
+   "use": [
+    "Sabah “Nasıl uyudun?” sorusuna cevap verirken"
+   ],
+   "avoid": "Gece sık sık uyandıysan olmaz; “I didn't sleep well” de.",
+   "related": [
+    {
+     "en": "I slept really well.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I didn't sleep a wink.",
+     "tr": "Tersi: gözümü kırpmadım."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I was so tired that I slept like a log.",
+     "tr": "O kadar yorgundum ki deliksiz uyudum."
+    },
+    {
+     "en": "My grandfather sleeps like a log on the sofa.",
+     "tr": "Dedem koltukta kütük gibi uyur."
+    },
+    {
+     "en": "Turn off your phone and you'll sleep like a log.",
+     "tr": "Telefonunu kapat, deliksiz uyursun."
+    }
+   ],
+   "gap": {
+    "text": "I didn't hear the thunder. I slept like a ___.",
+    "options": [
+     "log",
+     "lamp",
+     "dog"
+    ]
+   },
+   "reply": {
+    "line": "Did you hear the cats fighting last night?",
+    "options": [
+     "No, I slept like a log.",
+     "Yes, all night. I slept like a log.",
+     "Logs are heavy."
+    ],
+    "why": "Deliksiz uyuyan hiçbir şey duymaz."
+   },
+   "fits": [
+    {
+     "tr": "Kamp çadırında başını koyar koymaz uyudun, sabah zor uyandın.",
+     "yes": true,
+     "why": "Çok derin uyku."
+    },
+    {
+     "tr": "Sivrisinek yüzünden beş kez uyandın.",
+     "yes": false,
+     "why": "Hiç derin değildi."
+    },
+    {
+     "tr": "Kardeşin uçakta kalkıştan inişe kadar uyudu.",
+     "yes": true,
+     "why": "Hiç uyanmadı."
+    }
+   ],
+   "fix": {
+    "text": "I sleeped like a log last night.",
+    "wrong": "sleeped",
+    "right": "slept",
+    "why": "Düzensiz fiil: sleep, slept."
+   }
+  },
+  "x19": {
+   "guess": [
+    "Tam son anda",
+    "Çok erken",
+    "Nick'in saatinde"
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "“Nick” küçük bir çentik demek, yani tam o nokta. Eskiden tahtaya çentik atarak sayı tutulurdu; bağlantısı olabilir. 1600'lerden beri kullanılıyor."
+   },
+   "register": 2,
+   "use": [
+    "Bir dakika geç kalınsa kötü olacak anlarda"
+   ],
+   "avoid": "Randevuya rahatça tam saatinde geldiysen “on time” yeter.",
+   "related": [
+    {
+     "en": "at the last minute",
+     "tr": "Aynı an, ama daha nötr."
+    },
+    {
+     "en": "on time",
+     "tr": "Farklı: planlanan saatte."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The firefighters arrived in the nick of time.",
+     "tr": "İtfaiye tam son anda yetişti."
+    },
+    {
+     "en": "I found my passport in the nick of time.",
+     "tr": "Pasaportumu son anda buldum."
+    },
+    {
+     "en": "You called in the nick of time. I was leaving!",
+     "tr": "Tam zamanında aradın. Çıkıyordum!"
+    }
+   ],
+   "gap": {
+    "text": "The dog ran into the road, but she stopped the car in the ___ of time.",
+    "options": [
+     "nick",
+     "tick",
+     "neck"
+    ]
+   },
+   "reply": {
+    "line": "Did you get to the museum before it closed?",
+    "options": [
+     "Yes, in the nick of time. It closed one minute later!",
+     "Yes, in the nick of time. We were three hours early.",
+     "Nick has a watch."
+    ],
+    "why": "Üç saat erken gelen “son anda” gelmiş olmaz."
+   },
+   "fits": [
+    {
+     "tr": "Süt taşmadan bir saniye önce ocağı kapattın.",
+     "yes": true,
+     "why": "Son anda kurtardın."
+    },
+    {
+     "tr": "Derse her zamanki gibi on dakika önce geldin.",
+     "yes": false,
+     "why": "Rahat rahat: “early”."
+    },
+    {
+     "tr": "Uçağın kapısı kapanırken içeri girdiniz.",
+     "yes": true,
+     "why": "Ucu ucuna!"
+    }
+   ],
+   "fix": {
+    "text": "We caught the bus at the nick of time.",
+    "wrong": "at",
+    "right": "in",
+    "why": "Kalıp “in” ile başlar."
+   }
+  },
+  "x20": {
+   "guess": [
+    "Geç olsun, güç olmasın.",
+    "Bir daha geç kalma.",
+    "Hiç geç kalmam."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Çok eski bir düşünce: benzeri Latincede bile var. İngilizcede 1300'lerin sonunda, Chaucer'ın hikâyelerinde geçiyor."
+   },
+   "register": 3,
+   "use": [
+    "Geç gelen ama yine de sevindiren şeyler için"
+   ],
+   "avoid": "Karşındakinin canı sıkkınsa söyleme; iğneleyici duyulur.",
+   "related": [
+    {
+     "en": "It's never too late.",
+     "tr": "Hiçbir şey için geç değil."
+    },
+    {
+     "en": "The early bird catches the worm.",
+     "tr": "Tersi: erken davranan kazanır."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Your letter came today. Better late than never!",
+     "tr": "Mektubun bugün geldi. Geç olsun, güç olmasın!"
+    },
+    {
+     "en": "He said sorry after a year. Better late than never.",
+     "tr": "Bir yıl sonra özür diledi. Hiç yoktan iyidir."
+    },
+    {
+     "en": "My answer is late, but better late than never.",
+     "tr": "Cevabım geç geldi ama hiç gelmemesinden iyidir."
+    }
+   ],
+   "gap": {
+    "text": "She answered my message after two weeks. Better late than ___!",
+    "options": [
+     "never",
+     "ever",
+     "now"
+    ]
+   },
+   "reply": {
+    "line": "I finally watched the film you told me about in 2020!",
+    "options": [
+     "Better late than never! Did you like it?",
+     "Better late than never! You watched it too early.",
+     "I'm never late."
+    ],
+    "why": "Geç ama yaptı; “çok erken” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Kuzenin düğün hediyesini bir yıl sonra getirdi.",
+     "yes": true,
+     "why": "Geç ama geldi."
+    },
+    {
+     "tr": "Otobüsü kaçırdın, artık başka otobüs yok.",
+     "yes": false,
+     "why": "Olmadı ki; “never” gerçekleşti."
+    },
+    {
+     "tr": "Annen kırk yaşında bisiklete binmeyi öğrendi.",
+     "yes": true,
+     "why": "Geç başlamak da güzel."
+    }
+   ],
+   "fix": {
+    "text": "Better later than never!",
+    "wrong": "later",
+    "right": "late",
+    "why": "Kalıp “late” ile söylenir."
+   }
+  },
+  "x21": {
+   "guess": [
+    "Doğrudan söyle!",
+    "Bahçeyi kazma!",
+    "Bağırma!"
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Ortaçağ kuş avından gelir: yardımcılar çalıların çevresine vurup kuşları havalandırırdı. Asıl iş olan yakalamaya geçmeden, etrafta oyalanmak yani. 1440 civarından örneği var."
+   },
+   "register": 1,
+   "use": [
+    "Biri asıl konuya bir türlü gelemeyince"
+   ],
+   "avoid": "Kötü haber vermeye çalışan birine sert gelebilir; “Please just tell me” daha yumuşak.",
+   "related": [
+    {
+     "en": "Get to the point.",
+     "tr": "Aynı anlam, daha sert: sadede gel."
+    },
+    {
+     "en": "Let me be honest.",
+     "tr": "Kendin için: açık konuşayım."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I won't beat around the bush: I need your help.",
+     "tr": "Lafı dolandırmayacağım: yardımına ihtiyacım var."
+    },
+    {
+     "en": "She never beats around the bush.",
+     "tr": "O hiç lafı dolandırmaz."
+    },
+    {
+     "en": "Stop beating around the bush. Yes or no?",
+     "tr": "Lafı dolandırma. Evet mi, hayır mı?"
+    }
+   ],
+   "gap": {
+    "text": "Tell me the truth and don't beat around the ___!",
+    "options": [
+     "bush",
+     "tree",
+     "garden"
+    ]
+   },
+   "reply": {
+    "line": "Er... your cake was... interesting... very... brown.",
+    "options": [
+     "Don't beat around the bush. Did I burn it?",
+     "Thanks for being so direct! Don't beat around the bush.",
+     "The bush is green."
+    ],
+    "why": "Söylemekten kaçıyor; doğrudan sorarsın."
+   },
+   "fits": [
+    {
+     "tr": "Kuzenin para isteyecek ama önce yarım saat havadan söz ediyor.",
+     "yes": true,
+     "why": "Asıl konudan kaçıyor."
+    },
+    {
+     "tr": "Arkadaşın hemen “Kitabını kaybettim” dedi.",
+     "yes": false,
+     "why": "Zaten doğrudan söyledi."
+    },
+    {
+     "tr": "Annen kötü bir haberi bir türlü söyleyemiyor.",
+     "yes": true,
+     "why": "Lafı dolandırıyor; ama kibarca sor."
+    }
+   ],
+   "fix": {
+    "text": "Stop beat around the bush!",
+    "wrong": "beat",
+    "right": "beating",
+    "why": "“Stop” sonrasında -ing gelir."
+   }
+  },
+  "x22": {
+   "guess": [
+    "Pot kırdım.",
+    "Dişimi kırdım.",
+    "Yoga yaptım."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "Önce 1700'lerde “ayağını içine sokmak” (put your foot in it) vardı: bilmeden çamura basmak gibi. “In my mouth” hâli 1900'lerin başında ABD'de yayıldı."
+   },
+   "register": 1,
+   "use": [
+    "İstemeden kırıcı ya da utandırıcı bir şey söyleyince"
+   ],
+   "avoid": "Bilerek kırıcı konuştuysan olmaz; bunun adı pot değil.",
+   "related": [
+    {
+     "en": "I said the wrong thing.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "I didn't mean it like that.",
+     "tr": "Öyle demek istemedim."
+    }
+   ],
+   "examples": [
+    {
+     "en": "I put my foot in my mouth when I asked about his exam.",
+     "tr": "Sınavını sorunca pot kırdım."
+    },
+    {
+     "en": "Think first, or you'll put your foot in your mouth.",
+     "tr": "Önce düşün, yoksa pot kırarsın."
+    },
+    {
+     "en": "She put her foot in her mouth and apologised.",
+     "tr": "Pot kırdı ve özür diledi."
+    }
+   ],
+   "gap": {
+    "text": "I asked her age in front of everyone. I put my ___ in my mouth!",
+    "options": [
+     "foot",
+     "hand",
+     "finger"
+    ]
+   },
+   "reply": {
+    "line": "Did you really ask the bride's name at the wedding?",
+    "options": [
+     "Yes, I put my foot in my mouth.",
+     "Yes, I put my foot in my mouth. Everyone was so happy with me.",
+     "My shoes are new."
+    ],
+    "why": "Pot kırınca ortam bozulur; herkes memnun olmaz."
+   },
+   "fits": [
+    {
+     "tr": "Kel amcana şampuan hediye ettin, sonra ne dediğini fark ettin.",
+     "yes": true,
+     "why": "İstemeden utandırdın."
+    },
+    {
+     "tr": "Kardeşinle bilerek dalga geçtin.",
+     "yes": false,
+     "why": "Bilerek yaptın; pot değil."
+    },
+    {
+     "tr": "Mutfakta bir tencere kırdın.",
+     "yes": false,
+     "why": "Türkçedeki “pot” gerçek kap değil!"
+    }
+   ],
+   "fix": {
+    "text": "I putted my foot in my mouth.",
+    "wrong": "putted",
+    "right": "put",
+    "why": "“Put” geçmişte de değişmez."
+   }
+  },
+  "x23": {
+   "guess": [
+    "Pireyi deve yapma.",
+    "Dağa tırmanma.",
+    "Bahçeyi kazma."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "İlk örneği 1548'de, Nicholas Udall'ın bir çevirisinde. Latincede bunun yerine “sinekten fil yapmak” denirdi. Bizde pire deve olur."
+   },
+   "register": 2,
+   "use": [
+    "Küçük bir sorun büyütülünce"
+   ],
+   "avoid": "Gerçekten zor bir durumdaki kişiye söyleme; derdini küçümsemiş olursun.",
+   "related": [
+    {
+     "en": "It's no big deal.",
+     "tr": "Büyütülecek bir şey değil."
+    },
+    {
+     "en": "You're overreacting.",
+     "tr": "Aynı anlam, daha doğrudan."
+    }
+   ],
+   "examples": [
+    {
+     "en": "You lost one button. Don't make a mountain out of a molehill.",
+     "tr": "Bir düğmen koptu. Pireyi deve yapma."
+    },
+    {
+     "en": "The newspapers are making a mountain out of a molehill.",
+     "tr": "Gazeteler pireyi deve yapıyor."
+    },
+    {
+     "en": "He always makes a mountain out of a molehill.",
+     "tr": "Her zaman pireyi deve yapar."
+    }
+   ],
+   "gap": {
+    "text": "It's one small mistake. Don't make a ___ out of a molehill.",
+    "options": [
+     "mountain",
+     "camel",
+     "river"
+    ]
+   },
+   "reply": {
+    "line": "There's a typo in my message! This is a disaster!",
+    "options": [
+     "It's one letter. Don't make a mountain out of a molehill.",
+     "Don't make a mountain out of a molehill. It really is a disaster.",
+     "Moles are small animals."
+    ],
+    "why": "Küçük olduğunu düşünüyorsan söylersin; “gerçekten felaket” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Kuzenin saçının bir teli dik durduğu için fotoğraf çektirmiyor.",
+     "yes": true,
+     "why": "Küçücük bir şeyi büyütüyor."
+    },
+    {
+     "tr": "Komşunun evini su bastı.",
+     "yes": false,
+     "why": "Bu gerçekten büyük bir sorun."
+    },
+    {
+     "tr": "Kardeşin çorbası azıcık soğudu diye sofradan kalktı.",
+     "yes": true,
+     "why": "Büyütülecek şey değil."
+    }
+   ],
+   "fix": {
+    "text": "Don't make a mountain from a molehill.",
+    "wrong": "from",
+    "right": "out of",
+    "why": "Bu kalıpta “out of” kullanılır."
+   }
+  },
+  "x24": {
+   "guess": [
+    "Şaka yapıyorsun!",
+    "Canımı acıtıyorsun!",
+    "Beni düşürüyorsun!"
+   ],
+   "origin": {
+    "status": "unknown",
+    "tr": "1800'lerden beri kullanılıyor, kökeni bilinmiyor. “Hırsızlar kurbanlarının bacağını çekerdi” hikâyesinin kanıtı yok."
+   },
+   "register": 1,
+   "use": [
+    "İnanılmaz bir şey duyunca",
+    "Şaka yaptığını açıklarken"
+   ],
+   "avoid": "Biri ciddi bir derdini anlatıyorsa söyleme; ona inanmadığını düşünür.",
+   "related": [
+    {
+     "en": "Are you kidding?",
+     "tr": "Aynı anlam, çok sık duyulur."
+    },
+    {
+     "en": "I'm serious.",
+     "tr": "Tersi: ciddiyim."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Relax, he's only pulling your leg.",
+     "tr": "Sakin ol, sana takılıyor."
+    },
+    {
+     "en": "Is this true, or are you pulling my leg?",
+     "tr": "Bu doğru mu, yoksa dalga mı geçiyorsun?"
+    },
+    {
+     "en": "My uncle loves pulling our legs.",
+     "tr": "Dayım bize takılmaya bayılır."
+    }
+   ],
+   "gap": {
+    "text": "You met a talking parrot? You're pulling my ___!",
+    "options": [
+     "leg",
+     "ear",
+     "hair"
+    ]
+   },
+   "reply": {
+    "line": "I ate twenty pancakes for breakfast.",
+    "options": [
+     "Twenty? You're pulling my leg!",
+     "You're pulling my leg. I completely believe you.",
+     "Ouch, my leg!"
+    ],
+    "why": "İnanmadığın için söylersin."
+   },
+   "fits": [
+    {
+     "tr": "Deden “Gençken ayı güreştirdim” deyip göz kırpıyor.",
+     "yes": true,
+     "why": "Sana takılıyor."
+    },
+    {
+     "tr": "Doktor bacağını muayene ediyor.",
+     "yes": false,
+     "why": "Gerçek bacak."
+    },
+    {
+     "tr": "Biri arkadaşını ağlatana kadar alay ediyor.",
+     "yes": false,
+     "why": "Bu zararsız şaka değil."
+    }
+   ],
+   "fix": {
+    "text": "You're pulling my foot!",
+    "wrong": "foot",
+    "right": "leg",
+    "why": "Çekilen ayak değil, bacak: leg."
+   }
+  },
+  "x25": {
+   "guess": [
+    "Asla olmaz!",
+    "Uçağa binince!",
+    "Yarın sabah!"
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "John Withals'ın 1616 tarihli sözlüğünde “domuzlar kuyruklarını öne alıp uçar” diye bir söz var. Yani dört yüz yıldır uçamıyorlar."
+   },
+   "register": 1,
+   "use": [
+    "Olmayacak bir şey sorulunca"
+   ],
+   "avoid": "Birinin hayalini anlattığı anda söyleme; hevesini kırarsın.",
+   "related": [
+    {
+     "en": "No way!",
+     "tr": "Kısaca: hayatta olmaz."
+    },
+    {
+     "en": "Never say never.",
+     "tr": "Tersi: asla asla deme."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My cat will like the vet when pigs fly.",
+     "tr": "Kedim veterineri ancak balık kavağa çıkınca sever."
+    },
+    {
+     "en": "Dad, dancing? When pigs fly!",
+     "tr": "Babam mı dans edecek? Balık kavağa çıkınca!"
+    },
+    {
+     "en": "He'll arrive early when pigs fly.",
+     "tr": "O erken gelecek, öyle mi? Hiç sanmam!"
+    }
+   ],
+   "gap": {
+    "text": "“Will she lend you her car?” “Yes, when ___ fly!”",
+    "options": [
+     "pigs",
+     "cows",
+     "fish"
+    ]
+   },
+   "reply": {
+    "line": "Will Dad let us paint the car pink?",
+    "options": [
+     "Ha! When pigs fly.",
+     "When pigs fly. He already said yes.",
+     "Pigs are pink."
+    ],
+    "why": "Asla olmayacak şeye söylenir; “evet dedi” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Tembel kuzenin “Yarın maraton koşacağım” diyor.",
+     "yes": true,
+     "why": "Olmayacak iş!"
+    },
+    {
+     "tr": "Uçağınız akşam altıda kalkıyor.",
+     "yes": false,
+     "why": "Bu kesin olacak."
+    },
+    {
+     "tr": "Kedinin banyo yapmayı seveceğini söylüyorlar.",
+     "yes": true,
+     "why": "Çok zor görünüyor."
+    }
+   ],
+   "fix": {
+    "text": "He'll apologise when pigs will fly.",
+    "wrong": "will fly",
+    "right": "fly",
+    "why": "“When” sonrasında “will” gelmez."
+   }
+  },
+  "x26": {
+   "guess": [
+    "Zaman ne çabuk geçti!",
+    "Uçak kalktı!",
+    "Saat bozuldu!"
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Latincesi “tempus fugit”: zaman kaçıp gidiyor. Roma şairi Vergilius'un bir dizesinden kalma. Eski saatlerin üstünde hâlâ görebilirsin."
+   },
+   "register": 3,
+   "use": [
+    "Zamanın hızlı geçtiğine şaşırınca"
+   ],
+   "avoid": "Sıkıcı bir bekleyişte olmaz; orada zaman geçmek bilmez.",
+   "related": [
+    {
+     "en": "Where did the time go?",
+     "tr": "Aynı şaşkınlık: zaman nereye gitti?"
+    },
+    {
+     "en": "Time is dragging.",
+     "tr": "Tersi: zaman geçmek bilmiyor."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Time flies when you're having fun.",
+     "tr": "Eğlenirken zaman uçup gider."
+    },
+    {
+     "en": "Is it December already? Time flies!",
+     "tr": "Aralık oldu mu bile? Zaman uçup gidiyor!"
+    },
+    {
+     "en": "Time flew during the concert.",
+     "tr": "Konser boyunca zaman su gibi aktı."
+    }
+   ],
+   "gap": {
+    "text": "Our holiday is over already. Time ___!",
+    "options": [
+     "flies",
+     "fly",
+     "runs"
+    ]
+   },
+   "reply": {
+    "line": "Can you believe it's been a year since we met?",
+    "options": [
+     "Really? Time flies!",
+     "Time flies. It was a very slow year.",
+     "It's half past two."
+    ],
+    "why": "“Çok yavaş bir yıldı” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Eğlenceli bir filmde iki saatin geçtiğini anlamadın.",
+     "yes": true,
+     "why": "Zaman uçtu."
+    },
+    {
+     "tr": "Dişçide bir dakika bir saat gibi geldi.",
+     "yes": false,
+     "why": "Orada zaman geçmek bilmedi."
+    },
+    {
+     "tr": "Eski fotoğraflara bakıp “Ne kadar küçükmüşüz” diyorsunuz.",
+     "yes": true,
+     "why": "Yıllar hızla geçmiş."
+    }
+   ],
+   "fix": {
+    "text": "I can't believe it's June. Time fly!",
+    "wrong": "fly",
+    "right": "flies",
+    "why": "“Time” tekildir: flies."
+   }
+  },
+  "x27": {
+   "guess": [
+    "Birbirimize çok benziyoruz.",
+    "Bezelye yemeyi severiz.",
+    "Küçük bir evde yaşıyoruz."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "Aynı kabuktaki bezelyeleri ayırt etmek zordur. Benzetme 1580'de John Lyly'nin bir kitabında geçiyor. Bizde elma ikiye bölünür."
+   },
+   "register": 2,
+   "use": [
+    "Çok benzeyen iki kişi için",
+    "Hep birlikte gezen dostlar için"
+   ],
+   "avoid": "Yalnızca aynı renk kazak giyen iki yabancı için fazla güçlü kalır.",
+   "related": [
+    {
+     "en": "They're very alike.",
+     "tr": "Mecazsız hâli."
+    },
+    {
+     "en": "They're like chalk and cheese.",
+     "tr": "Tersi (İngiltere): hiç benzemezler."
+    }
+   ],
+   "examples": [
+    {
+     "en": "My aunt and my mum are like two peas in a pod.",
+     "tr": "Teyzemle annem bir elmanın iki yarısı gibi."
+    },
+    {
+     "en": "You two are like two peas in a pod!",
+     "tr": "Siz ikiniz bir elmanın iki yarısısınız!"
+    },
+    {
+     "en": "The puppies look like two peas in a pod.",
+     "tr": "Yavru köpekler birbirinin tıpatıp aynısı."
+    }
+   ],
+   "gap": {
+    "text": "Ella and her sister like all the same things. They're like two ___ in a pod.",
+    "options": [
+     "peas",
+     "beans",
+     "apples"
+    ]
+   },
+   "reply": {
+    "line": "You and Sam finished each other's sentences!",
+    "options": [
+     "I know, we're like two peas in a pod.",
+     "We're like two peas in a pod. We have nothing in common.",
+     "I had peas for lunch."
+    ],
+    "why": "“Ortak yanımız yok” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Dedenle baban aynı yürüyor, aynı gülüyor.",
+     "yes": true,
+     "why": "Çok benziyorlar."
+    },
+    {
+     "tr": "Kardeşin sporu, sen kitabı seviyorsun; hiç anlaşamıyorsunuz.",
+     "yes": false,
+     "why": "O “chalk and cheese”."
+    },
+    {
+     "tr": "İki arkadaş aynı şakaya aynı anda gülüyor.",
+     "yes": true,
+     "why": "Kafa yapıları aynı."
+    }
+   ],
+   "fix": {
+    "text": "We're like two pea in a pod.",
+    "wrong": "pea",
+    "right": "peas",
+    "why": "İki tane: peas."
+   }
+  },
+  "x29": {
+   "guess": [
+    "Kötü görünüyordu ama iyi oldu.",
+    "Kostüm giydim.",
+    "Çok kötü bitti."
+   ],
+   "origin": {
+    "status": "known",
+    "tr": "“Disguise” kılık değiştirme demek: iyi şey, kötü bir şeyin kılığına girmiş. İngiliz yazar James Hervey 1746'da kullandı."
+   },
+   "register": 3,
+   "use": [
+    "Kötü başlayan bir şey iyi bitince"
+   ],
+   "avoid": "Acısı taze olan birine söyleme; bunu demek ona düşer.",
+   "related": [
+    {
+     "en": "It turned out well.",
+     "tr": "Mecazsız: sonu iyi oldu."
+    },
+    {
+     "en": "Every cloud has a silver lining.",
+     "tr": "Yakın anlam: her kötülükte iyi bir yan vardır."
+    }
+   ],
+   "examples": [
+    {
+     "en": "The rain was a blessing in disguise. We stayed in and talked for hours.",
+     "tr": "Yağmur aslında iyi oldu. Evde kalıp saatlerce konuştuk."
+    },
+    {
+     "en": "Breaking my arm was a blessing in disguise. I started drawing.",
+     "tr": "Kolumu kırmam hayırlı oldu. Resim yapmaya başladım."
+    },
+    {
+     "en": "Maybe it's a blessing in disguise.",
+     "tr": "Belki de böylesi daha hayırlı."
+    }
+   ],
+   "gap": {
+    "text": "We missed the film, but we found a great café. It was a blessing in ___!",
+    "options": [
+     "disguise",
+     "surprise",
+     "costume"
+    ]
+   },
+   "reply": {
+    "line": "I'm sorry that you didn't get into that course.",
+    "options": [
+     "It was a blessing in disguise. I found a much better one.",
+     "It was a blessing in disguise. My life is terrible now.",
+     "I like costumes."
+    ],
+    "why": "Sonunda iyi bir şey olması gerekir."
+   },
+   "fits": [
+    {
+     "tr": "Yanlış otobüse bindin, orada en yakın arkadaşınla tanıştın.",
+     "yes": true,
+     "why": "Kötü başladı, güzel bitti."
+    },
+    {
+     "tr": "Piyangodan ikramiye çıktı.",
+     "yes": false,
+     "why": "Baştan sona iyi; kılık değiştirmemiş."
+    },
+    {
+     "tr": "Bisikletin çalındı ve bir daha bulunmadı.",
+     "yes": false,
+     "why": "Henüz iyi bir yanı yok."
+    }
+   ],
+   "fix": {
+    "text": "It was a blessed in disguise.",
+    "wrong": "blessed",
+    "right": "blessing",
+    "why": "İsim gerekir: a blessing."
+   }
+  },
+  "x28": {
+   "guess": [
+    "Seni desteklerim.",
+    "Sırtın ağrıyor.",
+    "Çantan bende."
+   ],
+   "origin": {
+    "status": "likely",
+    "tr": "Sırtını göremezsin; tehlike oradan gelebilir. Biri “sırtın bende” diyorsa göremediğin yeri o koruyordur. Söz, ABD'de askerler ve sporcular arasında yayılmış görünüyor."
+   },
+   "register": 1,
+   "use": [
+    "Destek verirken, cesaret isterken"
+   ],
+   "avoid": "Tutamayacağın bir söz verme: bunu diyen gerçekten yanında durmalı.",
+   "related": [
+    {
+     "en": "I'm here for you.",
+     "tr": "Daha duygusal: yanındayım."
+    },
+    {
+     "en": "You can count on me.",
+     "tr": "Bana güvenebilirsin."
+    }
+   ],
+   "examples": [
+    {
+     "en": "Real friends have your back.",
+     "tr": "Gerçek arkadaşlar sana destek olur."
+    },
+    {
+     "en": "Say what you think. I've got your back.",
+     "tr": "Düşündüğünü söyle. Arkandayım."
+    },
+    {
+     "en": "My team always has my back.",
+     "tr": "Takımım hep yanımdadır."
+    }
+   ],
+   "gap": {
+    "text": "Don't be afraid. I've got your ___!",
+    "options": [
+     "back",
+     "bag",
+     "neck"
+    ]
+   },
+   "reply": {
+    "line": "I'm going to tell them the truth, but I'm nervous.",
+    "options": [
+     "Do it. I've got your back.",
+     "I've got your back, but you're alone now.",
+     "My back is fine, thanks."
+    ],
+    "why": "Destek verip yalnız bırakmak çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Kuzenin yeni mahallede kimseyi tanımıyor, onu yalnız bırakmayacaksın.",
+     "yes": true,
+     "why": "Destek sözü."
+    },
+    {
+     "tr": "Arkadaşının sırtı kaşınıyor.",
+     "yes": false,
+     "why": "Gerçek sırt."
+    },
+    {
+     "tr": "Kardeşin aileye zor bir şey söyleyecek, yanında duruyorsun.",
+     "yes": true,
+     "why": "Tam güven verme anı."
+    }
+   ],
+   "fix": {
+    "text": "Don't worry, I've got you back.",
+    "wrong": "you",
+    "right": "your",
+    "why": "Onun sırtı: your back."
+   }
+  },
+  "x30": {
+   "guess": [
+    "Haberleşelim!",
+    "Elimi tut!",
+    "Sakın dokunma!"
+   ],
+   "origin": {
+    "status": "plain",
+    "tr": "“Touch” burada dokunmak değil, bağlantı demek: telin ucunu bırakma! Kopunca da “lose touch” (bağlantıyı kaybetmek) denir."
+   },
+   "register": 3,
+   "use": [
+    "Vedalaşırken",
+    "Mesaj ve kart sonunda"
+   ],
+   "avoid": "Yarın yine göreceğin birine söylersen garip kaçar; “See you tomorrow!” de.",
+   "related": [
+    {
+     "en": "Stay in touch!",
+     "tr": "Birebir aynı."
+    },
+    {
+     "en": "We lost touch.",
+     "tr": "Tersi: bağlantımız koptu."
+    }
+   ],
+   "examples": [
+    {
+     "en": "We moved, but I keep in touch with my old neighbours.",
+     "tr": "Taşındık ama eski komşularımla haberleşiyorum."
+    },
+    {
+     "en": "Let's keep in touch by email.",
+     "tr": "E-postayla haberleşelim."
+    },
+    {
+     "en": "It was nice to meet you. Keep in touch!",
+     "tr": "Tanıştığımıza sevindim. Haberleşelim!"
+    }
+   ],
+   "gap": {
+    "text": "I'll miss you. Please keep in ___!",
+    "options": [
+     "touch",
+     "hand",
+     "call"
+    ]
+   },
+   "reply": {
+    "line": "This is my last day at the summer school.",
+    "options": [
+     "I'll miss you! Let's keep in touch.",
+     "Keep in touch! I don't want to hear from you.",
+     "Don't touch my bag."
+    ],
+    "why": "Haberleşmek istersin; “duymak istemiyorum” ile çelişir."
+   },
+   "fits": [
+    {
+     "tr": "Yazlıktaki arkadaşınla eylülde vedalaşıyorsun.",
+     "yes": true,
+     "why": "Uzun süre görüşmeyeceksiniz."
+    },
+    {
+     "tr": "Müzede heykele yaklaşan kardeşini uyarıyorsun.",
+     "yes": false,
+     "why": "O “Don't touch!”"
+    },
+    {
+     "tr": "Uçakta tanıştığın biriyle numaralarınızı paylaştınız.",
+     "yes": true,
+     "why": "Bağlantı kurmak istiyorsunuz."
+    }
+   ],
+   "fix": {
+    "text": "Let's keep on touch after the camp.",
+    "wrong": "on",
+    "right": "in",
+    "why": "Kalıp “in” ile: keep in touch."
+   }
+  }
+ }
+}

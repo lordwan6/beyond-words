@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "instructions_tr": {
+    "part_a": "Her soruda ifadenin anlamını seç.",
+    "part_b": "Durumu oku ve İngilizce bir cümle yaz."
+  },
+  "part_a": [
+    {"id": "ta01", "expression_id": "e01", "question": "Ali says \"I'm in seventh heaven\". How does he feel?", "options": ["Sad", "Very happy", "Sleepy", "Angry"], "answer": 1},
+    {"id": "ta02", "expression_id": "e02", "question": "\"A piece of cake\" means something is…", "options": ["very easy", "tasty", "expensive", "boring"], "answer": 0},
+    {"id": "ta03", "expression_id": "e03", "question": "To \"break the ice\" means to…", "options": ["make ice", "be cold", "make people relaxed", "break a window"], "answer": 2},
+    {"id": "ta04", "expression_id": "e04", "question": "\"I'm all ears\" means…", "options": ["I can't hear", "I am listening", "My ears hurt", "I am tired"], "answer": 1}
+  ],
+  "part_b": [
+    {"id": "tb01", "expression_id": "e01", "situation_tr": "Kaybolan kedin eve döndü.", "situation_en": "Your lost cat came back home.", "rater_note": "Must show great happiness.", "in_test": true},
+    {"id": "tb02", "expression_id": "e02", "situation_tr": "Ödev çok kolaydı.", "situation_en": "The homework was very easy.", "rater_note": "Must mean easy.", "in_test": false},
+    {"id": "tb03", "expression_id": "e03", "situation_tr": "Okul gezisinde otobüstesin, kimse konuşmuyor.", "situation_en": "You are on the bus for a school trip, and nobody is talking.", "rater_note": "Must be about starting a conversation.", "in_test": true},
+    {"id": "tb04", "expression_id": "e04", "situation_tr": "Arkadaşın bir hikâye anlatmak istiyor.", "situation_en": "Your friend wants to tell you a story, \"a long one\".", "rater_note": "Must show listening.", "in_test": false}
+  ]
+}
