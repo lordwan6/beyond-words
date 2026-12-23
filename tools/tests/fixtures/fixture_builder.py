@@ -1,9 +1,8 @@
-"""Programmatic, contract-conformant test content (docs/contracts.md §3).
+"""Builds the JSON fixtures for the tool tests (formats: docs/contracts.md §3).
 
-The real content lives in public/data/. These fixtures are SYNTHETIC: every
-"expression" is a made-up "<colour> <animal>" phrase so that patterns,
-positive/negative examples and situations can be generated without hand-writing
-30 idioms. They are deliberately small but pass tools/validate_content.py.
+The real content is in public/data/. Here every "expression" is a made-up
+"<colour> <animal>" phrase, so the 30 entries can be built in a loop.
+The result passes tools/validate_content.py.
 
     python tools/tests/fixtures/fixture_builder.py      # (re)writes the *.json next to this file
 """

@@ -1,4 +1,4 @@
-// art.js — uygulamadaki tüm çizimler (SVG). Dışarıdan resim dosyası yüklenmez, çevrimdışı da çalışır.
+// art.js: uygulamadaki tüm çizimler (SVG). Dışarıdan resim dosyası yüklenmez, çevrimdışı da çalışır.
 //
 // Fikir: Bezelye her İngilizce ifadeyi KELİMESİ KELİMESİNE anlar. "I'm over the moon" → gerçekten ayın üstünde.
 // Çizim komik (yanlış) anlamı gösterir; gerçek anlamı kartta öğrenci kendisi açar.
@@ -86,85 +86,85 @@ const dog = (x, y, rot) => `<g transform="translate(${x} ${y}) rotate(${rot})"><
 
 // --- 20 ifadenin kelimesi kelimesine çizimleri (320x240) ---------------------
 const PICTURES = {
-  // No worries — "Hiç endişeler yok"
+  // No worries: "Hiç endişeler yok"
   e02: sunShape(258, 54, 26, C.cream, C.orange) + `<path d="M20 178Q50 164 80 178T140 178T200 178T260 178T320 178V240H0V178Z" fill="${C.blue}"/>`
     + pea(146, 128, 46, "shades", { limbs: "M-34 18L-58 6M34 18L56 -6" })
     + `<path d="M76 168A74 25 0 0 0 220 168A74 30 0 0 1 76 168Z" fill="${C.white}"/><ellipse cx="148" cy="172" rx="76" ry="22" fill="${C.red}"/><path d="M92 158L112 154L118 192L98 187ZM184 153L206 158L200 187L180 192Z" fill="#fff"/><path d="M0 200Q30 188 60 200T120 200T180 200T240 200T320 200V240H0Z" fill="${C.blueDark}"/>`
     + `<g transform="translate(206 104)"><path d="M-8 -14H14L10 16H-4Z" fill="#fff"/><path d="M-6 -4H12L10 16H-4Z" fill="${C.orange}"/>${line("M4 -14L12 -30", 4, C.red)}</g>`,
-  // Take your time — "Zamanını al"
+  // Take your time: "Zamanını al"
   e04: shadow(150, 214, 96) + clockFace(196, 104, 62) + pea(104, 134, 46, "happy", { limbs: `M-34 14L-50 32M36 6L62 -14M32 22L58 24${LEGS}` })
     + `<circle cx="172" cy="40" r="11" fill="${C.sun}"/><circle cx="222" cy="40" r="11" fill="${C.sun}"/><rect x="190" y="26" width="12" height="16" rx="5" fill="${C.redDark}"/>`,
-  // It's on the tip of my tongue — "Dilimin ucunun üstünde"
+  // It's on the tip of my tongue: "Dilimin ucunun üstünde"
   e05: shadow(118, 218, 78) + pea(116, 128, 76, "wow") + `<path d="M116 152Q150 196 250 162" fill="none" stroke="${C.red}" stroke-width="30" stroke-linecap="round"/><path d="M128 162Q168 184 238 164" fill="none" stroke="${C.redDark}" stroke-width="4" stroke-linecap="round" opacity=".55"/>`
     + `<g transform="translate(232 92) rotate(6)"><rect width="52" height="52" rx="12" fill="#fff"/><path d="M17 20Q18 10 27 11Q37 13 34 22Q32 27 26 29V33" fill="none" stroke="${C.blue}" stroke-width="6" stroke-linecap="round"/><circle cx="26" cy="42" r="3.8" fill="${C.blue}"/></g>`,
-  // Can you give me a hand? — "Bana bir el verebilir misin?"
+  // Can you give me a hand? "Bana bir el verebilir misin?"
   e06: shadow(166, 214, 112) + `<g transform="translate(210 118)"><rect x="-14" y="6" width="28" height="60" fill="${C.blue}"/><rect x="-20" y="-2" width="40" height="13" rx="6" fill="#fff"/><g fill="${C.cream}"><rect x="-27" y="-48" width="54" height="50" rx="20"/><rect x="-27" y="-82" width="13" height="50" rx="6.5"/><rect x="-13.500" y="-92" width="13" height="58" rx="6.500"/><rect x="0" y="-90" width="13" height="56" rx="6.500"/><rect x="14" y="-80" width="13" height="48" rx="6.500"/><rect x="18" y="-34" width="34" height="14" rx="7" transform="rotate(-32 18 -34)"/></g></g>`
     + `<path d="M158 160H262L252 212H168Z" fill="${C.red}"/><rect x="150" y="150" width="120" height="20" rx="7" fill="${C.redDark}"/><rect x="202" y="150" width="17" height="62" fill="${C.sun}"/>`
     + pea(88, 142, 42, "wow", { limbs: `M-34 14L-50 -2M34 14L56 0${LEGS}` }),
-  // My bad — "Benim kötüm"
+  // My bad: "Benim kötüm"
   e07: shadow(162, 214, 116) + `<g transform="translate(218 206)"><path d="M-46 4L-40 -34L-20 -22L-8 -44L6 -18L14 4Z" fill="${C.blue}"/><path d="M-34 -10L-14 -6L-8 -18L2 -8L8 -8" fill="none" stroke="#fff" stroke-width="5"/><path d="M22 4L38 -26L52 4Z" fill="${C.blue}"/><path d="M-66 4L-58 -14L-48 4Z" fill="${C.blueDark}"/></g>`
     + `<g transform="translate(236 112) rotate(24)"><path d="M0 0Q-10 -26 -2 -52" fill="none" stroke="${C.leaf}" stroke-width="5" stroke-linecap="round"/><g fill="${C.pink}"><circle cx="-14" cy="-58" r="11"/><circle cx="8" cy="-66" r="11"/><circle cx="12" cy="-48" r="11"/><circle cx="-6" cy="-44" r="11"/></g><circle cx="0" cy="-55" r="9" fill="${C.sun}"/></g>`
     + pea(104, 134, 48, "oops", { limbs: `M-34 14L-56 -8M34 14L58 -6${LEGS}` }),
-  // Break the ice — "Buzu kır"
+  // Break the ice: "Buzu kır"
   e09: shadow(170, 216, 116) + `<path d="M150 116L196 90L272 104L276 192L226 214L154 204Z" fill="${C.ice}"/><path d="M150 116L222 128L272 104L196 90Z" fill="#fff"/><path d="M222 128L272 104L276 192L226 214Z" fill="${C.iceDark}"/>${line("M196 98L204 118L188 138L206 154L192 174L200 192", 5)}${line("M206 154L224 160M188 138L172 134", 4)}`
     + `<path d="M146 92L132 82M158 78L150 62M176 72L178 54" stroke="${C.white}" stroke-width="6" stroke-linecap="round"/>`
     + pea(84, 142, 44, "strain", { limbs: `M-32 16L-46 34M32 8L46 -30${LEGS}` })
     + `<g transform="translate(142 92) rotate(38)"><rect x="-42" y="-5" width="58" height="10" rx="5" fill="${C.brown}"/><rect x="8" y="-22" width="24" height="44" rx="6" fill="${C.greyDark}"/></g>`,
-  // Once in a blue moon — "Bir kere mavi bir ayda"
+  // Once in a blue moon: "Bir kere mavi bir ayda"
   e11: star(48, 64, 1.5) + star(272, 48, 1.1) + star(284, 158, 1.6) + star(36, 168, 1) + star(92, 28, .8)
     + `<circle cx="162" cy="134" r="84" fill="${C.blue}"/><path d="M232 88A84 84 0 0 1 120 206A104 104 0 0 0 232 88Z" fill="${C.blueDark}"/><circle cx="112" cy="104" r="13" fill="${C.blueDark}"/><circle cx="206" cy="176" r="15" fill="#1a3ab0"/><circle cx="120" cy="182" r="9" fill="${C.blueDark}"/>`
     + `<g transform="translate(160 136) scale(1.35)">${line("M-19 -5Q-13 1 -7 -5M7 -5Q13 1 19 -5", 4, "#fff")}${line("M-7 12Q0 18 7 12", 4, "#fff")}<ellipse cx="-24" cy="8" rx="6" ry="4" fill="${C.pink}"/><ellipse cx="24" cy="8" rx="6" ry="4" fill="${C.pink}"/></g>`
     + pea(176, 36, 24, "wow", { limbs: "M-32 12L-52 4M32 12L52 2M-14 34L-20 52M14 34L20 52" }),
-  // A piece of cake — "Bir dilim kek"
+  // A piece of cake: "Bir dilim kek"
   e12: `<ellipse cx="160" cy="208" rx="122" ry="16" fill="#fff"/><path d="M64 128L236 98L262 128V194H64Z" fill="${C.cream}"/><path d="M64 128H262V146H64Z" fill="${C.pink}"/><path d="M64 164H262V178H64Z" fill="${C.brown}"/><path d="M64 128L196 80Q240 84 262 128Z" fill="#ffc2d5"/><path d="M64 128H262V140Q252 154 242 142Q232 134 222 146Q210 158 200 142Q190 134 180 144Q168 154 158 142Q148 134 138 144Q124 156 114 142Q104 134 94 144Q80 154 64 140Z" fill="#ffc2d5"/>`
     + pea(196, 66, 34, "grin", { limbs: "M-32 10L-54 -12M32 10L54 -12" }) + star(70, 72, 1) + star(272, 62, .8),
-  // It's raining cats and dogs — "Kediler ve köpekler yağıyor"
+  // It's raining cats and dogs: "Kediler ve köpekler yağıyor"
   e15: cloud(112, 40, 1.15, C.white) + cloud(222, 34, 1, "#e6ecff") + cat(58, 116, -18) + dog(262, 112, 20) + cat(230, 176, 14) + dog(92, 178, -14)
     + drop(132, 92, .8) + drop(188, 88, .8) + drop(24, 156, .8) + drop(298, 164, .8)
     + `<path d="M160 104V170Q160 180 152 180" fill="none" stroke="${C.ink}" stroke-width="5" stroke-linecap="round"/><path d="M100 146A60 52 0 0 1 220 146Q210 136 200 146Q190 136 180 146Q170 136 160 146Q150 136 140 146Q130 136 120 146Q110 136 100 146Z" fill="${C.red}"/><path d="M140 146Q142 112 160 94Q178 112 180 146Q170 136 160 146Q150 136 140 146Z" fill="${C.sun}"/>`
     + pea(160, 200, 28, "sad"),
-  // That rings a bell — "Bu bir zil çalıyor"
+  // That rings a bell: "Bu bir zil çalıyor"
   e16: line("M54 76Q36 108 50 142M32 64Q8 108 28 156M266 76Q284 108 270 142M288 64Q312 108 292 156", 6, C.white)
     + pea(172, 186, 28, "strain", { limbs: "M-18 -34L-10 -56M18 -34L8 -56" })
     + `<circle cx="160" cy="24" r="12" fill="none" stroke="${C.sunDark}" stroke-width="8"/><path d="M160 34C112 34 104 76 100 116Q98 142 78 154H242Q222 142 220 116C216 76 208 34 160 34Z" fill="${C.sun}"/><path d="M184 38C212 50 216 84 220 116Q222 142 242 154H206Q196 100 184 38Z" fill="${C.sunDark}" opacity=".7"/><rect x="70" y="146" width="180" height="16" rx="8" fill="${C.sunDark}"/><path d="M126 62Q116 84 114 112" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none" opacity=".7"/>`,
-  // You made my day! — "Günümü yaptın!"
+  // You made my day! "Günümü yaptın!"
   e17: shadow(170, 216, 108) + `<rect x="140" y="38" width="138" height="172" rx="16" fill="#fff"/><path d="M140 54A16 16 0 0 1 156 38H262A16 16 0 0 1 278 54V76H140Z" fill="${C.blue}"/><rect x="166" y="26" width="11" height="26" rx="5.500" fill="${C.ink}"/><rect x="240" y="26" width="11" height="26" rx="5.500" fill="${C.ink}"/>`
     + sunShape(210, 142, 30) + `<g transform="translate(210 142) scale(.72)">${FACES.happy}</g>`
     + pea(82, 144, 44, "grin", { limbs: `M-34 14L-52 28M34 6L62 -18${LEGS}` }) + `<g transform="translate(154 122) rotate(52)"><rect x="-4" y="-2" width="8" height="46" rx="4" fill="${C.brown}"/><rect x="-7" y="-10" width="14" height="13" rx="3" fill="${C.greyDark}"/><path d="M-7 -10Q-8 -26 2 -32Q8 -22 7 -10Z" fill="${C.sunDark}"/></g>`,
-  // I couldn't agree more — "Daha fazla katılamazdım"
+  // I couldn't agree more: "Daha fazla katılamazdım"
   e20: shadow(160, 218, 116) + `<path d="M98 88L88 116L124 92ZM222 88L232 116L196 92Z" fill="#fff"/><rect x="76" y="16" width="168" height="80" rx="24" fill="#fff"/>${line("M134 56L153 75L190 36", 14, C.leaf)}`
     + pea(92, 158, 42, "grin", { limbs: `M-34 14L-52 0M34 6L66 -8${LEGS}` }) + pea(228, 158, 42, "grin", { limbs: `M34 14L52 0M-34 6L-66 -8${LEGS}` }),
-  // Speak of the devil! — "Şeytandan bahset!"
+  // Speak of the devil! "Şeytandan bahset!"
   e21: shadow(166, 216, 112) + `<path d="M262 160Q302 160 292 122" fill="none" stroke="${C.redDark}" stroke-width="7" stroke-linecap="round"/><path d="M280 126L294 104L304 128Z" fill="${C.redDark}"/>`
     + `<g transform="translate(220 142)">${line(LEGS, 6.5, C.redDark)}${line("M-36 8L-58 -8", 6.5, C.redDark)}<path d="M-34 -28Q-46 -50 -34 -62Q-28 -42 -12 -40ZM34 -28Q46 -50 34 -62Q28 -42 12 -40Z" fill="${C.ink}"/><circle r="44" fill="${C.red}"/><path d="M38 -22A44 44 0 0 1 -15 41A60 60 0 0 0 38 -22Z" fill="${C.redDark}" opacity=".6"/>${line("M-22 -18L-7 -12M22 -18L7 -12", 5)}${dots(0, 2)}${GRIN}<path d="M-9 7L-5 13L-1 7ZM9 7L5 13L1 7Z" fill="#fff"/></g>`
     + `<g transform="translate(158 134)">${line("M0 -56V74", 6, C.ink)}${line("M-15 -62V-44Q-15 -34 0 -34Q15 -34 15 -44V-62M0 -34V-66", 6, C.ink)}</g>`
     + bubble(18, 18, 98, 54, `<circle cx="28" cy="27" r="6" fill="${C.ink}"/><circle cx="49" cy="27" r="6" fill="${C.ink}"/><circle cx="70" cy="27" r="6" fill="${C.ink}"/>`) + pea(76, 154, 40, "wow", { limbs: `M-34 14L-50 -4M34 14L50 -4${LEGS}` }),
-  // It's a small world! — "O küçük bir dünya!"
+  // It's a small world! "O küçük bir dünya!"
   e22: star(54, 60, 1.2) + star(268, 54, 1.4) + star(278, 164, .9) + star(40, 170, .9)
     + `<circle cx="160" cy="178" r="50" fill="${C.blue}"/><path d="M122 146Q138 136 150 142Q160 152 146 160Q148 176 132 178Q118 172 112 164Q114 152 122 146ZM170 172Q186 162 202 172Q206 188 194 200Q180 208 176 194Q164 186 170 172ZM138 206Q148 198 160 206Q162 220 150 227Q142 222 138 206Z" fill="${C.pea}"/><path d="M204 154A50 50 0 0 1 146 226A62 62 0 0 0 204 154Z" fill="${C.ink}" opacity=".16"/>`
     + pea(160, 74, 42, "wow", { limbs: "M-34 12L-58 20M34 12L58 20M-10 36L-8 54M10 36L8 54" }),
-  // Long time no see! — "Uzun zaman hiç görmek!"
+  // Long time no see! "Uzun zaman hiç görmek!"
   e23: shadow(160, 206, 134) + clockFace(160, 128, 58, 1.75)
     + pea(44, 146, 34, "happy", { limbs: `M34 4L54 -6M-34 10L-46 -8${LEGS}` }) + pea(276, 146, 34, "happy", { limbs: `M-34 4L-54 -6M34 10L46 -8${LEGS}` })
     + `<g transform="translate(44 141)"><rect x="-23" y="-10" width="46" height="17" rx="8" fill="${C.ink}"/></g><g transform="translate(276 141)"><rect x="-23" y="-10" width="46" height="17" rx="8" fill="${C.ink}"/></g>`,
-  // I'm over the moon — "Ayın üzerindeyim"
+  // I'm over the moon: "Ayın üzerindeyim"
   e24: star(44, 72, 1.3) + star(286, 86, 1.1) + star(262, 196, 1.3) + star(54, 184, .9)
     + `<path d="M206 118A66 66 0 1 0 222 204A56 56 0 0 1 206 118Z" fill="${C.sun}"/><circle cx="122" cy="168" r="8" fill="${C.sunDark}"/><circle cx="146" cy="204" r="6" fill="${C.sunDark}"/><circle cx="134" cy="136" r="5" fill="${C.sunDark}"/>`
     + `<path d="M56 134Q66 62 124 46" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 15"/>`
     + pea(176, 58, 40, "grin", { tilt: 10, limbs: "M-34 8L-60 -16M34 8L60 -16M-16 34L-36 50M16 34L38 46" }),
-  // I'm a bit under the weather — "Biraz havanın altındayım"
+  // I'm a bit under the weather: "Biraz havanın altındayım"
   e25: shadow(160, 220, 74) + drop(96, 122, 1) + drop(228, 118, 1) + drop(80, 168, 1) + drop(244, 170, 1) + drop(112, 206, .8) + drop(214, 210, .8)
     + pea(160, 170, 44, "sad", { limbs: "M-36 14L-52 30M36 14L52 30" }) + `<g transform="translate(170 188) rotate(-24)"><rect x="0" y="-5" width="48" height="10" rx="5" fill="#fff"/><rect x="4" y="-2" width="30" height="4" rx="2" fill="${C.red}"/></g>`
     + cloud(160, 58, 1.45, C.greyDark) + `<path d="M184 88L168 112H182L172 134L200 104H186L196 88Z" fill="${C.sun}"/>`,
-  // I'm fed up with it — "Onunla yukarı beslendim"
+  // I'm fed up with it: "Onunla yukarı beslendim"
   e26: shadow(160, 218, 84) + pea(160, 142, 58, "angry", { limbs: LEGS }) + spoon(66, 120, 74) + spoon(254, 120, -74, C.red) + spoon(92, 46, 138, C.sun) + spoon(228, 46, -138, C.pink)
     + `<circle cx="160" cy="58" r="0"/>` + line("M138 50Q130 38 138 28Q146 18 138 8M182 50Q190 38 182 28Q174 18 182 8", 6, C.white),
-  // My mouth is watering — "Ağzım sulanıyor (çiçek gibi)"
+  // My mouth is watering: "Ağzım sulanıyor (çiçek gibi)"
   e29: shadow(134, 216, 80) + pea(126, 146, 58, "open", { limbs: LEGS })
     + `<g transform="translate(262 96) rotate(-22)"><path d="M-28 -22H30V26Q30 32 24 32H-22Q-28 32 -28 26Z" fill="${C.blue}"/><path d="M30 -12Q60 -10 54 14Q48 26 30 20" fill="none" stroke="${C.blueDark}" stroke-width="8"/><path d="M-26 14L-66 -14L-60 -22L-26 -4Z" fill="${C.blueDark}"/><path d="M-56 -30L-76 -6L-66 -2L-50 -22Z" fill="${C.blueDark}"/></g>`
     + drop(190, 124, .9) + drop(178, 142, .8) + drop(162, 154, .8) + drop(146, 164, .8) + drop(196, 146, .7)
     + `<g transform="translate(94 74)"><g fill="#fff"><circle cx="-11" cy="0" r="9"/><circle cx="11" cy="0" r="9"/><circle cx="0" cy="-11" r="9"/><circle cx="0" cy="11" r="9"/></g><circle r="7.500" fill="${C.sun}"/></g>`,
-  // Hang in there! — "Orada asılı kal!"
+  // Hang in there! "Orada asılı kal!"
   e30: `<path d="M0 46Q160 78 320 46" fill="none" stroke="${C.ink}" stroke-width="5"/>`
     + `<g transform="translate(66 56)"><path d="M-22 4H22L28 66Q0 76 -28 66Z" fill="${C.red}"/><path d="M-27 48Q0 58 27 48L28 58Q0 68 -28 58Z" fill="#fff"/></g><g transform="translate(262 54)"><path d="M-20 4H4V62Q4 72 18 74Q30 78 28 88H-10Q-20 88 -20 76Z" fill="${C.blue}"/><path d="M-20 16H4V26H-20Z" fill="#fff"/></g>`
     + `<g fill="${C.sun}"><rect x="46" y="44" width="9" height="24" rx="4"/><rect x="78" y="46" width="9" height="24" rx="4"/><rect x="244" y="46" width="9" height="24" rx="4"/><rect x="258" y="44" width="9" height="24" rx="4"/></g>`

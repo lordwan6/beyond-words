@@ -1,4 +1,4 @@
-// matcher.js — bir cümlede ifadenin (veya L1 hatasının) geçip geçmediğini bulur.
+// matcher.js: bir cümlede ifadenin (veya L1 hatasının) geçip geçmediğini bulur.
 // Patterns are regex strings applied to normalize(text) with the "i" flag (contracts §2).
 
 import { normalize } from "./normalize.js";

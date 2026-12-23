@@ -1,4 +1,4 @@
-# Beyond Words — Yayına Alma Rehberi (adım adım)
+# Beyond Words: yayına alma rehberi
 
 Bu rehber, uygulamayı **ücretsiz** Firebase Spark planıyla internete koymayı anlatır.
 Sonunda uygulamanız `https://<proje-kimliği>.web.app` adresinde çalışır ve telefonlara "uygulama gibi" yüklenebilir.
@@ -19,7 +19,7 @@ Sonunda uygulamanız `https://<proje-kimliği>.web.app` adresinde çalışır ve
 
 ---
 
-## 1. Firebase projesi oluşturun (Spark — ücretsiz)
+## 1. Firebase projesi oluşturun (ücretsiz Spark planı)
 
 1. https://console.firebase.google.com adresine gidin → **Proje oluştur** (Create a project).
 2. Bir ad verin, ör. `beyond-words`. Altında görünen **proje kimliğini (project ID)** not alın
@@ -155,7 +155,7 @@ Bu komut:
 - `public/` klasörünü **Hosting**'e yükler,
 - `firestore.rules` (güvenlik kuralları) ve `firestore.indexes.json` (öğretmen panelinin sorgu dizini) dosyalarını yükler.
 
-Sonunda `Hosting URL: https://<proje-kimliği>.web.app` yazar. 🎉
+Sonunda `Hosting URL: https://<proje-kimliği>.web.app` yazar.
 Dizin (index) oluşması birkaç dakika sürebilir; bu sürede öğretmen panelinde "dizin eksik" uyarısı görülebilir.
 
 > Kuralları yayından önce denemek isterseniz: konsol → **Firestore → Rules** → **Rules Playground**.

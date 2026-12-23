@@ -1,4 +1,4 @@
-// grammar.js — sık yapılan dil bilgisi ve yazım hatalarını bulur, düzeltmesini önerir.
+// grammar.js: sık yapılan dil bilgisi ve yazım hatalarını bulur, düzeltmesini önerir.
 // İlke: emin değilsek susarız. Yanlış uyarı, kaçırılan hatadan daha zararlıdır.
 // Bu yüzden özne-fiil kuralları yalnızca özne cümlecik başındaysa çalışır ("Does he go" gibi yapılar elenir).
 // Saf modül: içerikten bağımsızdır, başka projelerde olduğu gibi kullanılabilir.

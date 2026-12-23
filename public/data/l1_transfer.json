@@ -39,7 +39,7 @@
       "wrong": "The exam was a piece of a cake.",
       "tr_source": "Sınav çok kolaydı (bir parça kek gibiydi).",
       "correct": "The exam was a piece of cake.",
-      "explanation_tr": "Türkçede “bir parça kek” derken “cake” önüne de “a” ekledin. Deyim sabittir: “a piece of cake” — “cake” önünde “a” yok.",
+      "explanation_tr": "Türkçede “bir parça kek” derken “cake” önüne de “a” ekledin. Deyim sabittir: “a piece of cake”, “cake” önünde “a” yok.",
       "expression_id": "e12",
       "positive": [
         "The exam was a piece of a cake.",

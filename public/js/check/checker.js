@@ -1,4 +1,4 @@
-// checker.js — cümle kontrol motoru. Yapay zekâ ve internet kullanmaz; aynı cümleye her zaman aynı cevabı verir.
+// checker.js: cümle kontrol motoru. Yapay zekâ ve internet kullanmaz; aynı cümleye her zaman aynı cevabı verir.
 //
 // Sırayla baktığı şeyler:
 //   1. Cümle İngilizce mi, boş mu?

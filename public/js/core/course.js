@@ -1,4 +1,4 @@
-// course.js — ders kartlarından (data/course.json) alıştırma üretir. Ekran çizmez; çizen: js/ui/exercises.js
+// course.js: ders kartlarından (data/course.json) alıştırma üretir. Ekran çizmez; çizen: js/ui/exercises.js
 //
 // Alıştırma türleri
 //   choice : bir soru, birkaç seçenek (anlam, boşluk doldurma, cevap seçme, dinleme, hatırlama)

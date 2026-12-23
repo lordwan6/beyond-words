@@ -1,4 +1,4 @@
-// Firebase başlatma — SDK modülleri yalnızca yapılandırma varsa CDN'den dinamik olarak yüklenir.
+// Firebase başlatma: SDK modülleri yalnızca yapılandırma varsa CDN'den dinamik olarak yüklenir.
 // Hiçbir durumda hata fırlatmaz: Firebase kullanılamıyorsa null döner ve uygulama yerel modda çalışır.
 //
 // Dönen nesne:

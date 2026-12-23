@@ -26,7 +26,7 @@ test("Unicode NFC: decomposed letters are composed", () => {
 });
 
 test("Turkish capital İ becomes plain i (not i + combining dot)", () => {
-  // plain JS: "İ".toLowerCase() === "i̇" (2 chars) — normalize fixes it
+  // plain JS: "İ".toLowerCase() === "i̇" (2 chars): normalize fixes it
   assert.equal("İ".toLowerCase(), "i̇");
   assert.equal(normalize("İ'M IN SEVENTH HEAVEN"), "i'm in seventh heaven");
   assert.equal(normalize("İ’m all ears"), "i'm all ears");

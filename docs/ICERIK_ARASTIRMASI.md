@@ -30,7 +30,7 @@ Köken bilgisinin yararı konusunda bulgular karışık. Bu yüzden köken kısa
 9. Kim ve Webb (2022), aralıklı tekrar üstüne derleme: https://ir.lib.uwo.ca/etd/8600/
 10. Liu (2003), en sık kullanılan deyimler (ifade seçerken bakıldı): https://oa.mg/work/10.2307/3588217
 
-> Bu çalışmaların çoğunun özetine ya da bir bölümüne bakıldı, hepsi baştan sona okunmadı. Rapora yazmadan önce alıntılanacak yeri kaynağından okuyun.
+> Bu çalışmaların çoğunun özetine ya da bir bölümüne bakıldı, hepsi baştan sona okunmadı.
 
 ## 2. Bölümler
 

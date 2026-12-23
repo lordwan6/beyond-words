@@ -1,4 +1,4 @@
-"""Beyond Words — content validator (docs/contracts.md §2–§3).
+"""Beyond Words: content validator (docs/contracts.md §2–§3).
 
 Usage:
     python tools/validate_content.py [--data public/data]
@@ -818,16 +818,16 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     data_dir = C.resolve_path(args.data, C.DEFAULT_DATA_DIR)
 
-    print(f"Beyond Words — içerik doğrulama: {data_dir}")
+    print(f"Beyond Words içerik doğrulama: {data_dir}")
     rep = validate_dir(data_dir)
     for line in rep.lines():
         print(line)
     n_err, n_warn = len(rep.errors), len(rep.warnings)
     print("")
     if n_err:
-        print(f"SONUÇ: ✗ {n_err} hata, {n_warn} uyarı — içerik henüz hazır değil.")
+        print(f"SONUÇ: ✗ {n_err} hata, {n_warn} uyarı, içerik henüz hazır değil.")
         return 1
-    print(f"SONUÇ: ✓ hata yok ({n_warn} uyarı) — içerik sözleşmeye uygun.")
+    print(f"SONUÇ: ✓ hata yok ({n_warn} uyarı), içerik geçerli.")
     return 0
 
 

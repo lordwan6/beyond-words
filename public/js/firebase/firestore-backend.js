@@ -1,4 +1,4 @@
-// Firestore "backend" — store.js'in sync() fonksiyonunun kullandığı sözleşme (contracts §6):
+// Firestore "backend": store.js'in sync() fonksiyonunun kullandığı sözleşme (contracts §6):
 //   saveEvents(events) -> Promise<{ ok: string[], failed: string[] }>   // asla hata fırlatmaz
 //
 // Olaylar "events" koleksiyonuna, belge kimliği = event.id olacak şekilde yazılır; sunucu zamanı

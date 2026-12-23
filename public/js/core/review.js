@@ -1,4 +1,4 @@
-// review.js — aralıklı tekrar: öğrenilen ifade 1, 3, 7, 16 ve 35 gün sonra yeniden sorulur.
+// review.js: aralıklı tekrar: öğrenilen ifade 1, 3, 7, 16 ve 35 gün sonra yeniden sorulur.
 //
 // Ayrı bir kayıt tutulmaz; plan her seferinde cevap kayıtlarından hesaplanır. Böylece çevrimdışı da çalışır.
 // Bir ifade, anlam sorusu ilk kez doğru çözülünce plana girer. Tekrar cevapları "quiz" türünde ve

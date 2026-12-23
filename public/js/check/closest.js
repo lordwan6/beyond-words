@@ -1,4 +1,4 @@
-// closest.js — öğrenci ifadeyi tam tutturamadıysa neresinin farklı olduğunu bulur.
+// closest.js: öğrenci ifadeyi tam tutturamadıysa neresinin farklı olduğunu bulur.
 // Örnek: "once on blue moon"  →  "on" değil "in" olmalı, "a" eksik.
 //
 // Kalıp yazımı (data/guide.json → forms):  "once* in a blue* moon*",  "take* {poss} time*"

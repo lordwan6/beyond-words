@@ -1,4 +1,4 @@
-// normalize.js — metni karşılaştırmaya hazırlar (contracts §2).
+// normalize.js: metni karşılaştırmaya hazırlar (contracts §2).
 // Pure module: no DOM, no browser globals. Works in Node and in the browser.
 
 /**

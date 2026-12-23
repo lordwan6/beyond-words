@@ -1,4 +1,4 @@
-// testmode.js — ön-test / son-test / gecikmeli test oturumu.
+// testmode.js: ön-test / son-test / gecikmeli test oturumu.
 // Part A: 30 multiple-choice meaning questions. Part B: write-a-sentence items
 // (only the ones with in_test === true). Every answer is logged through the store.
 

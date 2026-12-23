@@ -1,4 +1,4 @@
-// voice.js — cihazdaki seslerden her kahramana uygun olanı seçer (kadın/erkek, İngiliz/Amerikan).
+// voice.js: cihazdaki seslerden her kahramana uygun olanı seçer (kadın/erkek, İngiliz/Amerikan).
 //
 // Tarayıcı bir sesin kadın mı erkek mi olduğunu söylemez; bunu sesin adından anlarız (Zira kadın, David erkek...).
 // Adından anlaşılmıyorsa (çoğu Android telefon) tek sesi inceltip kalınlaştırırız.

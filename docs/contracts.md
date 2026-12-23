@@ -1,15 +1,15 @@
-# Beyond Words — Technical Contracts (single source of truth)
+# Beyond Words: data formats and interfaces
 
-All modules follow these data formats and interfaces. If one of them changes, update this file and the tests with it.
+The file formats, records and function signatures used by the app, the tests and the Python tools. If you change one of them, update this file and the tests too.
 
 ## 0. Architecture
 
 - **Hosting:** Firebase Hosting (free Spark plan) → `https://<project>.web.app`. Static files only, served from `public/`.
 - **App type:** Installable PWA (manifest + service worker), mobile-first responsive, works offline after first visit.
 - **Runtime:** Vanilla JavaScript ES modules in the browser. **No build step, no npm dependencies**. Firebase SDK is loaded from the CDN only when configured:
-  `https://www.gstatic.com/firebasejs/13.5.1/firebase-{app,firestore,auth,app-check}.js` (all verified to exist).
+  `https://www.gstatic.com/firebasejs/13.5.1/firebase-{app,firestore,auth,app-check}.js`.
 - **Data:** offline-first. Every event is saved to `localStorage` first, then synced to Cloud Firestore (free tier) when Firebase is configured and online.
-- **Feedback:** a deterministic sentence checker in `js/check/` (no AI, no network, no API key; decided 22 Dec 2026, see `KONTROL_MOTORU.md`).
+- **Feedback:** a deterministic sentence checker in `js/check/` that runs offline (see `KONTROL_MOTORU.md`).
 - **No sign-up for students.** Students type an anonymous code (e.g. `OGR-07`). Only the teacher signs in (Firebase Auth email/password) to read data.
 - **Python** is used for tooling: content validation and icons (`tools/`).
 - **Tests:** `node --test` for JS (Node 24, no deps), `python -m unittest` for tools (Python 3.11, standard library only; `make_icons.py` also needs Pillow).
@@ -17,29 +17,23 @@ All modules follow these data formats and interfaces. If one of them changes, up
 ## 1. Folder structure
 
 ```
-public/                         Firebase Hosting root
-  index.html, css/app.css, js/app.js        [ui]      interface
-  manifest.webmanifest, sw.js, icons/        [infra]
-  data/expressions.json                      [content]
-  data/l1_transfer.json                      [content]
-  data/guide.json                            [content]
-  data/test.json                             [content]
-  data/sus.json                              [content]
-  js/config.js                               [infra]
-  js/pwa.js                                  [infra]
-  js/firebase/init.js                        [infra]
-  js/firebase/firestore-backend.js           [infra]
-  js/firebase/teacher.js                     [infra]
-  js/core/*.js                               [core]
-  js/check/{checker,closest,grammar,text}.js [core] sentence checker
-tests/core/*.test.js, tests/fixtures/*      [core]
-tests/infra/*.test.js                       [infra]
-package.json                                [core]  {"type":"module","private":true,"scripts":{"test":"node --test"}}
-firebase.json, firestore.rules, firestore.indexes.json, docs/DEPLOY.md, tools/make_icons.py   [infra]
-tools/*.py, tools/tests/*                   [python]
+public/                       Firebase Hosting root
+  index.html, css/app.css, js/app.js
+  manifest.webmanifest, sw.js, icons/
+  data/                       expressions, l1_transfer, guide, extra, course, test, sus (.json)
+  js/config.js, js/pwa.js
+  js/core/                    lessons, review, storage, test mode
+  js/check/                   sentence checker
+  js/firebase/                init.js, firestore-backend.js, teacher.js
+  js/ui/                      exercises, story, drawings
+tests/core/, tests/infra/     run with "npm test"
+tests/fixtures/               data for the tests
+tests/rules/                  Firestore rules tests (emulator)
+tools/                        content validator, icon script and their tests
+firebase.json, firestore.rules, firestore.indexes.json, package.json
 ```
 
-Browser modules must import each other with **relative paths ending in `.js`** (e.g. `import { normalize } from "./normalize.js"`). Modules under `js/core/` and `js/check/` must be **pure**: no DOM, no `window`, no `fetch`, no Firebase imports — dependencies are injected — so they run unchanged in Node tests.
+Browser modules must import each other with **relative paths ending in `.js`** (e.g. `import { normalize } from "./normalize.js"`). Modules under `js/core/` and `js/check/` must be **pure**: no DOM, no `window`, no `fetch`, no Firebase imports. Dependencies are passed in, so the same files run in Node tests.
 
 ## 2. Text normalization & pattern matching (shared by JS and Python)
 
@@ -79,7 +73,7 @@ A text "matches" an expression/rule if **any** of its patterns finds a match (se
 | `similarity` | `"direct"\|"different_image"\|"no_equivalent"` | direct = same image in Turkish (break the ice = buzları kırmak); different_image = Turkish idiom with a different image (a piece of cake = çocuk oyuncağı); no_equivalent = no fixed Turkish idiom |
 | `tr_meaning` | string | natural Turkish meaning |
 | `tr_equivalent` | string\|null | Turkish idiom equivalent if one exists, else null |
-| `literal_tr` | string | word-for-word (wrong) Turkish translation — the "trap" |
+| `literal_tr` | string | word-for-word (wrong) Turkish translation, the "trap" |
 | `en_explanation` | string | simple English (A2–B1) |
 | `usage_note_tr` | string | when/with whom to use it (formal/informal etc.) |
 | `dialogue` | `[{ "speaker": "A"\|"B", "text": string }]` | 2–4 lines; at least one line matches the expression |
@@ -89,19 +83,19 @@ A text "matches" an expression/rule if **any** of its patterns finds a match (se
 | `group` | `null\|"taught"\|"hidden"` | `hidden` = stays in the file but is never shown in the app; `null` everywhere = every expression is taught |
 | `verified` | boolean | teacher verification flag; `false` until a teacher has checked the entry |
 
-### 3.2 `l1_transfer.json` — Turkish-transfer (word-for-word) mistakes
+### 3.2 `l1_transfer.json`: Turkish-transfer (word-for-word) mistakes
 ```json
 { "version": 1, "rules": [ L1Rule, ... ] }
 ```
-`L1Rule`: `id` (`"t01"`…), `severity` (`"error"|"warning"`), `patterns` (string[]), `wrong` (example English sentence), `tr_source` (the Turkish the student was thinking), `correct` (natural English), `explanation_tr`, `expression_id` (string|null — related expression), `positive` (≥2 must match), `negative` (≥2 must not match), optional `fix` (list of `[pattern, replacement]` applied to the student's own sentence). Rules linked to a hidden expression are recorded (`silent_rules`) but never shown.
+`L1Rule`: `id` (`"t01"`…), `severity` (`"error"|"warning"`), `patterns` (string[]), `wrong` (example English sentence), `tr_source` (the Turkish the student was thinking), `correct` (natural English), `explanation_tr`, `expression_id` (string|null, related expression), `positive` (≥2 must match), `negative` (≥2 must not match), optional `fix` (list of `[pattern, replacement]` applied to the student's own sentence). Rules linked to a hidden expression are recorded (`silent_rules`) but never shown.
 
-### 3.2b `guide.json` — how to use and check each taught expression
+### 3.2b `guide.json`: how to use and check each taught expression
 `{ "version": 1, "expressions": { "e02": Guide, ... } }`, taught expressions only. `Guide`: `frame`, `frame_tr`, `forms` (string[]), `synonyms`, `checks` (`[{ id, patterns, unless?, fix?, tr, sev }]`), `situations` (`{ [practice id]: { samples: string[3], must?, avoid? } }`), `dialogues` (2 × `[{ speaker, text }]`), optional `needs_be`, `needs_sentence`, `literal_note_tr`. Form syntax: `KONTROL_MOTORU.md`. Must not contain test Part B situations.
 
-### 3.2c `extra.json` — 30 more expressions
+### 3.2c `extra.json`: 30 more expressions
 `{ "version": 1, "expressions": [Expression × 30], "guide": { "x01": Guide, … }, "rules": [L1Rule, …] }`. Ids `x01`…`x30`, `group: "extra"`, rule ids `t101`…. `content.all()` returns only the expressions of `expressions.json`; `content.learnable()` returns taught + extra.
 
-### 3.2d `course.json` — stories, cards and exercises
+### 3.2d `course.json`: stories, cards and exercises
 ```
 { version, cast: { [who]: { name, tr, voice?: { gender: "f|m", accent: "en-US|en-GB", pitch } } },
   units: [{ id: "u01", tr, en, art: exprId, color: "sun|sky|apple|candy", intro, expressions: string[5],
@@ -114,7 +108,7 @@ A text "matches" an expression/rule if **any** of its patterns finds a match (se
 ```
 The first item of `guess`, `gap.options` and `reply.options` is the right one; the interface shuffles. No hidden expression and no test text may appear (checked by `validate_content.py`).
 
-### 3.3 `test.json` — pre / post / delayed test (same instrument each phase)
+### 3.3 `test.json`: pre / post / delayed test (same instrument each phase)
 The file in this repository is a short **sample** with made-up questions (`"sample": true`). The questions of the study are not published while it is running.
 ```json
 {
@@ -128,7 +122,7 @@ The file in this repository is a short **sample** with made-up questions (`"samp
 - `part_a`: one per expression (a sample may skip expressions), wording/options different from the in-app quiz.
 - `part_b`: one per expression (a sample may skip expressions), new situations never shown in the app; must NOT contain or hint the expression. Only the ones with `in_test: true` are asked.
 
-### 3.4 `sus.json` — System Usability Scale
+### 3.4 `sus.json`: System Usability Scale
 ```json
 { "version": 1, "scale": {"min": 1, "max": 5, "labels_tr": [5 strings]}, "items": [ { "id": "sus01", "en": string, "tr": string, "positive": true } ] }
 ```
@@ -170,9 +164,9 @@ Firestore adds `server_ts` (serverTimestamp) on write. Collection `reviews` (tea
 
 ## 5. Sentence checker (`js/check/`)
 ```js
-// checker.js — pure, synchronous, never throws
+// checker.js: pure, synchronous, never throws
 checkSentence({ expression, guide, practiceId, sentence, l1Rules, isHidden, samplesShown }) -> FeedbackResult
-// grammar.js — content-independent
+// grammar.js: content-independent
 checkGrammar(text, protectRanges = []) -> { issues: [{ id, sev: "error"|"tip", from, to, tr }], corrected }
 // closest.js
 findClosest(text, forms) -> null | { exact, words: [{ t, k: "same"|"del"|"add" }], notes: string[], corrected }
@@ -224,7 +218,7 @@ reviewPlan(events, ids, student, now?) -> { due: string[], next: days|null, byId
 // course.js
 lessonExercises(e, card, { others, sound, rng }) / reviewExercises(ids, plan, content, rng) -> Exercise[]
 unitProgress(unit, events, student) -> { story: boolean, final: boolean }
-// voice.js — picks a device voice by gender and accent (cast[who].voice in course.json)
+// voice.js: picks a device voice by gender and accent (cast[who].voice in course.json)
 pickVoice(voices, { gender, accent?, pitch? }, { online, used }?) -> { voice, lang, pitch }
 castVoices(voices, cast, { online }?) -> { [who]: { voice, lang, pitch } }
 // testmode.js

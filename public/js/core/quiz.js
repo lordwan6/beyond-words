@@ -1,4 +1,4 @@
-// quiz.js — uygulama içi anlam sorusu (çoktan seçmeli).
+// quiz.js: uygulama içi anlam sorusu (çoktan seçmeli).
 
 /**
  * Turn an option index (number or numeric string like "2") into an integer,

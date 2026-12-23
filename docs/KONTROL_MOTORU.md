@@ -1,4 +1,4 @@
-# Cümle kontrol motoru (yapay zekâsız)
+# Cümle kontrol motoru
 
 Öğrencinin yazdığı İngilizce cümleyi kontrol eder, hatanın yerini gösterir ve nedenini Türkçe açıklar.
 Yapay zekâ, internet, API anahtarı ve ücretli hizmet kullanmaz. Aynı cümleye her zaman aynı cevabı verir.

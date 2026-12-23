@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Beyond Words — Firestore güvenlik kuralları.
+// Beyond Words: Firestore güvenlik kuralları.
 // - Öğrenciler giriş yapmaz: yalnızca kurallara tam uyan YENİ olay (events) yazabilir, hiçbir şey okuyamaz.
 // - Öğretmen (Firebase Auth e-posta/şifre) tüm olayları okuyabilir ve "reviews" (onay/ret) yazabilir.
 // - Diğer her şey reddedilir.
@@ -10,7 +10,7 @@ service cloud.firestore {
   match /databases/{database}/documents {
 
     // ================================================================
-    // ÖĞRETMEN E-POSTALARI — BURAYI DEĞİŞTİRİN!
+    // ÖĞRETMEN E-POSTALARI: BURAYI DEĞİŞTİRİN!
     // Öğretmenin Firebase Authentication'da oluşturduğunuz e-posta adresini
     // KÜÇÜK HARFLE yazın. Birden fazla öğretmen: ["a@example.com", "b@example.com"]
     // Ayrıntı: docs/DEPLOY.md, adım 4.
@@ -36,7 +36,7 @@ service cloud.firestore {
       return v == null || (v is int && v >= minV && v <= maxV);
     }
 
-    // contracts.md §4 — olay kaydı (tüm alanlar her zaman var; yoksa null) + server_ts
+    // contracts.md §4: olay kaydı (tüm alanlar her zaman var; yoksa null) + server_ts
     function eventKeys() {
       return ["id", "student", "type", "expression_id", "phase", "item_id", "answer",
               "correct", "auto_match", "feedback", "attempt_no", "ms", "ts", "v", "server_ts"];
@@ -76,7 +76,7 @@ service cloud.firestore {
       allow delete: if false;
     }
 
-    // contracts.md §4 — öğretmen onay/ret kayıtları: { event_id, decision, note, ts, teacher }
+    // contracts.md §4: öğretmen onay/ret kayıtları: { event_id, decision, note, ts, teacher }
     function isValidReview(reviewId) {
       let d = request.resource.data;
       return d.keys().hasAll(["event_id", "decision", "note", "ts", "teacher"])

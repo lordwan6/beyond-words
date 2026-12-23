@@ -1,4 +1,4 @@
-// ids.js — öğrenci kodu, rastgele id ve tekrar üretilebilir (seeded) rastgele sayı.
+// ids.js: öğrenci kodu, rastgele id ve tekrar üretilebilir (seeded) rastgele sayı.
 
 const STUDENT_RE = /^[A-Z0-9-]{3,20}$/;
 const ID_CHARS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"; // 62

@@ -1,4 +1,4 @@
-// Öğretmen API'si — yalnızca öğretmen (Firebase Auth e-posta/şifre) verileri okuyabilir.
+// Öğretmen API'si: yalnızca öğretmen (Firebase Auth e-posta/şifre) verileri okuyabilir.
 // Firestore kuralları (firestore.rules) öğretmen e-postasını kontrol eder.
 // Tüm hatalar Türkçe mesajlarla fırlatılır (arayüz doğrudan gösterebilir); err.code orijinal kodu taşır.
 

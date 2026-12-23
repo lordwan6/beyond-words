@@ -1,4 +1,4 @@
-// dom.js — ekran parçaları oluşturmak için küçük yardımcılar.
+// dom.js: ekran parçaları oluşturmak için küçük yardımcılar.
 
 /** Güvenli DOM oluşturucu: metinleri her zaman textNode olarak ekler (XSS'e karşı). */
 export function h(tag, props = {}, ...children) {

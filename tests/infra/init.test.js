@@ -151,7 +151,7 @@ test("optional module: auth import failure → auth null, Firestore works; authE
   assert.ok(fb2);
   assert.equal(fb2.auth, null);
   assert.ok(!b.imported.some((u) => u.endsWith("firebase-auth.js")));
-  assert.ok(!a.imported.concat(b.imported).some((u) => u.includes("firebase-ai")), "yapay zekâ modülü hiç yüklenmez");
+  for (const u of a.imported.concat(b.imported)) assert.match(u, /\/firebase-(app|firestore|auth|app-check)\.js$/, "yalnızca gereken modüller yüklenir");
 });
 
 test("firestore import failure → null", async (t) => {

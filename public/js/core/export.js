@@ -1,4 +1,4 @@
-// export.js — verileri CSV olarak dışa aktarma (Excel ve Python ile açılır), contracts §7.
+// export.js: verileri CSV olarak dışa aktarma (Excel ve Python ile açılır), contracts §7.
 // CSV rules: UTF-8 BOM at the start (so Excel shows Turkish letters correctly),
 // CRLF line endings, RFC 4180 quoting.
 

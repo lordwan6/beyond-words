@@ -1,4 +1,4 @@
-// text.js — cümle kontrolünün ortak metin araçları: temizleme, kelimelere ayırma, karşılaştırma.
+// text.js: cümle kontrolünün ortak metin araçları: temizleme, kelimelere ayırma, karşılaştırma.
 // Saf modül: DOM yok, internet yok. Başka projelere olduğu gibi taşınabilir.
 
 import { normalize } from "../core/normalize.js";

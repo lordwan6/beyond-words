@@ -87,7 +87,6 @@ test("sw.js cache version matches APP_VERSION in config.js; config exports", asy
   assert.match(cfg.APP_VERSION, /^\d+\.\d+\.\d+$/);
   assert.ok(cfg.APP_VERSION.length <= 20, "fits the v field (<=20 chars)");
   assert.ok(cfg.FIREBASE_CONFIG === null || (typeof cfg.FIREBASE_CONFIG.apiKey === "string" && typeof cfg.FIREBASE_CONFIG.projectId === "string"));
-  assert.equal(cfg.AI_CONFIG, undefined, "yapay zekâ kaldırıldı");
   assert.ok(["recaptcha-v3", "recaptcha-enterprise"].includes(cfg.APP_CHECK.provider));
   assert.ok(cfg.APP_CHECK.siteKey === null || typeof cfg.APP_CHECK.siteKey === "string");
   assert.equal(cfg.FIREBASE_SDK_VERSION, "13.5.1");

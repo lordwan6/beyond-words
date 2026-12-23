@@ -1,4 +1,4 @@
-// progress.js — öğrencinin ilerlemesi (kaç kart, kaç doğru, hangi ifadeler "öğrenildi").
+// progress.js: öğrencinin ilerlemesi (kaç kart, kaç doğru, hangi ifadeler "öğrenildi").
 
 import { groupsAreAssigned } from "./content.js";
 

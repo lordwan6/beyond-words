@@ -1,4 +1,4 @@
-// store.js — olay (event) kaydı: önce cihaza (localStorage), sonra buluta (Firestore).
+// store.js: olay (event) kaydı: önce cihaza (localStorage), sonra buluta (Firestore).
 // Offline-first: log() always works, even with no internet and no Firebase.
 // Pure module: storage, backend, clock and id maker are injected (contracts §6).
 

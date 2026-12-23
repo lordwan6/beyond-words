@@ -1,4 +1,4 @@
-// content.js — JSON içerik dosyalarına (ifadeler, L1 kuralları, test, anket) kolay erişim.
+// content.js: JSON içerik dosyalarına (ifadeler, L1 kuralları, test, anket) kolay erişim.
 // Pure module: the caller loads the JSON files (fetch in the browser, fs in tests)
 // and passes the parsed objects in.
 

@@ -11,6 +11,7 @@ const art = read("js/ui/art.js");
 const more = read("js/ui/art-more.js");
 const screens = read("js/ui/exercises.js") + read("js/ui/story.js");
 const app = read("js/app.js");
+const HOSTS = ["www.gstatic.com", "fonts.googleapis.com", "fonts.gstatic.com"];
 
 test("every taught and extra expression has its own picture, and no picture is left over", () => {
   const ids = [...art.matchAll(/^ {2}(e\d\d):/gm), ...more.matchAll(/^ {4}(x\d\d):/gm)].map((m) => m[1]).sort();
@@ -33,9 +34,10 @@ test("interface modules are precached for offline use", () => {
   for (const m of app.matchAll(/from "\.\/((?:ui|core)\/[a-z-]+\.js)"/g)) assert.ok(sw.includes(`"/js/${m[1]}"`), m[1]);
 });
 
-test("no AI service is left in the app: nothing to pay for, no key to renew", () => {
+test("the app only talks to Firebase and Google Fonts", () => {
   const all = [app, screens, read("sw.js"), read("js/config.js"), read("js/firebase/init.js"), read("index.html"), ...["checker", "grammar", "closest", "text"].map((n) => read(`js/check/${n}.js`))].join("\n");
-  assert.doesNotMatch(all, /gemini|firebase-ai|generativelanguage|vertexai|AI_CONFIG|openai|anthropic/i);
+  const hosts = new Set([...all.matchAll(/https:\/\/([a-z0-9.-]+\.[a-z]+)/gi)].map((m) => m[1]));
+  assert.deepEqual([...hosts].sort(), [...HOSTS].sort());
 });
 
 test("the sentence checker is self-contained, so another project can copy the folder", () => {
